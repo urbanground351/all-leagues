@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-11-28T22:17:39.163173+03:00",
+  "last_updated": "2026-11-29T07:33:18.662781+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -171,33 +171,60 @@
       "name": "Eintracht Frankfurt",
       "id": "125",
       "rank": 7,
-      "points": 15,
-      "played": 10,
+      "points": 16,
+      "played": 11,
       "wins": 4,
-      "draws": 3,
+      "draws": 4,
       "losses": 3,
-      "goals_for": 16,
-      "goals_against": 20,
+      "goals_for": 18,
+      "goals_against": 22,
       "goal_diff": -4,
-      "avg_scored": 1.6,
+      "avg_scored": 1.64,
       "avg_conceded": 2.0,
-      "win_rate": 40.0,
+      "win_rate": 36.4,
       "matches": [],
-      "home_avg_scored": 1.6,
+      "home_avg_scored": 1.64,
       "home_avg_conceded": 2.0,
-      "away_avg_scored": 1.6,
+      "away_avg_scored": 1.64,
       "away_avg_conceded": 2.0,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.6,
+      "recent_goals_avg": 3.64,
+      "recent_matches": []
+    },
+    {
+      "name": "VfB Stuttgart",
+      "id": "134",
+      "rank": 8,
+      "points": 14,
+      "played": 11,
+      "wins": 4,
+      "draws": 2,
+      "losses": 5,
+      "goals_for": 17,
+      "goals_against": 17,
+      "goal_diff": 0,
+      "avg_scored": 1.55,
+      "avg_conceded": 1.55,
+      "win_rate": 36.4,
+      "matches": [],
+      "home_avg_scored": 1.55,
+      "home_avg_conceded": 1.55,
+      "away_avg_scored": 1.55,
+      "away_avg_conceded": 1.55,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 3.1,
       "recent_matches": []
     },
     {
       "name": "FC Cologne",
       "id": "122",
-      "rank": 8,
+      "rank": 9,
       "points": 13,
       "played": 11,
       "wins": 3,
@@ -224,7 +251,7 @@
     {
       "name": "SC Paderborn 07",
       "id": "3307",
-      "rank": 9,
+      "rank": 10,
       "points": 13,
       "played": 11,
       "wins": 3,
@@ -246,33 +273,6 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 2.9,
-      "recent_matches": []
-    },
-    {
-      "name": "VfB Stuttgart",
-      "id": "134",
-      "rank": 10,
-      "points": 13,
-      "played": 10,
-      "wins": 4,
-      "draws": 1,
-      "losses": 5,
-      "goals_for": 15,
-      "goals_against": 15,
-      "goal_diff": 0,
-      "avg_scored": 1.5,
-      "avg_conceded": 1.5,
-      "win_rate": 40.0,
-      "matches": [],
-      "home_avg_scored": 1.5,
-      "home_avg_conceded": 1.5,
-      "away_avg_scored": 1.5,
-      "away_avg_conceded": 1.5,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.0,
       "recent_matches": []
     },
     {
@@ -493,94 +493,6 @@
     }
   ],
   "upcoming_matches": [
-    {
-      "league": "German Bundesliga",
-      "event_id": 1028230565,
-      "home": "VfB Stuttgart",
-      "away": "Eintracht Frankfurt",
-      "date": "28.11.2026",
-      "time": "20:30",
-      "odds": "MS1: 4.40 | X: 1.38 | MS2: 7.50",
-      "odds_detail": {
-        "ms1": 4.4,
-        "x": 1.38,
-        "ms2": 7.5
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.63,
-        "x": 4.5,
-        "ms2": 4.25
-      },
-      "current_odds": {
-        "ms1": 4.4,
-        "x": 1.38,
-        "ms2": 7.5
-      },
-      "odds_change_pct": {
-        "ms1": 169.94,
-        "x": -69.33,
-        "ms2": 76.47
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-18T22:43:57.971194+03:00",
-          "ms1": 1.63,
-          "x": 4.5,
-          "ms2": 4.25
-        },
-        {
-          "timestamp": "2026-11-25T00:42:28.870523+03:00",
-          "ms1": 1.72,
-          "x": 4.3,
-          "ms2": 3.9
-        },
-        {
-          "timestamp": "2026-11-26T23:41:23.198297+03:00",
-          "ms1": 1.7,
-          "x": 4.35,
-          "ms2": 3.95
-        },
-        {
-          "timestamp": "2026-11-27T23:27:41.869438+03:00",
-          "ms1": 1.74,
-          "x": 4.3,
-          "ms2": 3.75
-        },
-        {
-          "timestamp": "2026-11-28T22:17:39.163173+03:00",
-          "ms1": 4.4,
-          "x": 1.38,
-          "ms2": 7.5
-        }
-      ],
-      "home_stats": {
-        "name": "VfB Stuttgart",
-        "home_avg_scored": 1.5,
-        "home_avg_conceded": 1.5,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.0,
-        "played": 10,
-        "rank": 10,
-        "points": 13,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Eintracht Frankfurt",
-        "away_avg_scored": 1.6,
-        "away_avg_conceded": 2.0,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.6,
-        "played": 10,
-        "rank": 7,
-        "points": 15,
-        "recent_matches": []
-      }
-    },
     {
       "league": "German Bundesliga",
       "event_id": 1028230567,
@@ -910,7 +822,7 @@
         "form": [],
         "recent_goals_avg": 2.9,
         "played": 11,
-        "rank": 9,
+        "rank": 10,
         "points": 13,
         "recent_matches": []
       }
@@ -1044,7 +956,7 @@
         "form": [],
         "recent_goals_avg": 2.81,
         "played": 11,
-        "rank": 8,
+        "rank": 9,
         "points": 13,
         "recent_matches": []
       }
@@ -1208,10 +1120,10 @@
       "away": "Borussia Mönchengladbach",
       "date": "05.12.2026",
       "time": "17:30",
-      "odds": "MS1: 1.25 | X: 6.10 | MS2: 9.50",
+      "odds": "MS1: 1.25 | X: 6.25 | MS2: 9.50",
       "odds_detail": {
         "ms1": 1.25,
-        "x": 6.1,
+        "x": 6.25,
         "ms2": 9.5
       },
       "odds_available": true,
@@ -1222,12 +1134,12 @@
       },
       "current_odds": {
         "ms1": 1.25,
-        "x": 6.1,
+        "x": 6.25,
         "ms2": 9.5
       },
       "odds_change_pct": {
         "ms1": 0.0,
-        "x": 0.0,
+        "x": 2.46,
         "ms2": 0.0
       },
       "odds_history": [
@@ -1235,6 +1147,12 @@
           "timestamp": "2026-11-25T23:49:42.105298+03:00",
           "ms1": 1.25,
           "x": 6.1,
+          "ms2": 9.5
+        },
+        {
+          "timestamp": "2026-11-29T07:33:18.662781+03:00",
+          "ms1": 1.25,
+          "x": 6.25,
           "ms2": 9.5
         }
       ],
@@ -1304,15 +1222,15 @@
       ],
       "home_stats": {
         "name": "Eintracht Frankfurt",
-        "home_avg_scored": 1.6,
+        "home_avg_scored": 1.64,
         "home_avg_conceded": 2.0,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.6,
-        "played": 10,
+        "recent_goals_avg": 3.64,
+        "played": 11,
         "rank": 7,
-        "points": 15,
+        "points": 16,
         "recent_matches": []
       },
       "away_stats": {
@@ -1445,15 +1363,15 @@
       },
       "away_stats": {
         "name": "VfB Stuttgart",
-        "away_avg_scored": 1.5,
-        "away_avg_conceded": 1.5,
+        "away_avg_scored": 1.55,
+        "away_avg_conceded": 1.55,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.0,
-        "played": 10,
-        "rank": 10,
-        "points": 13,
+        "recent_goals_avg": 3.1,
+        "played": 11,
+        "rank": 8,
+        "points": 14,
         "recent_matches": []
       }
     }
