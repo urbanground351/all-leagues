@@ -2,7 +2,7 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-11-29T07:33:17.928505+03:00",
+  "last_updated": "2026-11-29T22:41:21.305422+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -114,9 +114,63 @@
       "recent_matches": []
     },
     {
+      "name": "Fenerbahce",
+      "id": "436",
+      "rank": 5,
+      "points": 23,
+      "played": 13,
+      "wins": 7,
+      "draws": 2,
+      "losses": 4,
+      "goals_for": 34,
+      "goals_against": 12,
+      "goal_diff": 22,
+      "avg_scored": 2.62,
+      "avg_conceded": 0.92,
+      "win_rate": 53.8,
+      "matches": [],
+      "home_avg_scored": 2.62,
+      "home_avg_conceded": 0.92,
+      "away_avg_scored": 2.62,
+      "away_avg_conceded": 0.92,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 3.54,
+      "recent_matches": []
+    },
+    {
+      "name": "Istanbul Basaksehir",
+      "id": "7914",
+      "rank": 6,
+      "points": 23,
+      "played": 13,
+      "wins": 7,
+      "draws": 2,
+      "losses": 4,
+      "goals_for": 28,
+      "goals_against": 20,
+      "goal_diff": 8,
+      "avg_scored": 2.15,
+      "avg_conceded": 1.54,
+      "win_rate": 53.8,
+      "matches": [],
+      "home_avg_scored": 2.15,
+      "home_avg_conceded": 1.54,
+      "away_avg_scored": 2.15,
+      "away_avg_conceded": 1.54,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 3.69,
+      "recent_matches": []
+    },
+    {
       "name": "Kasimpasa",
       "id": "6870",
-      "rank": 5,
+      "rank": 7,
       "points": 23,
       "played": 13,
       "wins": 6,
@@ -141,84 +195,30 @@
       "recent_matches": []
     },
     {
-      "name": "Fenerbahce",
-      "id": "436",
-      "rank": 6,
-      "points": 20,
-      "played": 12,
-      "wins": 6,
-      "draws": 2,
-      "losses": 4,
-      "goals_for": 31,
-      "goals_against": 12,
-      "goal_diff": 19,
-      "avg_scored": 2.58,
-      "avg_conceded": 1.0,
-      "win_rate": 50.0,
-      "matches": [],
-      "home_avg_scored": 2.58,
-      "home_avg_conceded": 1.0,
-      "away_avg_scored": 2.58,
-      "away_avg_conceded": 1.0,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.58,
-      "recent_matches": []
-    },
-    {
-      "name": "Istanbul Basaksehir",
-      "id": "7914",
-      "rank": 7,
-      "points": 20,
-      "played": 12,
-      "wins": 6,
-      "draws": 2,
-      "losses": 4,
-      "goals_for": 23,
-      "goals_against": 19,
-      "goal_diff": 4,
-      "avg_scored": 1.92,
-      "avg_conceded": 1.58,
-      "win_rate": 50.0,
-      "matches": [],
-      "home_avg_scored": 1.92,
-      "home_avg_conceded": 1.58,
-      "away_avg_scored": 1.92,
-      "away_avg_conceded": 1.58,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.5,
-      "recent_matches": []
-    },
-    {
       "name": "Kocaelispor",
       "id": "995",
       "rank": 8,
-      "points": 20,
-      "played": 12,
-      "wins": 6,
+      "points": 23,
+      "played": 13,
+      "wins": 7,
       "draws": 2,
       "losses": 4,
-      "goals_for": 15,
+      "goals_for": 16,
       "goals_against": 11,
-      "goal_diff": 4,
-      "avg_scored": 1.25,
-      "avg_conceded": 0.92,
-      "win_rate": 50.0,
+      "goal_diff": 5,
+      "avg_scored": 1.23,
+      "avg_conceded": 0.85,
+      "win_rate": 53.8,
       "matches": [],
-      "home_avg_scored": 1.25,
-      "home_avg_conceded": 0.92,
-      "away_avg_scored": 1.25,
-      "away_avg_conceded": 0.92,
+      "home_avg_scored": 1.23,
+      "home_avg_conceded": 0.85,
+      "away_avg_scored": 1.23,
+      "away_avg_conceded": 0.85,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.17,
+      "recent_goals_avg": 2.08,
       "recent_matches": []
     },
     {
@@ -280,59 +280,32 @@
       "id": "132334",
       "rank": 11,
       "points": 16,
-      "played": 12,
+      "played": 13,
       "wins": 5,
       "draws": 1,
-      "losses": 6,
+      "losses": 7,
       "goals_for": 23,
-      "goals_against": 25,
-      "goal_diff": -2,
-      "avg_scored": 1.92,
-      "avg_conceded": 2.08,
-      "win_rate": 41.7,
+      "goals_against": 26,
+      "goal_diff": -3,
+      "avg_scored": 1.77,
+      "avg_conceded": 2.0,
+      "win_rate": 38.5,
       "matches": [],
-      "home_avg_scored": 1.92,
-      "home_avg_conceded": 2.08,
-      "away_avg_scored": 1.92,
-      "away_avg_conceded": 2.08,
+      "home_avg_scored": 1.77,
+      "home_avg_conceded": 2.0,
+      "away_avg_scored": 1.77,
+      "away_avg_conceded": 2.0,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 4.0,
-      "recent_matches": []
-    },
-    {
-      "name": "Erzurum BB",
-      "id": "19267",
-      "rank": 12,
-      "points": 14,
-      "played": 12,
-      "wins": 4,
-      "draws": 2,
-      "losses": 6,
-      "goals_for": 10,
-      "goals_against": 18,
-      "goal_diff": -8,
-      "avg_scored": 0.83,
-      "avg_conceded": 1.5,
-      "win_rate": 33.3,
-      "matches": [],
-      "home_avg_scored": 0.83,
-      "home_avg_conceded": 1.5,
-      "away_avg_scored": 0.83,
-      "away_avg_conceded": 1.5,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 2.33,
+      "recent_goals_avg": 3.77,
       "recent_matches": []
     },
     {
       "name": "Genclerbirligi",
       "id": "996",
-      "rank": 13,
+      "rank": 12,
       "points": 14,
       "played": 13,
       "wins": 4,
@@ -354,6 +327,33 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 2.93,
+      "recent_matches": []
+    },
+    {
+      "name": "Erzurum BB",
+      "id": "19267",
+      "rank": 13,
+      "points": 14,
+      "played": 13,
+      "wins": 4,
+      "draws": 2,
+      "losses": 7,
+      "goals_for": 10,
+      "goals_against": 21,
+      "goal_diff": -11,
+      "avg_scored": 0.77,
+      "avg_conceded": 1.62,
+      "win_rate": 30.8,
+      "matches": [],
+      "home_avg_scored": 0.77,
+      "home_avg_conceded": 1.62,
+      "away_avg_scored": 0.77,
+      "away_avg_conceded": 1.62,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 2.39,
       "recent_matches": []
     },
     {
@@ -469,264 +469,30 @@
       "id": "20729",
       "rank": 18,
       "points": 3,
-      "played": 12,
+      "played": 13,
       "wins": 1,
       "draws": 0,
-      "losses": 11,
-      "goals_for": 3,
-      "goals_against": 31,
-      "goal_diff": -28,
-      "avg_scored": 0.25,
-      "avg_conceded": 2.58,
-      "win_rate": 8.3,
+      "losses": 12,
+      "goals_for": 4,
+      "goals_against": 36,
+      "goal_diff": -32,
+      "avg_scored": 0.31,
+      "avg_conceded": 2.77,
+      "win_rate": 7.7,
       "matches": [],
-      "home_avg_scored": 0.25,
-      "home_avg_conceded": 2.58,
-      "away_avg_scored": 0.25,
-      "away_avg_conceded": 2.58,
+      "home_avg_scored": 0.31,
+      "home_avg_conceded": 2.77,
+      "away_avg_scored": 0.31,
+      "away_avg_conceded": 2.77,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.83,
+      "recent_goals_avg": 3.08,
       "recent_matches": []
     }
   ],
   "upcoming_matches": [
-    {
-      "league": "Trendyol Süper Lig",
-      "event_id": 1028328573,
-      "home": "Çorum FK",
-      "away": "Kocaelispor",
-      "date": "29.11.2026",
-      "time": "13:30",
-      "odds": "MS1: 1.83 | X: 3.60 | MS2: 4.20",
-      "odds_detail": {
-        "ms1": 1.83,
-        "x": 3.6,
-        "ms2": 4.2
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.82,
-        "x": 3.6,
-        "ms2": 4.2
-      },
-      "current_odds": {
-        "ms1": 1.83,
-        "x": 3.6,
-        "ms2": 4.2
-      },
-      "odds_change_pct": {
-        "ms1": 0.55,
-        "x": 0.0,
-        "ms2": 0.0
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-22T21:48:56.865270+03:00",
-          "ms1": 1.82,
-          "x": 3.6,
-          "ms2": 4.2
-        },
-        {
-          "timestamp": "2026-11-24T02:02:04.401811+03:00",
-          "ms1": 1.82,
-          "x": 3.55,
-          "ms2": 4.3
-        },
-        {
-          "timestamp": "2026-11-25T23:49:41.124987+03:00",
-          "ms1": 1.83,
-          "x": 3.6,
-          "ms2": 4.2
-        }
-      ],
-      "home_stats": {
-        "name": "Çorum FK",
-        "home_avg_scored": 1.92,
-        "home_avg_conceded": 2.08,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 4.0,
-        "played": 12,
-        "rank": 11,
-        "points": 16,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Kocaelispor",
-        "away_avg_scored": 1.25,
-        "away_avg_conceded": 0.92,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.17,
-        "played": 12,
-        "rank": 8,
-        "points": 20,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Trendyol Süper Lig",
-      "event_id": 1028328562,
-      "home": "Eyupspor",
-      "away": "Istanbul Basaksehir",
-      "date": "29.11.2026",
-      "time": "16:00",
-      "odds": "MS1: 6.75 | X: 4.50 | MS2: 1.44",
-      "odds_detail": {
-        "ms1": 6.75,
-        "x": 4.5,
-        "ms2": 1.44
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 5.4,
-        "x": 4.1,
-        "ms2": 1.57
-      },
-      "current_odds": {
-        "ms1": 6.75,
-        "x": 4.5,
-        "ms2": 1.44
-      },
-      "odds_change_pct": {
-        "ms1": 25.0,
-        "x": 9.76,
-        "ms2": -8.28
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-22T21:48:56.865270+03:00",
-          "ms1": 5.4,
-          "x": 4.1,
-          "ms2": 1.57
-        },
-        {
-          "timestamp": "2026-11-25T23:49:41.124987+03:00",
-          "ms1": 5.8,
-          "x": 4.25,
-          "ms2": 1.52
-        },
-        {
-          "timestamp": "2026-11-26T23:41:22.206981+03:00",
-          "ms1": 6.25,
-          "x": 4.4,
-          "ms2": 1.48
-        },
-        {
-          "timestamp": "2026-11-27T23:27:40.758817+03:00",
-          "ms1": 6.75,
-          "x": 4.5,
-          "ms2": 1.44
-        }
-      ],
-      "home_stats": {
-        "name": "Eyupspor",
-        "home_avg_scored": 0.25,
-        "home_avg_conceded": 2.58,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.83,
-        "played": 12,
-        "rank": 18,
-        "points": 3,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Istanbul Basaksehir",
-        "away_avg_scored": 1.92,
-        "away_avg_conceded": 1.58,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.5,
-        "played": 12,
-        "rank": 7,
-        "points": 20,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Trendyol Süper Lig",
-      "event_id": 1028328570,
-      "home": "Fenerbahce",
-      "away": "Erzurum BB",
-      "date": "29.11.2026",
-      "time": "19:00",
-      "odds": "MS1: 1.21 | X: 6.00 | MS2: 11.00",
-      "odds_detail": {
-        "ms1": 1.21,
-        "x": 6.0,
-        "ms2": 11.0
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.27,
-        "x": 5.6,
-        "ms2": 10.0
-      },
-      "current_odds": {
-        "ms1": 1.21,
-        "x": 6.0,
-        "ms2": 11.0
-      },
-      "odds_change_pct": {
-        "ms1": -4.72,
-        "x": 7.14,
-        "ms2": 10.0
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-22T21:48:56.865270+03:00",
-          "ms1": 1.27,
-          "x": 5.6,
-          "ms2": 10.0
-        },
-        {
-          "timestamp": "2026-11-27T23:27:40.758817+03:00",
-          "ms1": 1.19,
-          "x": 6.25,
-          "ms2": 12.0
-        },
-        {
-          "timestamp": "2026-11-29T07:33:17.928505+03:00",
-          "ms1": 1.21,
-          "x": 6.0,
-          "ms2": 11.0
-        }
-      ],
-      "home_stats": {
-        "name": "Fenerbahce",
-        "home_avg_scored": 2.58,
-        "home_avg_conceded": 1.0,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.58,
-        "played": 12,
-        "rank": 6,
-        "points": 20,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Erzurum BB",
-        "away_avg_scored": 0.83,
-        "away_avg_conceded": 1.5,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.33,
-        "played": 12,
-        "rank": 12,
-        "points": 14,
-        "recent_matches": []
-      }
-    },
     {
       "league": "Trendyol Süper Lig",
       "event_id": 1028328549,
@@ -1116,28 +882,284 @@
       ],
       "home_stats": {
         "name": "Istanbul Basaksehir",
-        "home_avg_scored": 1.92,
-        "home_avg_conceded": 1.58,
+        "home_avg_scored": 2.15,
+        "home_avg_conceded": 1.54,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.5,
-        "played": 12,
-        "rank": 7,
-        "points": 20,
+        "recent_goals_avg": 3.69,
+        "played": 13,
+        "rank": 6,
+        "points": 23,
         "recent_matches": []
       },
       "away_stats": {
         "name": "Fenerbahce",
-        "away_avg_scored": 2.58,
-        "away_avg_conceded": 1.0,
+        "away_avg_scored": 2.62,
+        "away_avg_conceded": 0.92,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.58,
+        "recent_goals_avg": 3.54,
+        "played": 13,
+        "rank": 5,
+        "points": 23,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "Trendyol Süper Lig",
+      "event_id": 1028328456,
+      "home": "Erzurum BB",
+      "away": "Kocaelispor",
+      "date": "06.12.2026",
+      "time": "13:30",
+      "odds": "MS1: 2.30 | X: 3.10 | MS2: 3.25",
+      "odds_detail": {
+        "ms1": 2.3,
+        "x": 3.1,
+        "ms2": 3.25
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 2.3,
+        "x": 3.1,
+        "ms2": 3.25
+      },
+      "current_odds": {
+        "ms1": 2.3,
+        "x": 3.1,
+        "ms2": 3.25
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-11-29T22:41:21.305422+03:00",
+          "ms1": 2.3,
+          "x": 3.1,
+          "ms2": 3.25
+        }
+      ],
+      "home_stats": {
+        "name": "Erzurum BB",
+        "home_avg_scored": 0.77,
+        "home_avg_conceded": 1.62,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.39,
+        "played": 13,
+        "rank": 13,
+        "points": 14,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Kocaelispor",
+        "away_avg_scored": 1.23,
+        "away_avg_conceded": 0.85,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.08,
+        "played": 13,
+        "rank": 8,
+        "points": 23,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "Trendyol Süper Lig",
+      "event_id": 1028328458,
+      "home": "Besiktas",
+      "away": "Samsunspor",
+      "date": "06.12.2026",
+      "time": "16:00",
+      "odds": "MS1: 1.23 | X: 5.80 | MS2: 10.00",
+      "odds_detail": {
+        "ms1": 1.23,
+        "x": 5.8,
+        "ms2": 10.0
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 1.23,
+        "x": 5.8,
+        "ms2": 10.0
+      },
+      "current_odds": {
+        "ms1": 1.23,
+        "x": 5.8,
+        "ms2": 10.0
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-11-29T22:41:21.305422+03:00",
+          "ms1": 1.23,
+          "x": 5.8,
+          "ms2": 10.0
+        }
+      ],
+      "home_stats": {
+        "name": "Besiktas",
+        "home_avg_scored": 2.25,
+        "home_avg_conceded": 1.17,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.42,
         "played": 12,
-        "rank": 6,
-        "points": 20,
+        "rank": 4,
+        "points": 25,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Samsunspor",
+        "away_avg_scored": 1.15,
+        "away_avg_conceded": 2.23,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.38,
+        "played": 13,
+        "rank": 16,
+        "points": 10,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "Trendyol Süper Lig",
+      "event_id": 1028328450,
+      "home": "Genclerbirligi",
+      "away": "Eyupspor",
+      "date": "06.12.2026",
+      "time": "16:00",
+      "odds": "MS1: 1.50 | X: 4.10 | MS2: 6.10",
+      "odds_detail": {
+        "ms1": 1.5,
+        "x": 4.1,
+        "ms2": 6.1
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 1.5,
+        "x": 4.1,
+        "ms2": 6.1
+      },
+      "current_odds": {
+        "ms1": 1.5,
+        "x": 4.1,
+        "ms2": 6.1
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-11-29T22:41:21.305422+03:00",
+          "ms1": 1.5,
+          "x": 4.1,
+          "ms2": 6.1
+        }
+      ],
+      "home_stats": {
+        "name": "Genclerbirligi",
+        "home_avg_scored": 1.08,
+        "home_avg_conceded": 1.85,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.93,
+        "played": 13,
+        "rank": 12,
+        "points": 14,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Eyupspor",
+        "away_avg_scored": 0.31,
+        "away_avg_conceded": 2.77,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.08,
+        "played": 13,
+        "rank": 18,
+        "points": 3,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "Trendyol Süper Lig",
+      "event_id": 1028328568,
+      "home": "Trabzonspor",
+      "away": "Çorum FK",
+      "date": "06.12.2026",
+      "time": "19:00",
+      "odds": "MS1: 1.43 | X: 4.80 | MS2: 6.50",
+      "odds_detail": {
+        "ms1": 1.43,
+        "x": 4.8,
+        "ms2": 6.5
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 1.43,
+        "x": 4.8,
+        "ms2": 6.5
+      },
+      "current_odds": {
+        "ms1": 1.43,
+        "x": 4.8,
+        "ms2": 6.5
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-11-29T22:41:21.305422+03:00",
+          "ms1": 1.43,
+          "x": 4.8,
+          "ms2": 6.5
+        }
+      ],
+      "home_stats": {
+        "name": "Trabzonspor",
+        "home_avg_scored": 2.25,
+        "home_avg_conceded": 0.67,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.92,
+        "played": 12,
+        "rank": 2,
+        "points": 28,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Çorum FK",
+        "away_avg_scored": 1.77,
+        "away_avg_conceded": 2.0,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.77,
+        "played": 13,
+        "rank": 11,
+        "points": 16,
         "recent_matches": []
       }
     }

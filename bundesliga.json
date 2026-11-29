@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-11-29T07:33:18.662781+03:00",
+  "last_updated": "2026-11-29T22:41:22.375823+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -63,54 +63,54 @@
       "name": "SC Freiburg",
       "id": "126",
       "rank": 3,
-      "points": 22,
-      "played": 10,
+      "points": 23,
+      "played": 11,
       "wins": 7,
-      "draws": 1,
+      "draws": 2,
       "losses": 2,
-      "goals_for": 21,
-      "goals_against": 10,
+      "goals_for": 23,
+      "goals_against": 12,
       "goal_diff": 11,
-      "avg_scored": 2.1,
-      "avg_conceded": 1.0,
-      "win_rate": 70.0,
+      "avg_scored": 2.09,
+      "avg_conceded": 1.09,
+      "win_rate": 63.6,
       "matches": [],
-      "home_avg_scored": 2.1,
-      "home_avg_conceded": 1.0,
-      "away_avg_scored": 2.1,
-      "away_avg_conceded": 1.0,
+      "home_avg_scored": 2.09,
+      "home_avg_conceded": 1.09,
+      "away_avg_scored": 2.09,
+      "away_avg_conceded": 1.09,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.1,
+      "recent_goals_avg": 3.18,
       "recent_matches": []
     },
     {
       "name": "RB Leipzig",
       "id": "11420",
       "rank": 4,
-      "points": 21,
-      "played": 10,
+      "points": 22,
+      "played": 11,
       "wins": 7,
-      "draws": 0,
+      "draws": 1,
       "losses": 3,
-      "goals_for": 32,
-      "goals_against": 14,
+      "goals_for": 34,
+      "goals_against": 16,
       "goal_diff": 18,
-      "avg_scored": 3.2,
-      "avg_conceded": 1.4,
-      "win_rate": 70.0,
+      "avg_scored": 3.09,
+      "avg_conceded": 1.45,
+      "win_rate": 63.6,
       "matches": [],
-      "home_avg_scored": 3.2,
-      "home_avg_conceded": 1.4,
-      "away_avg_scored": 3.2,
-      "away_avg_conceded": 1.4,
+      "home_avg_scored": 3.09,
+      "home_avg_conceded": 1.45,
+      "away_avg_scored": 3.09,
+      "away_avg_conceded": 1.45,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 4.6,
+      "recent_goals_avg": 4.54,
       "recent_matches": []
     },
     {
@@ -195,9 +195,36 @@
       "recent_matches": []
     },
     {
+      "name": "FC Augsburg",
+      "id": "3841",
+      "rank": 8,
+      "points": 15,
+      "played": 11,
+      "wins": 4,
+      "draws": 3,
+      "losses": 4,
+      "goals_for": 27,
+      "goals_against": 21,
+      "goal_diff": 6,
+      "avg_scored": 2.45,
+      "avg_conceded": 1.91,
+      "win_rate": 36.4,
+      "matches": [],
+      "home_avg_scored": 2.45,
+      "home_avg_conceded": 1.91,
+      "away_avg_scored": 2.45,
+      "away_avg_conceded": 1.91,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 4.36,
+      "recent_matches": []
+    },
+    {
       "name": "VfB Stuttgart",
       "id": "134",
-      "rank": 8,
+      "rank": 9,
       "points": 14,
       "played": 11,
       "wins": 4,
@@ -224,7 +251,7 @@
     {
       "name": "FC Cologne",
       "id": "122",
-      "rank": 9,
+      "rank": 10,
       "points": 13,
       "played": 11,
       "wins": 3,
@@ -251,7 +278,7 @@
     {
       "name": "SC Paderborn 07",
       "id": "3307",
-      "rank": 10,
+      "rank": 11,
       "points": 13,
       "played": 11,
       "wins": 3,
@@ -278,7 +305,7 @@
     {
       "name": "Mainz",
       "id": "2950",
-      "rank": 11,
+      "rank": 12,
       "points": 13,
       "played": 11,
       "wins": 4,
@@ -305,7 +332,7 @@
     {
       "name": "SV Elversberg",
       "id": "10388",
-      "rank": 12,
+      "rank": 13,
       "points": 13,
       "played": 11,
       "wins": 4,
@@ -332,7 +359,7 @@
     {
       "name": "Hamburg SV",
       "id": "127",
-      "rank": 13,
+      "rank": 14,
       "points": 13,
       "played": 11,
       "wins": 4,
@@ -357,57 +384,30 @@
       "recent_matches": []
     },
     {
-      "name": "FC Augsburg",
-      "id": "3841",
-      "rank": 14,
-      "points": 12,
-      "played": 10,
-      "wins": 3,
-      "draws": 3,
-      "losses": 4,
-      "goals_for": 23,
-      "goals_against": 21,
-      "goal_diff": 2,
-      "avg_scored": 2.3,
-      "avg_conceded": 2.1,
-      "win_rate": 30.0,
-      "matches": [],
-      "home_avg_scored": 2.3,
-      "home_avg_conceded": 2.1,
-      "away_avg_scored": 2.3,
-      "away_avg_conceded": 2.1,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 4.4,
-      "recent_matches": []
-    },
-    {
       "name": "TSG Hoffenheim",
       "id": "7911",
       "rank": 15,
       "points": 12,
-      "played": 10,
+      "played": 11,
       "wins": 4,
       "draws": 0,
-      "losses": 6,
+      "losses": 7,
       "goals_for": 16,
-      "goals_against": 18,
-      "goal_diff": -2,
-      "avg_scored": 1.6,
-      "avg_conceded": 1.8,
-      "win_rate": 40.0,
+      "goals_against": 22,
+      "goal_diff": -6,
+      "avg_scored": 1.45,
+      "avg_conceded": 2.0,
+      "win_rate": 36.4,
       "matches": [],
-      "home_avg_scored": 1.6,
-      "home_avg_conceded": 1.8,
-      "away_avg_scored": 1.6,
-      "away_avg_conceded": 1.8,
+      "home_avg_scored": 1.45,
+      "home_avg_conceded": 2.0,
+      "away_avg_scored": 1.45,
+      "away_avg_conceded": 2.0,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.4,
+      "recent_goals_avg": 3.45,
       "recent_matches": []
     },
     {
@@ -495,198 +495,16 @@
   "upcoming_matches": [
     {
       "league": "German Bundesliga",
-      "event_id": 1028230567,
-      "home": "SC Freiburg",
-      "away": "RB Leipzig",
-      "date": "29.11.2026",
-      "time": "17:30",
-      "odds": "MS1: 2.60 | X: 3.75 | MS2: 2.40",
-      "odds_detail": {
-        "ms1": 2.6,
-        "x": 3.75,
-        "ms2": 2.4
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 2.4,
-        "x": 3.75,
-        "ms2": 2.55
-      },
-      "current_odds": {
-        "ms1": 2.6,
-        "x": 3.75,
-        "ms2": 2.4
-      },
-      "odds_change_pct": {
-        "ms1": 8.33,
-        "x": 0.0,
-        "ms2": -5.88
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-19T22:44:00.118483+03:00",
-          "ms1": 2.4,
-          "x": 3.75,
-          "ms2": 2.55
-        },
-        {
-          "timestamp": "2026-11-21T21:26:34.356304+03:00",
-          "ms1": 2.38,
-          "x": 3.85,
-          "ms2": 2.55
-        },
-        {
-          "timestamp": "2026-11-23T07:41:37.430540+03:00",
-          "ms1": 2.5,
-          "x": 3.75,
-          "ms2": 2.45
-        },
-        {
-          "timestamp": "2026-11-25T00:42:28.870523+03:00",
-          "ms1": 2.6,
-          "x": 3.75,
-          "ms2": 2.38
-        },
-        {
-          "timestamp": "2026-11-28T22:17:39.163173+03:00",
-          "ms1": 2.6,
-          "x": 3.75,
-          "ms2": 2.4
-        }
-      ],
-      "home_stats": {
-        "name": "SC Freiburg",
-        "home_avg_scored": 2.1,
-        "home_avg_conceded": 1.0,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.1,
-        "played": 10,
-        "rank": 3,
-        "points": 22,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "RB Leipzig",
-        "away_avg_scored": 3.2,
-        "away_avg_conceded": 1.4,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 4.6,
-        "played": 10,
-        "rank": 4,
-        "points": 21,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "German Bundesliga",
-      "event_id": 1028230564,
-      "home": "TSG Hoffenheim",
-      "away": "FC Augsburg",
-      "date": "29.11.2026",
-      "time": "19:30",
-      "odds": "MS1: 1.66 | X: 4.50 | MS2: 4.10",
-      "odds_detail": {
-        "ms1": 1.66,
-        "x": 4.5,
-        "ms2": 4.1
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.64,
-        "x": 4.4,
-        "ms2": 4.25
-      },
-      "current_odds": {
-        "ms1": 1.66,
-        "x": 4.5,
-        "ms2": 4.1
-      },
-      "odds_change_pct": {
-        "ms1": 1.22,
-        "x": 2.27,
-        "ms2": -3.53
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-19T22:44:00.118483+03:00",
-          "ms1": 1.64,
-          "x": 4.4,
-          "ms2": 4.25
-        },
-        {
-          "timestamp": "2026-11-21T21:26:34.356304+03:00",
-          "ms1": 1.63,
-          "x": 4.5,
-          "ms2": 4.25
-        },
-        {
-          "timestamp": "2026-11-22T21:48:58.286284+03:00",
-          "ms1": 1.63,
-          "x": 4.4,
-          "ms2": 4.3
-        },
-        {
-          "timestamp": "2026-11-24T02:02:05.556330+03:00",
-          "ms1": 1.67,
-          "x": 4.35,
-          "ms2": 4.1
-        },
-        {
-          "timestamp": "2026-11-25T00:42:28.870523+03:00",
-          "ms1": 1.68,
-          "x": 4.4,
-          "ms2": 4.0
-        },
-        {
-          "timestamp": "2026-11-26T23:41:23.198297+03:00",
-          "ms1": 1.66,
-          "x": 4.5,
-          "ms2": 4.1
-        }
-      ],
-      "home_stats": {
-        "name": "TSG Hoffenheim",
-        "home_avg_scored": 1.6,
-        "home_avg_conceded": 1.8,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.4,
-        "played": 10,
-        "rank": 15,
-        "points": 12,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "FC Augsburg",
-        "away_avg_scored": 2.3,
-        "away_avg_conceded": 2.1,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 4.4,
-        "played": 10,
-        "rank": 14,
-        "points": 12,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "German Bundesliga",
       "event_id": 1028230563,
       "home": "Borussia Dortmund",
       "away": "Bayer Leverkusen",
       "date": "29.11.2026",
       "time": "21:30",
-      "odds": "MS1: 2.07 | X: 3.75 | MS2: 3.10",
+      "odds": "MS1: 1.54 | X: 3.75 | MS2: 6.25",
       "odds_detail": {
-        "ms1": 2.07,
+        "ms1": 1.54,
         "x": 3.75,
-        "ms2": 3.1
+        "ms2": 6.25
       },
       "odds_available": true,
       "opening_odds": {
@@ -695,14 +513,14 @@
         "ms2": 3.1
       },
       "current_odds": {
-        "ms1": 2.07,
+        "ms1": 1.54,
         "x": 3.75,
-        "ms2": 3.1
+        "ms2": 6.25
       },
       "odds_change_pct": {
-        "ms1": 0.49,
+        "ms1": -25.24,
         "x": 0.0,
-        "ms2": 0.0
+        "ms2": 101.61
       },
       "odds_history": [
         {
@@ -716,6 +534,12 @@
           "ms1": 2.07,
           "x": 3.75,
           "ms2": 3.1
+        },
+        {
+          "timestamp": "2026-11-29T22:41:22.375823+03:00",
+          "ms1": 1.54,
+          "x": 3.75,
+          "ms2": 6.25
         }
       ],
       "home_stats": {
@@ -752,11 +576,11 @@
       "away": "SC Paderborn 07",
       "date": "04.12.2026",
       "time": "22:30",
-      "odds": "MS1: 1.14 | X: 8.00 | MS2: 14.00",
+      "odds": "MS1: 1.16 | X: 7.50 | MS2: 13.00",
       "odds_detail": {
-        "ms1": 1.14,
-        "x": 8.0,
-        "ms2": 14.0
+        "ms1": 1.16,
+        "x": 7.5,
+        "ms2": 13.0
       },
       "odds_available": true,
       "opening_odds": {
@@ -765,14 +589,14 @@
         "ms2": 26.0
       },
       "current_odds": {
-        "ms1": 1.14,
-        "x": 8.0,
-        "ms2": 14.0
+        "ms1": 1.16,
+        "x": 7.5,
+        "ms2": 13.0
       },
       "odds_change_pct": {
-        "ms1": 8.57,
-        "x": -38.46,
-        "ms2": -46.15
+        "ms1": 10.48,
+        "x": -42.31,
+        "ms2": -50.0
       },
       "odds_history": [
         {
@@ -798,6 +622,12 @@
           "ms1": 1.14,
           "x": 8.0,
           "ms2": 14.0
+        },
+        {
+          "timestamp": "2026-11-29T22:41:22.375823+03:00",
+          "ms1": 1.16,
+          "x": 7.5,
+          "ms2": 13.0
         }
       ],
       "home_stats": {
@@ -822,8 +652,148 @@
         "form": [],
         "recent_goals_avg": 2.9,
         "played": 11,
-        "rank": 10,
+        "rank": 11,
         "points": 13,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "German Bundesliga",
+      "event_id": 1028230621,
+      "home": "RB Leipzig",
+      "away": "Mainz",
+      "date": "05.12.2026",
+      "time": "17:30",
+      "odds": "MS1: 1.52 | X: 4.70 | MS2: 5.10",
+      "odds_detail": {
+        "ms1": 1.52,
+        "x": 4.7,
+        "ms2": 5.1
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 1.63,
+        "x": 4.35,
+        "ms2": 4.35
+      },
+      "current_odds": {
+        "ms1": 1.52,
+        "x": 4.7,
+        "ms2": 5.1
+      },
+      "odds_change_pct": {
+        "ms1": -6.75,
+        "x": 8.05,
+        "ms2": 17.24
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-11-25T23:49:42.105298+03:00",
+          "ms1": 1.63,
+          "x": 4.35,
+          "ms2": 4.35
+        },
+        {
+          "timestamp": "2026-11-26T23:41:23.198297+03:00",
+          "ms1": 1.52,
+          "x": 4.7,
+          "ms2": 5.1
+        }
+      ],
+      "home_stats": {
+        "name": "RB Leipzig",
+        "home_avg_scored": 3.09,
+        "home_avg_conceded": 1.45,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 4.54,
+        "played": 11,
+        "rank": 4,
+        "points": 22,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Mainz",
+        "away_avg_scored": 1.91,
+        "away_avg_conceded": 2.09,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 4.0,
+        "played": 11,
+        "rank": 12,
+        "points": 13,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "German Bundesliga",
+      "event_id": 1028230623,
+      "home": "Bayer Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "date": "05.12.2026",
+      "time": "17:30",
+      "odds": "MS1: 1.25 | X: 6.25 | MS2: 9.50",
+      "odds_detail": {
+        "ms1": 1.25,
+        "x": 6.25,
+        "ms2": 9.5
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 1.25,
+        "x": 6.1,
+        "ms2": 9.5
+      },
+      "current_odds": {
+        "ms1": 1.25,
+        "x": 6.25,
+        "ms2": 9.5
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 2.46,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-11-25T23:49:42.105298+03:00",
+          "ms1": 1.25,
+          "x": 6.1,
+          "ms2": 9.5
+        },
+        {
+          "timestamp": "2026-11-29T07:33:18.662781+03:00",
+          "ms1": 1.25,
+          "x": 6.25,
+          "ms2": 9.5
+        }
+      ],
+      "home_stats": {
+        "name": "Bayer Leverkusen",
+        "home_avg_scored": 2.4,
+        "home_avg_conceded": 1.7,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 4.1,
+        "played": 10,
+        "rank": 5,
+        "points": 19,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Borussia Mönchengladbach",
+        "away_avg_scored": 1.36,
+        "away_avg_conceded": 2.64,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 4.0,
+        "played": 11,
+        "rank": 18,
+        "points": 5,
         "recent_matches": []
       }
     },
@@ -834,11 +804,11 @@
       "away": "TSG Hoffenheim",
       "date": "05.12.2026",
       "time": "17:30",
-      "odds": "MS1: 1.96 | X: 3.85 | MS2: 3.30",
+      "odds": "MS1: 2.02 | X: 3.85 | MS2: 3.15",
       "odds_detail": {
-        "ms1": 1.96,
+        "ms1": 2.02,
         "x": 3.85,
-        "ms2": 3.3
+        "ms2": 3.15
       },
       "odds_available": true,
       "opening_odds": {
@@ -847,14 +817,14 @@
         "ms2": 3.3
       },
       "current_odds": {
-        "ms1": 1.96,
+        "ms1": 2.02,
         "x": 3.85,
-        "ms2": 3.3
+        "ms2": 3.15
       },
       "odds_change_pct": {
-        "ms1": 0.0,
+        "ms1": 3.06,
         "x": 0.0,
-        "ms2": 0.0
+        "ms2": -4.55
       },
       "odds_history": [
         {
@@ -862,30 +832,36 @@
           "ms1": 1.96,
           "x": 3.85,
           "ms2": 3.3
+        },
+        {
+          "timestamp": "2026-11-29T22:41:22.375823+03:00",
+          "ms1": 2.02,
+          "x": 3.85,
+          "ms2": 3.15
         }
       ],
       "home_stats": {
         "name": "SC Freiburg",
-        "home_avg_scored": 2.1,
-        "home_avg_conceded": 1.0,
+        "home_avg_scored": 2.09,
+        "home_avg_conceded": 1.09,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.1,
-        "played": 10,
+        "recent_goals_avg": 3.18,
+        "played": 11,
         "rank": 3,
-        "points": 22,
+        "points": 23,
         "recent_matches": []
       },
       "away_stats": {
         "name": "TSG Hoffenheim",
-        "away_avg_scored": 1.6,
-        "away_avg_conceded": 1.8,
+        "away_avg_scored": 1.45,
+        "away_avg_conceded": 2.0,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.4,
-        "played": 10,
+        "recent_goals_avg": 3.45,
+        "played": 11,
         "rank": 15,
         "points": 12,
         "recent_matches": []
@@ -936,15 +912,15 @@
       ],
       "home_stats": {
         "name": "FC Augsburg",
-        "home_avg_scored": 2.3,
-        "home_avg_conceded": 2.1,
+        "home_avg_scored": 2.45,
+        "home_avg_conceded": 1.91,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 4.4,
-        "played": 10,
-        "rank": 14,
-        "points": 12,
+        "recent_goals_avg": 4.36,
+        "played": 11,
+        "rank": 8,
+        "points": 15,
         "recent_matches": []
       },
       "away_stats": {
@@ -956,7 +932,7 @@
         "form": [],
         "recent_goals_avg": 2.81,
         "played": 11,
-        "rank": 9,
+        "rank": 10,
         "points": 13,
         "recent_matches": []
       }
@@ -1038,148 +1014,8 @@
         "form": [],
         "recent_goals_avg": 3.09,
         "played": 11,
-        "rank": 13,
+        "rank": 14,
         "points": 13,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "German Bundesliga",
-      "event_id": 1028230621,
-      "home": "RB Leipzig",
-      "away": "Mainz",
-      "date": "05.12.2026",
-      "time": "17:30",
-      "odds": "MS1: 1.52 | X: 4.70 | MS2: 5.10",
-      "odds_detail": {
-        "ms1": 1.52,
-        "x": 4.7,
-        "ms2": 5.1
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.63,
-        "x": 4.35,
-        "ms2": 4.35
-      },
-      "current_odds": {
-        "ms1": 1.52,
-        "x": 4.7,
-        "ms2": 5.1
-      },
-      "odds_change_pct": {
-        "ms1": -6.75,
-        "x": 8.05,
-        "ms2": 17.24
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-25T23:49:42.105298+03:00",
-          "ms1": 1.63,
-          "x": 4.35,
-          "ms2": 4.35
-        },
-        {
-          "timestamp": "2026-11-26T23:41:23.198297+03:00",
-          "ms1": 1.52,
-          "x": 4.7,
-          "ms2": 5.1
-        }
-      ],
-      "home_stats": {
-        "name": "RB Leipzig",
-        "home_avg_scored": 3.2,
-        "home_avg_conceded": 1.4,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 4.6,
-        "played": 10,
-        "rank": 4,
-        "points": 21,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Mainz",
-        "away_avg_scored": 1.91,
-        "away_avg_conceded": 2.09,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 4.0,
-        "played": 11,
-        "rank": 11,
-        "points": 13,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "German Bundesliga",
-      "event_id": 1028230623,
-      "home": "Bayer Leverkusen",
-      "away": "Borussia Mönchengladbach",
-      "date": "05.12.2026",
-      "time": "17:30",
-      "odds": "MS1: 1.25 | X: 6.25 | MS2: 9.50",
-      "odds_detail": {
-        "ms1": 1.25,
-        "x": 6.25,
-        "ms2": 9.5
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.25,
-        "x": 6.1,
-        "ms2": 9.5
-      },
-      "current_odds": {
-        "ms1": 1.25,
-        "x": 6.25,
-        "ms2": 9.5
-      },
-      "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 2.46,
-        "ms2": 0.0
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-25T23:49:42.105298+03:00",
-          "ms1": 1.25,
-          "x": 6.1,
-          "ms2": 9.5
-        },
-        {
-          "timestamp": "2026-11-29T07:33:18.662781+03:00",
-          "ms1": 1.25,
-          "x": 6.25,
-          "ms2": 9.5
-        }
-      ],
-      "home_stats": {
-        "name": "Bayer Leverkusen",
-        "home_avg_scored": 2.4,
-        "home_avg_conceded": 1.7,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 4.1,
-        "played": 10,
-        "rank": 5,
-        "points": 19,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Borussia Mönchengladbach",
-        "away_avg_scored": 1.36,
-        "away_avg_conceded": 2.64,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 4.0,
-        "played": 11,
-        "rank": 18,
-        "points": 5,
         "recent_matches": []
       }
     },
@@ -1357,7 +1193,7 @@
         "form": [],
         "recent_goals_avg": 3.73,
         "played": 11,
-        "rank": 12,
+        "rank": 13,
         "points": 13,
         "recent_matches": []
       },
@@ -1370,7 +1206,7 @@
         "form": [],
         "recent_goals_avg": 3.1,
         "played": 11,
-        "rank": 8,
+        "rank": 9,
         "points": 14,
         "recent_matches": []
       }
