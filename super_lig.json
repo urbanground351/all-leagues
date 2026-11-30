@@ -2,7 +2,7 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-11-29T22:41:21.305422+03:00",
+  "last_updated": "2026-11-30T08:02:14.599479+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -564,11 +564,11 @@
       "away": "Galatasaray",
       "date": "30.11.2026",
       "time": "21:00",
-      "odds": "MS1: 2.02 | X: 3.65 | MS2: 3.10",
+      "odds": "MS1: 2.02 | X: 3.80 | MS2: 2.95",
       "odds_detail": {
         "ms1": 2.02,
-        "x": 3.65,
-        "ms2": 3.1
+        "x": 3.8,
+        "ms2": 2.95
       },
       "odds_available": true,
       "opening_odds": {
@@ -578,13 +578,13 @@
       },
       "current_odds": {
         "ms1": 2.02,
-        "x": 3.65,
-        "ms2": 3.1
+        "x": 3.8,
+        "ms2": 2.95
       },
       "odds_change_pct": {
         "ms1": 5.76,
-        "x": -1.35,
-        "ms2": -8.82
+        "x": 2.7,
+        "ms2": -13.24
       },
       "odds_history": [
         {
@@ -616,6 +616,12 @@
           "ms1": 2.02,
           "x": 3.65,
           "ms2": 3.1
+        },
+        {
+          "timestamp": "2026-11-30T08:02:14.599479+03:00",
+          "ms1": 2.02,
+          "x": 3.8,
+          "ms2": 2.95
         }
       ],
       "home_stats": {

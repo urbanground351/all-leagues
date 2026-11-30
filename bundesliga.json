@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-11-29T22:41:22.375823+03:00",
+  "last_updated": "2026-11-30T08:02:15.486447+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -10,26 +10,26 @@
       "id": "124",
       "rank": 1,
       "points": 24,
-      "played": 10,
+      "played": 11,
       "wins": 7,
       "draws": 3,
-      "losses": 0,
-      "goals_for": 17,
-      "goals_against": 7,
-      "goal_diff": 10,
-      "avg_scored": 1.7,
-      "avg_conceded": 0.7,
-      "win_rate": 70.0,
+      "losses": 1,
+      "goals_for": 18,
+      "goals_against": 9,
+      "goal_diff": 9,
+      "avg_scored": 1.64,
+      "avg_conceded": 0.82,
+      "win_rate": 63.6,
       "matches": [],
-      "home_avg_scored": 1.7,
-      "home_avg_conceded": 0.7,
-      "away_avg_scored": 1.7,
-      "away_avg_conceded": 0.7,
+      "home_avg_scored": 1.64,
+      "home_avg_conceded": 0.82,
+      "away_avg_scored": 1.64,
+      "away_avg_conceded": 0.82,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.4,
+      "recent_goals_avg": 2.46,
       "recent_matches": []
     },
     {
@@ -117,27 +117,27 @@
       "name": "Bayer Leverkusen",
       "id": "131",
       "rank": 5,
-      "points": 19,
-      "played": 10,
-      "wins": 6,
+      "points": 22,
+      "played": 11,
+      "wins": 7,
       "draws": 1,
       "losses": 3,
-      "goals_for": 24,
-      "goals_against": 17,
-      "goal_diff": 7,
-      "avg_scored": 2.4,
-      "avg_conceded": 1.7,
-      "win_rate": 60.0,
+      "goals_for": 26,
+      "goals_against": 18,
+      "goal_diff": 8,
+      "avg_scored": 2.36,
+      "avg_conceded": 1.64,
+      "win_rate": 63.6,
       "matches": [],
-      "home_avg_scored": 2.4,
-      "home_avg_conceded": 1.7,
-      "away_avg_scored": 2.4,
-      "away_avg_conceded": 1.7,
+      "home_avg_scored": 2.36,
+      "home_avg_conceded": 1.64,
+      "away_avg_scored": 2.36,
+      "away_avg_conceded": 1.64,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 4.1,
+      "recent_goals_avg": 4.0,
       "recent_matches": []
     },
     {
@@ -495,82 +495,6 @@
   "upcoming_matches": [
     {
       "league": "German Bundesliga",
-      "event_id": 1028230563,
-      "home": "Borussia Dortmund",
-      "away": "Bayer Leverkusen",
-      "date": "29.11.2026",
-      "time": "21:30",
-      "odds": "MS1: 1.54 | X: 3.75 | MS2: 6.25",
-      "odds_detail": {
-        "ms1": 1.54,
-        "x": 3.75,
-        "ms2": 6.25
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 2.06,
-        "x": 3.75,
-        "ms2": 3.1
-      },
-      "current_odds": {
-        "ms1": 1.54,
-        "x": 3.75,
-        "ms2": 6.25
-      },
-      "odds_change_pct": {
-        "ms1": -25.24,
-        "x": 0.0,
-        "ms2": 101.61
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-19T22:44:00.118483+03:00",
-          "ms1": 2.06,
-          "x": 3.75,
-          "ms2": 3.1
-        },
-        {
-          "timestamp": "2026-11-25T23:49:42.105298+03:00",
-          "ms1": 2.07,
-          "x": 3.75,
-          "ms2": 3.1
-        },
-        {
-          "timestamp": "2026-11-29T22:41:22.375823+03:00",
-          "ms1": 1.54,
-          "x": 3.75,
-          "ms2": 6.25
-        }
-      ],
-      "home_stats": {
-        "name": "Borussia Dortmund",
-        "home_avg_scored": 1.7,
-        "home_avg_conceded": 0.7,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.4,
-        "played": 10,
-        "rank": 1,
-        "points": 24,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Bayer Leverkusen",
-        "away_avg_scored": 2.4,
-        "away_avg_conceded": 1.7,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 4.1,
-        "played": 10,
-        "rank": 5,
-        "points": 19,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "German Bundesliga",
       "event_id": 1028230622,
       "home": "Bayern Munich",
       "away": "SC Paderborn 07",
@@ -772,15 +696,15 @@
       ],
       "home_stats": {
         "name": "Bayer Leverkusen",
-        "home_avg_scored": 2.4,
-        "home_avg_conceded": 1.7,
+        "home_avg_scored": 2.36,
+        "home_avg_conceded": 1.64,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 4.1,
-        "played": 10,
+        "recent_goals_avg": 4.0,
+        "played": 11,
         "rank": 5,
-        "points": 19,
+        "points": 22,
         "recent_matches": []
       },
       "away_stats": {
@@ -804,11 +728,11 @@
       "away": "TSG Hoffenheim",
       "date": "05.12.2026",
       "time": "17:30",
-      "odds": "MS1: 2.02 | X: 3.85 | MS2: 3.15",
+      "odds": "MS1: 1.96 | X: 3.85 | MS2: 3.30",
       "odds_detail": {
-        "ms1": 2.02,
+        "ms1": 1.96,
         "x": 3.85,
-        "ms2": 3.15
+        "ms2": 3.3
       },
       "odds_available": true,
       "opening_odds": {
@@ -817,14 +741,14 @@
         "ms2": 3.3
       },
       "current_odds": {
-        "ms1": 2.02,
+        "ms1": 1.96,
         "x": 3.85,
-        "ms2": 3.15
+        "ms2": 3.3
       },
       "odds_change_pct": {
-        "ms1": 3.06,
+        "ms1": 0.0,
         "x": 0.0,
-        "ms2": -4.55
+        "ms2": 0.0
       },
       "odds_history": [
         {
@@ -838,6 +762,12 @@
           "ms1": 2.02,
           "x": 3.85,
           "ms2": 3.15
+        },
+        {
+          "timestamp": "2026-11-30T08:02:15.486447+03:00",
+          "ms1": 1.96,
+          "x": 3.85,
+          "ms2": 3.3
         }
       ],
       "home_stats": {
@@ -1135,13 +1065,13 @@
       },
       "away_stats": {
         "name": "Borussia Dortmund",
-        "away_avg_scored": 1.7,
-        "away_avg_conceded": 0.7,
+        "away_avg_scored": 1.64,
+        "away_avg_conceded": 0.82,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.4,
-        "played": 10,
+        "recent_goals_avg": 2.46,
+        "played": 11,
         "rank": 1,
         "points": 24,
         "recent_matches": []
