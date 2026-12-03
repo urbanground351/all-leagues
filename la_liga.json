@@ -2,88 +2,88 @@
   "league": "Spanish LALIGA",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-02T12:43:55.496463+03:00",
+  "last_updated": "2026-12-03T17:06:01.990957+03:00",
   "total_teams": 20,
   "teams": [
     {
       "name": "Barcelona",
       "id": "83",
       "rank": 1,
-      "points": 39,
-      "played": 14,
-      "wins": 13,
+      "points": 42,
+      "played": 15,
+      "wins": 14,
       "draws": 0,
       "losses": 1,
-      "goals_for": 56,
-      "goals_against": 16,
-      "goal_diff": 40,
-      "avg_scored": 4.0,
-      "avg_conceded": 1.14,
-      "win_rate": 92.9,
+      "goals_for": 58,
+      "goals_against": 17,
+      "goal_diff": 41,
+      "avg_scored": 3.87,
+      "avg_conceded": 1.13,
+      "win_rate": 93.3,
       "matches": [],
-      "home_avg_scored": 4.0,
-      "home_avg_conceded": 1.14,
-      "away_avg_scored": 4.0,
-      "away_avg_conceded": 1.14,
+      "home_avg_scored": 3.87,
+      "home_avg_conceded": 1.13,
+      "away_avg_scored": 3.87,
+      "away_avg_conceded": 1.13,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 5.14,
-      "recent_matches": []
-    },
-    {
-      "name": "Atlético Madrid",
-      "id": "1068",
-      "rank": 2,
-      "points": 34,
-      "played": 14,
-      "wins": 11,
-      "draws": 1,
-      "losses": 2,
-      "goals_for": 29,
-      "goals_against": 12,
-      "goal_diff": 17,
-      "avg_scored": 2.07,
-      "avg_conceded": 0.86,
-      "win_rate": 78.6,
-      "matches": [],
-      "home_avg_scored": 2.07,
-      "home_avg_conceded": 0.86,
-      "away_avg_scored": 2.07,
-      "away_avg_conceded": 0.86,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 2.93,
+      "recent_goals_avg": 5.0,
       "recent_matches": []
     },
     {
       "name": "Real Madrid",
       "id": "86",
-      "rank": 3,
-      "points": 33,
-      "played": 14,
-      "wins": 11,
+      "rank": 2,
+      "points": 36,
+      "played": 15,
+      "wins": 12,
       "draws": 0,
       "losses": 3,
-      "goals_for": 34,
+      "goals_for": 38,
       "goals_against": 13,
-      "goal_diff": 21,
-      "avg_scored": 2.43,
-      "avg_conceded": 0.93,
-      "win_rate": 78.6,
+      "goal_diff": 25,
+      "avg_scored": 2.53,
+      "avg_conceded": 0.87,
+      "win_rate": 80.0,
       "matches": [],
-      "home_avg_scored": 2.43,
+      "home_avg_scored": 2.53,
+      "home_avg_conceded": 0.87,
+      "away_avg_scored": 2.53,
+      "away_avg_conceded": 0.87,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 3.4,
+      "recent_matches": []
+    },
+    {
+      "name": "Atlético Madrid",
+      "id": "1068",
+      "rank": 3,
+      "points": 34,
+      "played": 15,
+      "wins": 11,
+      "draws": 1,
+      "losses": 3,
+      "goals_for": 30,
+      "goals_against": 14,
+      "goal_diff": 16,
+      "avg_scored": 2.0,
+      "avg_conceded": 0.93,
+      "win_rate": 73.3,
+      "matches": [],
+      "home_avg_scored": 2.0,
       "home_avg_conceded": 0.93,
-      "away_avg_scored": 2.43,
+      "away_avg_scored": 2.0,
       "away_avg_conceded": 0.93,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.36,
+      "recent_goals_avg": 2.93,
       "recent_matches": []
     },
     {
@@ -145,26 +145,26 @@
       "id": "89",
       "rank": 6,
       "points": 22,
-      "played": 14,
+      "played": 15,
       "wins": 7,
       "draws": 1,
-      "losses": 6,
+      "losses": 7,
       "goals_for": 25,
-      "goals_against": 27,
-      "goal_diff": -2,
-      "avg_scored": 1.79,
-      "avg_conceded": 1.93,
-      "win_rate": 50.0,
+      "goals_against": 31,
+      "goal_diff": -6,
+      "avg_scored": 1.67,
+      "avg_conceded": 2.07,
+      "win_rate": 46.7,
       "matches": [],
-      "home_avg_scored": 1.79,
-      "home_avg_conceded": 1.93,
-      "away_avg_scored": 1.79,
-      "away_avg_conceded": 1.93,
+      "home_avg_scored": 1.67,
+      "home_avg_conceded": 2.07,
+      "away_avg_scored": 1.67,
+      "away_avg_conceded": 2.07,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.72,
+      "recent_goals_avg": 3.74,
       "recent_matches": []
     },
     {
@@ -549,224 +549,6 @@
   "upcoming_matches": [
     {
       "league": "Spanish LALIGA",
-      "event_id": 1028209335,
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "date": "02.12.2026",
-      "time": "21:00",
-      "odds": "MS1: 6.50 | X: 5.40 | MS2: 1.40",
-      "odds_detail": {
-        "ms1": 6.5,
-        "x": 5.4,
-        "ms2": 1.4
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 6.75,
-        "x": 5.4,
-        "ms2": 1.38
-      },
-      "current_odds": {
-        "ms1": 6.5,
-        "x": 5.4,
-        "ms2": 1.4
-      },
-      "odds_change_pct": {
-        "ms1": -3.7,
-        "x": 0.0,
-        "ms2": 1.45
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-24T02:02:05.245801+03:00",
-          "ms1": 6.75,
-          "x": 5.4,
-          "ms2": 1.38
-        },
-        {
-          "timestamp": "2026-11-24T10:33:13.173551+03:00",
-          "ms1": 6.5,
-          "x": 5.4,
-          "ms2": 1.4
-        },
-        {
-          "timestamp": "2026-11-25T00:42:28.598223+03:00",
-          "ms1": 6.75,
-          "x": 5.5,
-          "ms2": 1.38
-        },
-        {
-          "timestamp": "2026-11-26T23:41:22.976096+03:00",
-          "ms1": 6.75,
-          "x": 5.6,
-          "ms2": 1.38
-        },
-        {
-          "timestamp": "2026-11-29T07:33:18.473679+03:00",
-          "ms1": 6.5,
-          "x": 5.6,
-          "ms2": 1.38
-        },
-        {
-          "timestamp": "2026-11-29T22:41:22.114298+03:00",
-          "ms1": 5.8,
-          "x": 5.0,
-          "ms2": 1.47
-        },
-        {
-          "timestamp": "2026-12-01T03:37:29.106518+03:00",
-          "ms1": 5.75,
-          "x": 5.0,
-          "ms2": 1.47
-        },
-        {
-          "timestamp": "2026-12-02T12:43:55.496463+03:00",
-          "ms1": 6.5,
-          "x": 5.4,
-          "ms2": 1.4
-        }
-      ],
-      "home_stats": {
-        "name": "Real Sociedad",
-        "home_avg_scored": 1.79,
-        "home_avg_conceded": 1.93,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.72,
-        "played": 14,
-        "rank": 6,
-        "points": 22,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Real Madrid",
-        "away_avg_scored": 2.43,
-        "away_avg_conceded": 0.93,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.36,
-        "played": 14,
-        "rank": 3,
-        "points": 33,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
-      "event_id": 1028209348,
-      "home": "Barcelona",
-      "away": "Atlético Madrid",
-      "date": "02.12.2026",
-      "time": "23:30",
-      "odds": "MS1: 1.40 | X: 5.25 | MS2: 6.75",
-      "odds_detail": {
-        "ms1": 1.4,
-        "x": 5.25,
-        "ms2": 6.75
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.44,
-        "x": 5.4,
-        "ms2": 5.75
-      },
-      "current_odds": {
-        "ms1": 1.4,
-        "x": 5.25,
-        "ms2": 6.75
-      },
-      "odds_change_pct": {
-        "ms1": -2.78,
-        "x": -2.78,
-        "ms2": 17.39
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-24T02:02:05.245801+03:00",
-          "ms1": 1.44,
-          "x": 5.4,
-          "ms2": 5.75
-        },
-        {
-          "timestamp": "2026-11-25T00:42:28.598223+03:00",
-          "ms1": 1.43,
-          "x": 5.5,
-          "ms2": 5.8
-        },
-        {
-          "timestamp": "2026-11-25T23:49:41.865240+03:00",
-          "ms1": 1.44,
-          "x": 5.5,
-          "ms2": 5.6
-        },
-        {
-          "timestamp": "2026-11-26T08:54:55.644256+03:00",
-          "ms1": 1.41,
-          "x": 5.6,
-          "ms2": 6.0
-        },
-        {
-          "timestamp": "2026-11-27T23:27:41.581724+03:00",
-          "ms1": 1.42,
-          "x": 5.5,
-          "ms2": 6.0
-        },
-        {
-          "timestamp": "2026-11-29T07:33:18.473679+03:00",
-          "ms1": 1.41,
-          "x": 5.6,
-          "ms2": 6.0
-        },
-        {
-          "timestamp": "2026-11-30T08:02:15.292327+03:00",
-          "ms1": 1.41,
-          "x": 5.5,
-          "ms2": 6.1
-        },
-        {
-          "timestamp": "2026-12-01T03:37:29.106518+03:00",
-          "ms1": 1.38,
-          "x": 5.75,
-          "ms2": 6.4
-        },
-        {
-          "timestamp": "2026-12-02T12:43:55.496463+03:00",
-          "ms1": 1.4,
-          "x": 5.25,
-          "ms2": 6.75
-        }
-      ],
-      "home_stats": {
-        "name": "Barcelona",
-        "home_avg_scored": 4.0,
-        "home_avg_conceded": 1.14,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 5.14,
-        "played": 14,
-        "rank": 1,
-        "points": 39,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Atlético Madrid",
-        "away_avg_scored": 2.07,
-        "away_avg_conceded": 0.86,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.93,
-        "played": 14,
-        "rank": 2,
-        "points": 34,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
       "event_id": 1028209160,
       "home": "Alavés",
       "away": "Espanyol",
@@ -1042,11 +824,11 @@
       "away": "Real Sociedad",
       "date": "05.12.2026",
       "time": "20:30",
-      "odds": "MS1: 1.70 | X: 4.40 | MS2: 4.20",
+      "odds": "MS1: 1.70 | X: 4.35 | MS2: 4.25",
       "odds_detail": {
         "ms1": 1.7,
-        "x": 4.4,
-        "ms2": 4.2
+        "x": 4.35,
+        "ms2": 4.25
       },
       "odds_available": true,
       "opening_odds": {
@@ -1056,13 +838,13 @@
       },
       "current_odds": {
         "ms1": 1.7,
-        "x": 4.4,
-        "ms2": 4.2
+        "x": 4.35,
+        "ms2": 4.25
       },
       "odds_change_pct": {
         "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "x": -1.14,
+        "ms2": 1.19
       },
       "odds_history": [
         {
@@ -1094,6 +876,12 @@
           "ms1": 1.7,
           "x": 4.4,
           "ms2": 4.2
+        },
+        {
+          "timestamp": "2026-12-03T17:06:01.990957+03:00",
+          "ms1": 1.7,
+          "x": 4.35,
+          "ms2": 4.25
         }
       ],
       "home_stats": {
@@ -1111,13 +899,13 @@
       },
       "away_stats": {
         "name": "Real Sociedad",
-        "away_avg_scored": 1.79,
-        "away_avg_conceded": 1.93,
+        "away_avg_scored": 1.67,
+        "away_avg_conceded": 2.07,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.72,
-        "played": 14,
+        "recent_goals_avg": 3.74,
+        "played": 15,
         "rank": 6,
         "points": 22,
         "recent_matches": []
@@ -1130,11 +918,11 @@
       "away": "Celta Vigo",
       "date": "05.12.2026",
       "time": "23:00",
-      "odds": "MS1: 1.09 | X: 11.00 | MS2: 21.00",
+      "odds": "MS1: 1.12 | X: 9.50 | MS2: 17.00",
       "odds_detail": {
-        "ms1": 1.09,
-        "x": 11.0,
-        "ms2": 21.0
+        "ms1": 1.12,
+        "x": 9.5,
+        "ms2": 17.0
       },
       "odds_available": true,
       "opening_odds": {
@@ -1143,14 +931,14 @@
         "ms2": 19.0
       },
       "current_odds": {
-        "ms1": 1.09,
-        "x": 11.0,
-        "ms2": 21.0
+        "ms1": 1.12,
+        "x": 9.5,
+        "ms2": 17.0
       },
       "odds_change_pct": {
-        "ms1": -0.91,
-        "x": 4.76,
-        "ms2": 10.53
+        "ms1": 1.82,
+        "x": -9.52,
+        "ms2": -10.53
       },
       "odds_history": [
         {
@@ -1176,19 +964,25 @@
           "ms1": 1.09,
           "x": 11.0,
           "ms2": 21.0
+        },
+        {
+          "timestamp": "2026-12-03T17:06:01.990957+03:00",
+          "ms1": 1.12,
+          "x": 9.5,
+          "ms2": 17.0
         }
       ],
       "home_stats": {
         "name": "Barcelona",
-        "home_avg_scored": 4.0,
-        "home_avg_conceded": 1.14,
+        "home_avg_scored": 3.87,
+        "home_avg_conceded": 1.13,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 5.14,
-        "played": 14,
+        "recent_goals_avg": 5.0,
+        "played": 15,
         "rank": 1,
-        "points": 39,
+        "points": 42,
         "recent_matches": []
       },
       "away_stats": {
@@ -1212,10 +1006,10 @@
       "away": "Elche",
       "date": "06.12.2026",
       "time": "16:00",
-      "odds": "MS1: 2.07 | X: 3.50 | MS2: 3.45",
+      "odds": "MS1: 2.10 | X: 3.45 | MS2: 3.45",
       "odds_detail": {
-        "ms1": 2.07,
-        "x": 3.5,
+        "ms1": 2.1,
+        "x": 3.45,
         "ms2": 3.45
       },
       "odds_available": true,
@@ -1225,13 +1019,13 @@
         "ms2": 3.45
       },
       "current_odds": {
-        "ms1": 2.07,
-        "x": 3.5,
+        "ms1": 2.1,
+        "x": 3.45,
         "ms2": 3.45
       },
       "odds_change_pct": {
-        "ms1": 0.49,
-        "x": -1.41,
+        "ms1": 1.94,
+        "x": -2.82,
         "ms2": 0.0
       },
       "odds_history": [
@@ -1263,6 +1057,12 @@
           "timestamp": "2026-12-02T12:43:55.496463+03:00",
           "ms1": 2.07,
           "x": 3.5,
+          "ms2": 3.45
+        },
+        {
+          "timestamp": "2026-12-03T17:06:01.990957+03:00",
+          "ms1": 2.1,
+          "x": 3.45,
           "ms2": 3.45
         }
       ],
@@ -1300,11 +1100,11 @@
       "away": "Real Madrid",
       "date": "06.12.2026",
       "time": "18:15",
-      "odds": "MS1: 4.70 | X: 4.40 | MS2: 1.62",
+      "odds": "MS1: 5.00 | X: 4.40 | MS2: 1.60",
       "odds_detail": {
-        "ms1": 4.7,
+        "ms1": 5.0,
         "x": 4.4,
-        "ms2": 1.62
+        "ms2": 1.6
       },
       "odds_available": true,
       "opening_odds": {
@@ -1313,14 +1113,14 @@
         "ms2": 1.65
       },
       "current_odds": {
-        "ms1": 4.7,
+        "ms1": 5.0,
         "x": 4.4,
-        "ms2": 1.62
+        "ms2": 1.6
       },
       "odds_change_pct": {
-        "ms1": 2.17,
+        "ms1": 8.7,
         "x": 2.33,
-        "ms2": -1.82
+        "ms2": -3.03
       },
       "odds_history": [
         {
@@ -1358,6 +1158,12 @@
           "ms1": 4.7,
           "x": 4.4,
           "ms2": 1.62
+        },
+        {
+          "timestamp": "2026-12-03T17:06:01.990957+03:00",
+          "ms1": 5.0,
+          "x": 4.4,
+          "ms2": 1.6
         }
       ],
       "home_stats": {
@@ -1375,15 +1181,15 @@
       },
       "away_stats": {
         "name": "Real Madrid",
-        "away_avg_scored": 2.43,
-        "away_avg_conceded": 0.93,
+        "away_avg_scored": 2.53,
+        "away_avg_conceded": 0.87,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.36,
-        "played": 14,
-        "rank": 3,
-        "points": 33,
+        "recent_goals_avg": 3.4,
+        "played": 15,
+        "rank": 2,
+        "points": 36,
         "recent_matches": []
       }
     },
@@ -1394,10 +1200,10 @@
       "away": "Valencia",
       "date": "06.12.2026",
       "time": "20:30",
-      "odds": "MS1: 2.38 | X: 3.10 | MS2: 3.25",
+      "odds": "MS1: 2.40 | X: 2.95 | MS2: 3.25",
       "odds_detail": {
-        "ms1": 2.38,
-        "x": 3.1,
+        "ms1": 2.4,
+        "x": 2.95,
         "ms2": 3.25
       },
       "odds_available": true,
@@ -1407,13 +1213,13 @@
         "ms2": 3.25
       },
       "current_odds": {
-        "ms1": 2.38,
-        "x": 3.1,
+        "ms1": 2.4,
+        "x": 2.95,
         "ms2": 3.25
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 1.64,
+        "ms1": 0.84,
+        "x": -3.28,
         "ms2": 0.0
       },
       "odds_history": [
@@ -1439,6 +1245,12 @@
           "timestamp": "2026-12-02T12:43:55.496463+03:00",
           "ms1": 2.38,
           "x": 3.1,
+          "ms2": 3.25
+        },
+        {
+          "timestamp": "2026-12-03T17:06:01.990957+03:00",
+          "ms1": 2.4,
+          "x": 2.95,
           "ms2": 3.25
         }
       ],
@@ -1526,14 +1338,14 @@
       ],
       "home_stats": {
         "name": "Atlético Madrid",
-        "home_avg_scored": 2.07,
-        "home_avg_conceded": 0.86,
+        "home_avg_scored": 2.0,
+        "home_avg_conceded": 0.93,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
         "recent_goals_avg": 2.93,
-        "played": 14,
-        "rank": 2,
+        "played": 15,
+        "rank": 3,
         "points": 34,
         "recent_matches": []
       },
@@ -1756,10 +1568,10 @@
       "away": "Rayo Vallecano",
       "date": "12.12.2026",
       "time": "18:15",
-      "odds": "MS1: 1.61 | X: 4.25 | MS2: 5.00",
+      "odds": "MS1: 1.62 | X: 4.20 | MS2: 5.00",
       "odds_detail": {
-        "ms1": 1.61,
-        "x": 4.25,
+        "ms1": 1.62,
+        "x": 4.2,
         "ms2": 5.0
       },
       "odds_available": true,
@@ -1769,13 +1581,13 @@
         "ms2": 5.0
       },
       "current_odds": {
-        "ms1": 1.61,
-        "x": 4.25,
+        "ms1": 1.62,
+        "x": 4.2,
         "ms2": 5.0
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
+        "ms1": 0.62,
+        "x": -1.18,
         "ms2": 0.0
       },
       "odds_history": [
@@ -1783,6 +1595,12 @@
           "timestamp": "2026-12-02T12:43:55.496463+03:00",
           "ms1": 1.61,
           "x": 4.25,
+          "ms2": 5.0
+        },
+        {
+          "timestamp": "2026-12-03T17:06:01.990957+03:00",
+          "ms1": 1.62,
+          "x": 4.2,
           "ms2": 5.0
         }
       ],
@@ -1865,15 +1683,15 @@
       },
       "away_stats": {
         "name": "Barcelona",
-        "away_avg_scored": 4.0,
-        "away_avg_conceded": 1.14,
+        "away_avg_scored": 3.87,
+        "away_avg_conceded": 1.13,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 5.14,
-        "played": 14,
+        "recent_goals_avg": 5.0,
+        "played": 15,
         "rank": 1,
-        "points": 39,
+        "points": 42,
         "recent_matches": []
       }
     },
@@ -1980,14 +1798,14 @@
       ],
       "home_stats": {
         "name": "Atlético Madrid",
-        "home_avg_scored": 2.07,
-        "home_avg_conceded": 0.86,
+        "home_avg_scored": 2.0,
+        "home_avg_conceded": 0.93,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
         "recent_goals_avg": 2.93,
-        "played": 14,
-        "rank": 2,
+        "played": 15,
+        "rank": 3,
         "points": 34,
         "recent_matches": []
       },
@@ -2108,13 +1926,13 @@
       ],
       "home_stats": {
         "name": "Real Sociedad",
-        "home_avg_scored": 1.79,
-        "home_avg_conceded": 1.93,
+        "home_avg_scored": 1.67,
+        "home_avg_conceded": 2.07,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.72,
-        "played": 14,
+        "recent_goals_avg": 3.74,
+        "played": 15,
         "rank": 6,
         "points": 22,
         "recent_matches": []
@@ -2140,11 +1958,11 @@
       "away": "Osasuna",
       "date": "13.12.2026",
       "time": "23:00",
-      "odds": "MS1: 1.11 | X: 10.00 | MS2: 19.00",
+      "odds": "MS1: 1.12 | X: 9.50 | MS2: 18.00",
       "odds_detail": {
-        "ms1": 1.11,
-        "x": 10.0,
-        "ms2": 19.0
+        "ms1": 1.12,
+        "x": 9.5,
+        "ms2": 18.0
       },
       "odds_available": true,
       "opening_odds": {
@@ -2153,14 +1971,14 @@
         "ms2": 19.0
       },
       "current_odds": {
-        "ms1": 1.11,
-        "x": 10.0,
-        "ms2": 19.0
+        "ms1": 1.12,
+        "x": 9.5,
+        "ms2": 18.0
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": 0.9,
+        "x": -5.0,
+        "ms2": -5.26
       },
       "odds_history": [
         {
@@ -2168,19 +1986,25 @@
           "ms1": 1.11,
           "x": 10.0,
           "ms2": 19.0
+        },
+        {
+          "timestamp": "2026-12-03T17:06:01.990957+03:00",
+          "ms1": 1.12,
+          "x": 9.5,
+          "ms2": 18.0
         }
       ],
       "home_stats": {
         "name": "Real Madrid",
-        "home_avg_scored": 2.43,
-        "home_avg_conceded": 0.93,
+        "home_avg_scored": 2.53,
+        "home_avg_conceded": 0.87,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.36,
-        "played": 14,
-        "rank": 3,
-        "points": 33,
+        "recent_goals_avg": 3.4,
+        "played": 15,
+        "rank": 2,
+        "points": 36,
         "recent_matches": []
       },
       "away_stats": {
