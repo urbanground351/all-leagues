@@ -2,7 +2,7 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-04T23:28:36.647903+03:00",
+  "last_updated": "2026-12-05T08:09:08.060303+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -938,11 +938,11 @@
       "away": "Çorum FK",
       "date": "06.12.2026",
       "time": "19:00",
-      "odds": "MS1: 1.43 | X: 4.75 | MS2: 6.40",
+      "odds": "MS1: 1.35 | X: 5.20 | MS2: 7.50",
       "odds_detail": {
-        "ms1": 1.43,
-        "x": 4.75,
-        "ms2": 6.4
+        "ms1": 1.35,
+        "x": 5.2,
+        "ms2": 7.5
       },
       "odds_available": true,
       "opening_odds": {
@@ -951,14 +951,14 @@
         "ms2": 6.5
       },
       "current_odds": {
-        "ms1": 1.43,
-        "x": 4.75,
-        "ms2": 6.4
+        "ms1": 1.35,
+        "x": 5.2,
+        "ms2": 7.5
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": -1.04,
-        "ms2": -1.54
+        "ms1": -5.59,
+        "x": 8.33,
+        "ms2": 15.38
       },
       "odds_history": [
         {
@@ -972,6 +972,12 @@
           "ms1": 1.43,
           "x": 4.75,
           "ms2": 6.4
+        },
+        {
+          "timestamp": "2026-12-05T08:09:08.060303+03:00",
+          "ms1": 1.35,
+          "x": 5.2,
+          "ms2": 7.5
         }
       ],
       "home_stats": {
