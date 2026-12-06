@@ -2,13 +2,40 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-06T07:48:59.381114+03:00",
+  "last_updated": "2026-12-06T22:39:21.194472+03:00",
   "total_teams": 18,
   "teams": [
     {
+      "name": "Borussia Dortmund",
+      "id": "124",
+      "rank": 1,
+      "points": 27,
+      "played": 12,
+      "wins": 8,
+      "draws": 3,
+      "losses": 1,
+      "goals_for": 19,
+      "goals_against": 9,
+      "goal_diff": 10,
+      "avg_scored": 1.58,
+      "avg_conceded": 0.75,
+      "win_rate": 66.7,
+      "matches": [],
+      "home_avg_scored": 1.58,
+      "home_avg_conceded": 0.75,
+      "away_avg_scored": 1.58,
+      "away_avg_conceded": 0.75,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 2.33,
+      "recent_matches": []
+    },
+    {
       "name": "Bayern Munich",
       "id": "132",
-      "rank": 1,
+      "rank": 2,
       "points": 26,
       "played": 12,
       "wins": 7,
@@ -35,7 +62,7 @@
     {
       "name": "Bayer Leverkusen",
       "id": "131",
-      "rank": 2,
+      "rank": 3,
       "points": 25,
       "played": 12,
       "wins": 8,
@@ -62,7 +89,7 @@
     {
       "name": "SC Freiburg",
       "id": "126",
-      "rank": 3,
+      "rank": 4,
       "points": 24,
       "played": 12,
       "wins": 7,
@@ -84,33 +111,6 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 3.08,
-      "recent_matches": []
-    },
-    {
-      "name": "Borussia Dortmund",
-      "id": "124",
-      "rank": 4,
-      "points": 24,
-      "played": 11,
-      "wins": 7,
-      "draws": 3,
-      "losses": 1,
-      "goals_for": 18,
-      "goals_against": 9,
-      "goal_diff": 9,
-      "avg_scored": 1.64,
-      "avg_conceded": 0.82,
-      "win_rate": 63.6,
-      "matches": [],
-      "home_avg_scored": 1.64,
-      "home_avg_conceded": 0.82,
-      "away_avg_scored": 1.64,
-      "away_avg_conceded": 0.82,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 2.46,
       "recent_matches": []
     },
     {
@@ -249,9 +249,36 @@
       "recent_matches": []
     },
     {
+      "name": "SV Elversberg",
+      "id": "10388",
+      "rank": 10,
+      "points": 16,
+      "played": 12,
+      "wins": 5,
+      "draws": 1,
+      "losses": 6,
+      "goals_for": 22,
+      "goals_against": 26,
+      "goal_diff": -4,
+      "avg_scored": 1.83,
+      "avg_conceded": 2.17,
+      "win_rate": 41.7,
+      "matches": [],
+      "home_avg_scored": 1.83,
+      "home_avg_conceded": 2.17,
+      "away_avg_scored": 1.83,
+      "away_avg_conceded": 2.17,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 4.0,
+      "recent_matches": []
+    },
+    {
       "name": "Hamburg SV",
       "id": "127",
-      "rank": 10,
+      "rank": 11,
       "points": 16,
       "played": 12,
       "wins": 5,
@@ -278,34 +305,34 @@
     {
       "name": "VfB Stuttgart",
       "id": "134",
-      "rank": 11,
+      "rank": 12,
       "points": 14,
-      "played": 11,
+      "played": 12,
       "wins": 4,
       "draws": 2,
-      "losses": 5,
-      "goals_for": 17,
-      "goals_against": 17,
-      "goal_diff": 0,
-      "avg_scored": 1.55,
-      "avg_conceded": 1.55,
-      "win_rate": 36.4,
+      "losses": 6,
+      "goals_for": 19,
+      "goals_against": 22,
+      "goal_diff": -3,
+      "avg_scored": 1.58,
+      "avg_conceded": 1.83,
+      "win_rate": 33.3,
       "matches": [],
-      "home_avg_scored": 1.55,
-      "home_avg_conceded": 1.55,
-      "away_avg_scored": 1.55,
-      "away_avg_conceded": 1.55,
+      "home_avg_scored": 1.58,
+      "home_avg_conceded": 1.83,
+      "away_avg_scored": 1.58,
+      "away_avg_conceded": 1.83,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.1,
+      "recent_goals_avg": 3.41,
       "recent_matches": []
     },
     {
       "name": "FC Cologne",
       "id": "122",
-      "rank": 12,
+      "rank": 13,
       "points": 13,
       "played": 12,
       "wins": 3,
@@ -332,7 +359,7 @@
     {
       "name": "SC Paderborn 07",
       "id": "3307",
-      "rank": 13,
+      "rank": 14,
       "points": 13,
       "played": 12,
       "wins": 3,
@@ -359,7 +386,7 @@
     {
       "name": "TSG Hoffenheim",
       "id": "7911",
-      "rank": 14,
+      "rank": 15,
       "points": 13,
       "played": 12,
       "wins": 4,
@@ -384,57 +411,30 @@
       "recent_matches": []
     },
     {
-      "name": "SV Elversberg",
-      "id": "10388",
-      "rank": 15,
-      "points": 13,
-      "played": 11,
-      "wins": 4,
-      "draws": 1,
-      "losses": 6,
-      "goals_for": 17,
-      "goals_against": 24,
-      "goal_diff": -7,
-      "avg_scored": 1.55,
-      "avg_conceded": 2.18,
-      "win_rate": 36.4,
-      "matches": [],
-      "home_avg_scored": 1.55,
-      "home_avg_conceded": 2.18,
-      "away_avg_scored": 1.55,
-      "away_avg_conceded": 2.18,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.73,
-      "recent_matches": []
-    },
-    {
       "name": "Schalke 04",
       "id": "133",
       "rank": 16,
       "points": 7,
-      "played": 11,
+      "played": 12,
       "wins": 1,
       "draws": 4,
-      "losses": 6,
+      "losses": 7,
       "goals_for": 6,
-      "goals_against": 19,
-      "goal_diff": -13,
-      "avg_scored": 0.55,
-      "avg_conceded": 1.73,
-      "win_rate": 9.1,
+      "goals_against": 20,
+      "goal_diff": -14,
+      "avg_scored": 0.5,
+      "avg_conceded": 1.67,
+      "win_rate": 8.3,
       "matches": [],
-      "home_avg_scored": 0.55,
-      "home_avg_conceded": 1.73,
-      "away_avg_scored": 0.55,
-      "away_avg_conceded": 1.73,
+      "home_avg_scored": 0.5,
+      "home_avg_conceded": 1.67,
+      "away_avg_scored": 0.5,
+      "away_avg_conceded": 1.67,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.28,
+      "recent_goals_avg": 2.17,
       "recent_matches": []
     },
     {
@@ -495,200 +495,6 @@
   "upcoming_matches": [
     {
       "league": "German Bundesliga",
-      "event_id": 1028230630,
-      "home": "Schalke 04",
-      "away": "Borussia Dortmund",
-      "date": "06.12.2026",
-      "time": "17:30",
-      "odds": "MS1: 4.80 | X: 4.00 | MS2: 1.63",
-      "odds_detail": {
-        "ms1": 4.8,
-        "x": 4.0,
-        "ms2": 1.63
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 4.8,
-        "x": 4.0,
-        "ms2": 1.63
-      },
-      "current_odds": {
-        "ms1": 4.8,
-        "x": 4.0,
-        "ms2": 1.63
-      },
-      "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-26T23:41:23.198297+03:00",
-          "ms1": 4.8,
-          "x": 4.0,
-          "ms2": 1.63
-        },
-        {
-          "timestamp": "2026-12-02T12:43:55.762909+03:00",
-          "ms1": 4.9,
-          "x": 4.0,
-          "ms2": 1.62
-        },
-        {
-          "timestamp": "2026-12-03T17:06:02.183570+03:00",
-          "ms1": 4.8,
-          "x": 4.0,
-          "ms2": 1.62
-        },
-        {
-          "timestamp": "2026-12-04T14:59:53.090619+03:00",
-          "ms1": 4.8,
-          "x": 4.1,
-          "ms2": 1.61
-        },
-        {
-          "timestamp": "2026-12-04T23:28:37.890416+03:00",
-          "ms1": 4.9,
-          "x": 4.0,
-          "ms2": 1.62
-        },
-        {
-          "timestamp": "2026-12-05T22:40:22.349563+03:00",
-          "ms1": 4.9,
-          "x": 3.95,
-          "ms2": 1.63
-        },
-        {
-          "timestamp": "2026-12-06T07:48:59.381114+03:00",
-          "ms1": 4.8,
-          "x": 4.0,
-          "ms2": 1.63
-        }
-      ],
-      "home_stats": {
-        "name": "Schalke 04",
-        "home_avg_scored": 0.55,
-        "home_avg_conceded": 1.73,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.28,
-        "played": 11,
-        "rank": 16,
-        "points": 7,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Borussia Dortmund",
-        "away_avg_scored": 1.64,
-        "away_avg_conceded": 0.82,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.46,
-        "played": 11,
-        "rank": 4,
-        "points": 24,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "German Bundesliga",
-      "event_id": 1028230628,
-      "home": "SV Elversberg",
-      "away": "VfB Stuttgart",
-      "date": "06.12.2026",
-      "time": "19:30",
-      "odds": "MS1: 3.65 | X: 4.10 | MS2: 1.80",
-      "odds_detail": {
-        "ms1": 3.65,
-        "x": 4.1,
-        "ms2": 1.8
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 3.6,
-        "x": 4.2,
-        "ms2": 1.8
-      },
-      "current_odds": {
-        "ms1": 3.65,
-        "x": 4.1,
-        "ms2": 1.8
-      },
-      "odds_change_pct": {
-        "ms1": 1.39,
-        "x": -2.38,
-        "ms2": 0.0
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-26T23:41:23.198297+03:00",
-          "ms1": 3.6,
-          "x": 4.2,
-          "ms2": 1.8
-        },
-        {
-          "timestamp": "2026-12-02T12:43:55.762909+03:00",
-          "ms1": 3.65,
-          "x": 4.1,
-          "ms2": 1.8
-        },
-        {
-          "timestamp": "2026-12-03T17:06:02.183570+03:00",
-          "ms1": 3.6,
-          "x": 4.2,
-          "ms2": 1.8
-        },
-        {
-          "timestamp": "2026-12-04T14:59:53.090619+03:00",
-          "ms1": 3.7,
-          "x": 4.1,
-          "ms2": 1.79
-        },
-        {
-          "timestamp": "2026-12-04T23:28:37.890416+03:00",
-          "ms1": 3.6,
-          "x": 4.2,
-          "ms2": 1.8
-        },
-        {
-          "timestamp": "2026-12-05T22:40:22.349563+03:00",
-          "ms1": 3.65,
-          "x": 4.1,
-          "ms2": 1.8
-        }
-      ],
-      "home_stats": {
-        "name": "SV Elversberg",
-        "home_avg_scored": 1.55,
-        "home_avg_conceded": 2.18,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.73,
-        "played": 11,
-        "rank": 15,
-        "points": 13,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "VfB Stuttgart",
-        "away_avg_scored": 1.55,
-        "away_avg_conceded": 1.55,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.1,
-        "played": 11,
-        "rank": 11,
-        "points": 14,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "German Bundesliga",
       "event_id": 1028230645,
       "home": "Hamburg SV",
       "away": "Schalke 04",
@@ -739,19 +545,19 @@
         "form": [],
         "recent_goals_avg": 3.08,
         "played": 12,
-        "rank": 10,
+        "rank": 11,
         "points": 16,
         "recent_matches": []
       },
       "away_stats": {
         "name": "Schalke 04",
-        "away_avg_scored": 0.55,
-        "away_avg_conceded": 1.73,
+        "away_avg_scored": 0.5,
+        "away_avg_conceded": 1.67,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.28,
-        "played": 11,
+        "recent_goals_avg": 2.17,
+        "played": 12,
         "rank": 16,
         "points": 7,
         "recent_matches": []
@@ -802,15 +608,15 @@
       ],
       "home_stats": {
         "name": "Borussia Dortmund",
-        "home_avg_scored": 1.64,
-        "home_avg_conceded": 0.82,
+        "home_avg_scored": 1.58,
+        "home_avg_conceded": 0.75,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.46,
-        "played": 11,
-        "rank": 4,
-        "points": 24,
+        "recent_goals_avg": 2.33,
+        "played": 12,
+        "rank": 1,
+        "points": 27,
         "recent_matches": []
       },
       "away_stats": {
@@ -885,21 +691,21 @@
         "form": [],
         "recent_goals_avg": 2.75,
         "played": 12,
-        "rank": 13,
+        "rank": 14,
         "points": 13,
         "recent_matches": []
       },
       "away_stats": {
         "name": "SV Elversberg",
-        "away_avg_scored": 1.55,
-        "away_avg_conceded": 2.18,
+        "away_avg_scored": 1.83,
+        "away_avg_conceded": 2.17,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.73,
-        "played": 11,
-        "rank": 15,
-        "points": 13,
+        "recent_goals_avg": 4.0,
+        "played": 12,
+        "rank": 10,
+        "points": 16,
         "recent_matches": []
       }
     },
@@ -949,7 +755,7 @@
         "form": [],
         "recent_goals_avg": 2.75,
         "played": 12,
-        "rank": 12,
+        "rank": 13,
         "points": 13,
         "recent_matches": []
       },
@@ -1012,14 +818,14 @@
       ],
       "home_stats": {
         "name": "VfB Stuttgart",
-        "home_avg_scored": 1.55,
-        "home_avg_conceded": 1.55,
+        "home_avg_scored": 1.58,
+        "home_avg_conceded": 1.83,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.1,
-        "played": 11,
-        "rank": 11,
+        "recent_goals_avg": 3.41,
+        "played": 12,
+        "rank": 12,
         "points": 14,
         "recent_matches": []
       },
@@ -1178,7 +984,7 @@
         "form": [],
         "recent_goals_avg": 3.08,
         "played": 12,
-        "rank": 3,
+        "rank": 4,
         "points": 24,
         "recent_matches": []
       }
@@ -1235,7 +1041,7 @@
         "form": [],
         "recent_goals_avg": 3.34,
         "played": 12,
-        "rank": 14,
+        "rank": 15,
         "points": 13,
         "recent_matches": []
       },
@@ -1248,7 +1054,7 @@
         "form": [],
         "recent_goals_avg": 3.41,
         "played": 12,
-        "rank": 1,
+        "rank": 2,
         "points": 26,
         "recent_matches": []
       }
@@ -1260,11 +1066,11 @@
       "away": "Bayer Leverkusen",
       "date": "13.12.2026",
       "time": "21:30",
-      "odds": "MS1: 3.50 | X: 3.80 | MS2: 1.91",
+      "odds": "MS1: 3.50 | X: 3.90 | MS2: 1.89",
       "odds_detail": {
         "ms1": 3.5,
-        "x": 3.8,
-        "ms2": 1.91
+        "x": 3.9,
+        "ms2": 1.89
       },
       "odds_available": true,
       "opening_odds": {
@@ -1274,13 +1080,13 @@
       },
       "current_odds": {
         "ms1": 3.5,
-        "x": 3.8,
-        "ms2": 1.91
+        "x": 3.9,
+        "ms2": 1.89
       },
       "odds_change_pct": {
         "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "x": 2.63,
+        "ms2": -1.05
       },
       "odds_history": [
         {
@@ -1288,6 +1094,12 @@
           "ms1": 3.5,
           "x": 3.8,
           "ms2": 1.91
+        },
+        {
+          "timestamp": "2026-12-06T22:39:21.194472+03:00",
+          "ms1": 3.5,
+          "x": 3.9,
+          "ms2": 1.89
         }
       ],
       "home_stats": {
@@ -1312,7 +1124,7 @@
         "form": [],
         "recent_goals_avg": 4.0,
         "played": 12,
-        "rank": 2,
+        "rank": 3,
         "points": 25,
         "recent_matches": []
       }

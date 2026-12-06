@@ -2,34 +2,34 @@
   "league": "English Premier League",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-06T07:48:58.957820+03:00",
+  "last_updated": "2026-12-06T22:39:20.653416+03:00",
   "total_teams": 20,
   "teams": [
     {
       "name": "Arsenal",
       "id": "359",
       "rank": 1,
-      "points": 30,
-      "played": 13,
+      "points": 31,
+      "played": 14,
       "wins": 9,
-      "draws": 3,
+      "draws": 4,
       "losses": 1,
-      "goals_for": 20,
-      "goals_against": 10,
+      "goals_for": 21,
+      "goals_against": 11,
       "goal_diff": 10,
-      "avg_scored": 1.54,
-      "avg_conceded": 0.77,
-      "win_rate": 69.2,
+      "avg_scored": 1.5,
+      "avg_conceded": 0.79,
+      "win_rate": 64.3,
       "matches": [],
-      "home_avg_scored": 1.54,
-      "home_avg_conceded": 0.77,
-      "away_avg_scored": 1.54,
-      "away_avg_conceded": 0.77,
+      "home_avg_scored": 1.5,
+      "home_avg_conceded": 0.79,
+      "away_avg_scored": 1.5,
+      "away_avg_conceded": 0.79,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.31,
+      "recent_goals_avg": 2.29,
       "recent_matches": []
     },
     {
@@ -252,22 +252,22 @@
       "name": "Tottenham Hotspur",
       "id": "367",
       "rank": 10,
-      "points": 19,
-      "played": 13,
+      "points": 20,
+      "played": 14,
       "wins": 5,
-      "draws": 4,
+      "draws": 5,
       "losses": 4,
-      "goals_for": 15,
-      "goals_against": 12,
+      "goals_for": 16,
+      "goals_against": 13,
       "goal_diff": 3,
-      "avg_scored": 1.15,
-      "avg_conceded": 0.92,
-      "win_rate": 38.5,
+      "avg_scored": 1.14,
+      "avg_conceded": 0.93,
+      "win_rate": 35.7,
       "matches": [],
-      "home_avg_scored": 1.15,
-      "home_avg_conceded": 0.92,
-      "away_avg_scored": 1.15,
-      "away_avg_conceded": 0.92,
+      "home_avg_scored": 1.14,
+      "home_avg_conceded": 0.93,
+      "away_avg_scored": 1.14,
+      "away_avg_conceded": 0.93,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
@@ -276,36 +276,9 @@
       "recent_matches": []
     },
     {
-      "name": "Newcastle United",
-      "id": "361",
-      "rank": 11,
-      "points": 19,
-      "played": 13,
-      "wins": 5,
-      "draws": 4,
-      "losses": 4,
-      "goals_for": 18,
-      "goals_against": 19,
-      "goal_diff": -1,
-      "avg_scored": 1.38,
-      "avg_conceded": 1.46,
-      "win_rate": 38.5,
-      "matches": [],
-      "home_avg_scored": 1.38,
-      "home_avg_conceded": 1.46,
-      "away_avg_scored": 1.38,
-      "away_avg_conceded": 1.46,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 2.84,
-      "recent_matches": []
-    },
-    {
       "name": "Aston Villa",
       "id": "362",
-      "rank": 12,
+      "rank": 11,
       "points": 19,
       "played": 14,
       "wins": 4,
@@ -330,30 +303,57 @@
       "recent_matches": []
     },
     {
-      "name": "Everton",
-      "id": "368",
-      "rank": 13,
-      "points": 17,
-      "played": 13,
-      "wins": 4,
-      "draws": 5,
-      "losses": 4,
-      "goals_for": 14,
-      "goals_against": 17,
-      "goal_diff": -3,
-      "avg_scored": 1.08,
-      "avg_conceded": 1.31,
-      "win_rate": 30.8,
+      "name": "Newcastle United",
+      "id": "361",
+      "rank": 12,
+      "points": 19,
+      "played": 14,
+      "wins": 5,
+      "draws": 4,
+      "losses": 5,
+      "goals_for": 18,
+      "goals_against": 20,
+      "goal_diff": -2,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.43,
+      "win_rate": 35.7,
       "matches": [],
-      "home_avg_scored": 1.08,
-      "home_avg_conceded": 1.31,
-      "away_avg_scored": 1.08,
-      "away_avg_conceded": 1.31,
+      "home_avg_scored": 1.29,
+      "home_avg_conceded": 1.43,
+      "away_avg_scored": 1.29,
+      "away_avg_conceded": 1.43,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.39,
+      "recent_goals_avg": 2.72,
+      "recent_matches": []
+    },
+    {
+      "name": "Everton",
+      "id": "368",
+      "rank": 13,
+      "points": 18,
+      "played": 14,
+      "wins": 4,
+      "draws": 6,
+      "losses": 4,
+      "goals_for": 16,
+      "goals_against": 19,
+      "goal_diff": -3,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.36,
+      "win_rate": 28.6,
+      "matches": [],
+      "home_avg_scored": 1.14,
+      "home_avg_conceded": 1.36,
+      "away_avg_scored": 1.14,
+      "away_avg_conceded": 1.36,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 2.5,
       "recent_matches": []
     },
     {
@@ -414,27 +414,27 @@
       "name": "Fulham",
       "id": "370",
       "rank": 16,
-      "points": 12,
-      "played": 13,
+      "points": 13,
+      "played": 14,
       "wins": 2,
-      "draws": 6,
+      "draws": 7,
       "losses": 5,
-      "goals_for": 13,
-      "goals_against": 16,
+      "goals_for": 15,
+      "goals_against": 18,
       "goal_diff": -3,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.23,
-      "win_rate": 15.4,
+      "avg_scored": 1.07,
+      "avg_conceded": 1.29,
+      "win_rate": 14.3,
       "matches": [],
-      "home_avg_scored": 1.0,
-      "home_avg_conceded": 1.23,
-      "away_avg_scored": 1.0,
-      "away_avg_conceded": 1.23,
+      "home_avg_scored": 1.07,
+      "home_avg_conceded": 1.29,
+      "away_avg_scored": 1.07,
+      "away_avg_conceded": 1.29,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.23,
+      "recent_goals_avg": 2.36,
       "recent_matches": []
     },
     {
@@ -465,9 +465,36 @@
       "recent_matches": []
     },
     {
+      "name": "Sunderland",
+      "id": "366",
+      "rank": 18,
+      "points": 12,
+      "played": 14,
+      "wins": 3,
+      "draws": 3,
+      "losses": 8,
+      "goals_for": 10,
+      "goals_against": 21,
+      "goal_diff": -11,
+      "avg_scored": 0.71,
+      "avg_conceded": 1.5,
+      "win_rate": 21.4,
+      "matches": [],
+      "home_avg_scored": 0.71,
+      "home_avg_conceded": 1.5,
+      "away_avg_scored": 0.71,
+      "away_avg_conceded": 1.5,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 2.21,
+      "recent_matches": []
+    },
+    {
       "name": "Manchester United",
       "id": "360",
-      "rank": 18,
+      "rank": 19,
       "points": 11,
       "played": 14,
       "wins": 2,
@@ -489,33 +516,6 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 3.43,
-      "recent_matches": []
-    },
-    {
-      "name": "Sunderland",
-      "id": "366",
-      "rank": 19,
-      "points": 9,
-      "played": 13,
-      "wins": 2,
-      "draws": 3,
-      "losses": 8,
-      "goals_for": 9,
-      "goals_against": 21,
-      "goal_diff": -12,
-      "avg_scored": 0.69,
-      "avg_conceded": 1.62,
-      "win_rate": 15.4,
-      "matches": [],
-      "home_avg_scored": 0.69,
-      "home_avg_conceded": 1.62,
-      "away_avg_scored": 0.69,
-      "away_avg_conceded": 1.62,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 2.31,
       "recent_matches": []
     },
     {
@@ -549,298 +549,16 @@
   "upcoming_matches": [
     {
       "league": "English Premier League",
-      "event_id": 1028072806,
-      "home": "Newcastle United",
-      "away": "Sunderland",
-      "date": "06.12.2026",
-      "time": "17:00",
-      "odds": "MS1: 1.74 | X: 3.80 | MS2: 4.70",
-      "odds_detail": {
-        "ms1": 1.74,
-        "x": 3.8,
-        "ms2": 4.7
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.82,
-        "x": 3.75,
-        "ms2": 4.2
-      },
-      "current_odds": {
-        "ms1": 1.74,
-        "x": 3.8,
-        "ms2": 4.7
-      },
-      "odds_change_pct": {
-        "ms1": -4.4,
-        "x": 1.33,
-        "ms2": 11.9
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-01T03:37:28.893179+03:00",
-          "ms1": 1.82,
-          "x": 3.75,
-          "ms2": 4.2
-        },
-        {
-          "timestamp": "2026-12-02T12:43:55.244873+03:00",
-          "ms1": 1.83,
-          "x": 3.75,
-          "ms2": 4.25
-        },
-        {
-          "timestamp": "2026-12-03T17:06:01.691664+03:00",
-          "ms1": 1.78,
-          "x": 3.8,
-          "ms2": 4.4
-        },
-        {
-          "timestamp": "2026-12-04T14:59:52.228875+03:00",
-          "ms1": 1.77,
-          "x": 3.8,
-          "ms2": 4.5
-        },
-        {
-          "timestamp": "2026-12-04T23:28:37.029179+03:00",
-          "ms1": 1.74,
-          "x": 3.8,
-          "ms2": 4.7
-        },
-        {
-          "timestamp": "2026-12-05T22:40:21.773742+03:00",
-          "ms1": 1.73,
-          "x": 3.85,
-          "ms2": 4.7
-        },
-        {
-          "timestamp": "2026-12-06T07:48:58.957820+03:00",
-          "ms1": 1.74,
-          "x": 3.8,
-          "ms2": 4.7
-        }
-      ],
-      "home_stats": {
-        "name": "Newcastle United",
-        "home_avg_scored": 1.38,
-        "home_avg_conceded": 1.46,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.84,
-        "played": 13,
-        "rank": 11,
-        "points": 19,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Sunderland",
-        "away_avg_scored": 0.69,
-        "away_avg_conceded": 1.62,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.31,
-        "played": 13,
-        "rank": 19,
-        "points": 9,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "English Premier League",
-      "event_id": 1028072740,
-      "home": "Everton",
-      "away": "Fulham",
-      "date": "06.12.2026",
-      "time": "17:00",
-      "odds": "MS1: 2.30 | X: 3.35 | MS2: 3.10",
-      "odds_detail": {
-        "ms1": 2.3,
-        "x": 3.35,
-        "ms2": 3.1
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 2.35,
-        "x": 3.55,
-        "ms2": 3.05
-      },
-      "current_odds": {
-        "ms1": 2.3,
-        "x": 3.35,
-        "ms2": 3.1
-      },
-      "odds_change_pct": {
-        "ms1": -2.13,
-        "x": -5.63,
-        "ms2": 1.64
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-01T03:37:28.893179+03:00",
-          "ms1": 2.35,
-          "x": 3.55,
-          "ms2": 3.05
-        },
-        {
-          "timestamp": "2026-12-02T12:43:55.244873+03:00",
-          "ms1": 2.35,
-          "x": 3.5,
-          "ms2": 3.1
-        },
-        {
-          "timestamp": "2026-12-03T17:06:01.691664+03:00",
-          "ms1": 2.3,
-          "x": 3.45,
-          "ms2": 3.05
-        },
-        {
-          "timestamp": "2026-12-04T23:28:37.029179+03:00",
-          "ms1": 2.3,
-          "x": 3.4,
-          "ms2": 3.1
-        },
-        {
-          "timestamp": "2026-12-06T07:48:58.957820+03:00",
-          "ms1": 2.3,
-          "x": 3.35,
-          "ms2": 3.1
-        }
-      ],
-      "home_stats": {
-        "name": "Everton",
-        "home_avg_scored": 1.08,
-        "home_avg_conceded": 1.31,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.39,
-        "played": 13,
-        "rank": 13,
-        "points": 17,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Fulham",
-        "away_avg_scored": 1.0,
-        "away_avg_conceded": 1.23,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.23,
-        "played": 13,
-        "rank": 16,
-        "points": 12,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "English Premier League",
-      "event_id": 1028072808,
-      "home": "Tottenham Hotspur",
-      "away": "Arsenal",
-      "date": "06.12.2026",
-      "time": "19:30",
-      "odds": "MS1: 3.90 | X: 3.55 | MS2: 1.95",
-      "odds_detail": {
-        "ms1": 3.9,
-        "x": 3.55,
-        "ms2": 1.95
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 3.6,
-        "x": 3.5,
-        "ms2": 2.05
-      },
-      "current_odds": {
-        "ms1": 3.9,
-        "x": 3.55,
-        "ms2": 1.95
-      },
-      "odds_change_pct": {
-        "ms1": 8.33,
-        "x": 1.43,
-        "ms2": -4.88
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-01T03:37:28.893179+03:00",
-          "ms1": 3.6,
-          "x": 3.5,
-          "ms2": 2.05
-        },
-        {
-          "timestamp": "2026-12-02T12:43:55.244873+03:00",
-          "ms1": 3.65,
-          "x": 3.5,
-          "ms2": 2.1
-        },
-        {
-          "timestamp": "2026-12-03T17:06:01.691664+03:00",
-          "ms1": 3.65,
-          "x": 3.5,
-          "ms2": 2.04
-        },
-        {
-          "timestamp": "2026-12-04T14:59:52.228875+03:00",
-          "ms1": 3.8,
-          "x": 3.5,
-          "ms2": 2.0
-        },
-        {
-          "timestamp": "2026-12-04T23:28:37.029179+03:00",
-          "ms1": 3.8,
-          "x": 3.5,
-          "ms2": 1.98
-        },
-        {
-          "timestamp": "2026-12-05T22:40:21.773742+03:00",
-          "ms1": 3.9,
-          "x": 3.55,
-          "ms2": 1.95
-        }
-      ],
-      "home_stats": {
-        "name": "Tottenham Hotspur",
-        "home_avg_scored": 1.15,
-        "home_avg_conceded": 0.92,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.07,
-        "played": 13,
-        "rank": 10,
-        "points": 19,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Arsenal",
-        "away_avg_scored": 1.54,
-        "away_avg_conceded": 0.77,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.31,
-        "played": 13,
-        "rank": 1,
-        "points": 30,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "English Premier League",
       "event_id": 1028072833,
       "home": "Ipswich Town",
       "away": "Newcastle United",
       "date": "12.12.2026",
       "time": "18:00",
-      "odds": "MS1: 3.05 | X: 3.70 | MS2: 2.23",
+      "odds": "MS1: 3.20 | X: 3.80 | MS2: 2.18",
       "odds_detail": {
-        "ms1": 3.05,
-        "x": 3.7,
-        "ms2": 2.23
+        "ms1": 3.2,
+        "x": 3.8,
+        "ms2": 2.18
       },
       "odds_available": true,
       "opening_odds": {
@@ -849,14 +567,14 @@
         "ms2": 2.23
       },
       "current_odds": {
-        "ms1": 3.05,
-        "x": 3.7,
-        "ms2": 2.23
+        "ms1": 3.2,
+        "x": 3.8,
+        "ms2": 2.18
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": 4.92,
+        "x": 2.7,
+        "ms2": -2.24
       },
       "odds_history": [
         {
@@ -864,6 +582,12 @@
           "ms1": 3.05,
           "x": 3.7,
           "ms2": 2.23
+        },
+        {
+          "timestamp": "2026-12-06T22:39:20.653416+03:00",
+          "ms1": 3.2,
+          "x": 3.8,
+          "ms2": 2.18
         }
       ],
       "home_stats": {
@@ -881,15 +605,85 @@
       },
       "away_stats": {
         "name": "Newcastle United",
-        "away_avg_scored": 1.38,
-        "away_avg_conceded": 1.46,
+        "away_avg_scored": 1.29,
+        "away_avg_conceded": 1.43,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.84,
-        "played": 13,
-        "rank": 11,
+        "recent_goals_avg": 2.72,
+        "played": 14,
+        "rank": 12,
         "points": 19,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "English Premier League",
+      "event_id": 1028072827,
+      "home": "Fulham",
+      "away": "Brentford",
+      "date": "12.12.2026",
+      "time": "18:00",
+      "odds": "MS1: 2.65 | X: 3.65 | MS2: 2.60",
+      "odds_detail": {
+        "ms1": 2.65,
+        "x": 3.65,
+        "ms2": 2.6
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 2.55,
+        "x": 3.65,
+        "ms2": 2.63
+      },
+      "current_odds": {
+        "ms1": 2.65,
+        "x": 3.65,
+        "ms2": 2.6
+      },
+      "odds_change_pct": {
+        "ms1": 3.92,
+        "x": 0.0,
+        "ms2": -1.14
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-12-03T17:06:01.691664+03:00",
+          "ms1": 2.55,
+          "x": 3.65,
+          "ms2": 2.63
+        },
+        {
+          "timestamp": "2026-12-06T22:39:20.653416+03:00",
+          "ms1": 2.65,
+          "x": 3.65,
+          "ms2": 2.6
+        }
+      ],
+      "home_stats": {
+        "name": "Fulham",
+        "home_avg_scored": 1.07,
+        "home_avg_conceded": 1.29,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.36,
+        "played": 14,
+        "rank": 16,
+        "points": 13,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Brentford",
+        "away_avg_scored": 1.86,
+        "away_avg_conceded": 0.93,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.79,
+        "played": 14,
+        "rank": 6,
+        "points": 22,
         "recent_matches": []
       }
     },
@@ -900,11 +694,11 @@
       "away": "Leeds United",
       "date": "12.12.2026",
       "time": "18:00",
-      "odds": "MS1: 1.74 | X: 3.90 | MS2: 4.60",
+      "odds": "MS1: 1.76 | X: 3.85 | MS2: 4.50",
       "odds_detail": {
-        "ms1": 1.74,
-        "x": 3.9,
-        "ms2": 4.6
+        "ms1": 1.76,
+        "x": 3.85,
+        "ms2": 4.5
       },
       "odds_available": true,
       "opening_odds": {
@@ -913,14 +707,14 @@
         "ms2": 4.8
       },
       "current_odds": {
-        "ms1": 1.74,
-        "x": 3.9,
-        "ms2": 4.6
+        "ms1": 1.76,
+        "x": 3.85,
+        "ms2": 4.5
       },
       "odds_change_pct": {
-        "ms1": 1.16,
-        "x": -4.88,
-        "ms2": -4.17
+        "ms1": 2.33,
+        "x": -6.1,
+        "ms2": -6.25
       },
       "odds_history": [
         {
@@ -946,6 +740,12 @@
           "ms1": 1.74,
           "x": 3.9,
           "ms2": 4.6
+        },
+        {
+          "timestamp": "2026-12-06T22:39:20.653416+03:00",
+          "ms1": 1.76,
+          "x": 3.85,
+          "ms2": 4.5
         }
       ],
       "home_stats": {
@@ -972,70 +772,6 @@
         "played": 14,
         "rank": 5,
         "points": 23,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "English Premier League",
-      "event_id": 1028072827,
-      "home": "Fulham",
-      "away": "Brentford",
-      "date": "12.12.2026",
-      "time": "18:00",
-      "odds": "MS1: 2.55 | X: 3.65 | MS2: 2.63",
-      "odds_detail": {
-        "ms1": 2.55,
-        "x": 3.65,
-        "ms2": 2.63
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 2.55,
-        "x": 3.65,
-        "ms2": 2.63
-      },
-      "current_odds": {
-        "ms1": 2.55,
-        "x": 3.65,
-        "ms2": 2.63
-      },
-      "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-03T17:06:01.691664+03:00",
-          "ms1": 2.55,
-          "x": 3.65,
-          "ms2": 2.63
-        }
-      ],
-      "home_stats": {
-        "name": "Fulham",
-        "home_avg_scored": 1.0,
-        "home_avg_conceded": 1.23,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.23,
-        "played": 13,
-        "rank": 16,
-        "points": 12,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Brentford",
-        "away_avg_scored": 1.86,
-        "away_avg_conceded": 0.93,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.79,
-        "played": 14,
-        "rank": 6,
-        "points": 22,
         "recent_matches": []
       }
     },
@@ -1148,15 +884,15 @@
       ],
       "home_stats": {
         "name": "Arsenal",
-        "home_avg_scored": 1.54,
-        "home_avg_conceded": 0.77,
+        "home_avg_scored": 1.5,
+        "home_avg_conceded": 0.79,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.31,
-        "played": 13,
+        "recent_goals_avg": 2.29,
+        "played": 14,
         "rank": 1,
-        "points": 30,
+        "points": 31,
         "recent_matches": []
       },
       "away_stats": {
@@ -1180,11 +916,11 @@
       "away": "Everton",
       "date": "13.12.2026",
       "time": "17:00",
-      "odds": "MS1: 1.64 | X: 4.10 | MS2: 5.10",
+      "odds": "MS1: 1.63 | X: 4.00 | MS2: 5.20",
       "odds_detail": {
-        "ms1": 1.64,
-        "x": 4.1,
-        "ms2": 5.1
+        "ms1": 1.63,
+        "x": 4.0,
+        "ms2": 5.2
       },
       "odds_available": true,
       "opening_odds": {
@@ -1193,14 +929,14 @@
         "ms2": 5.4
       },
       "current_odds": {
-        "ms1": 1.64,
-        "x": 4.1,
-        "ms2": 5.1
+        "ms1": 1.63,
+        "x": 4.0,
+        "ms2": 5.2
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": -2.38,
-        "ms2": -5.56
+        "ms1": -0.61,
+        "x": -4.76,
+        "ms2": -3.7
       },
       "odds_history": [
         {
@@ -1214,6 +950,12 @@
           "ms1": 1.64,
           "x": 4.1,
           "ms2": 5.1
+        },
+        {
+          "timestamp": "2026-12-06T22:39:20.653416+03:00",
+          "ms1": 1.63,
+          "x": 4.0,
+          "ms2": 5.2
         }
       ],
       "home_stats": {
@@ -1231,15 +973,15 @@
       },
       "away_stats": {
         "name": "Everton",
-        "away_avg_scored": 1.08,
-        "away_avg_conceded": 1.31,
+        "away_avg_scored": 1.14,
+        "away_avg_conceded": 1.36,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.39,
-        "played": 13,
+        "recent_goals_avg": 2.5,
+        "played": 14,
         "rank": 13,
-        "points": 17,
+        "points": 18,
         "recent_matches": []
       }
     },
@@ -1250,11 +992,11 @@
       "away": "Nottingham Forest",
       "date": "13.12.2026",
       "time": "17:00",
-      "odds": "MS1: 3.15 | X: 3.30 | MS2: 2.32",
+      "odds": "MS1: 3.20 | X: 3.35 | MS2: 2.35",
       "odds_detail": {
-        "ms1": 3.15,
-        "x": 3.3,
-        "ms2": 2.32
+        "ms1": 3.2,
+        "x": 3.35,
+        "ms2": 2.35
       },
       "odds_available": true,
       "opening_odds": {
@@ -1263,14 +1005,14 @@
         "ms2": 2.28
       },
       "current_odds": {
-        "ms1": 3.15,
-        "x": 3.3,
-        "ms2": 2.32
+        "ms1": 3.2,
+        "x": 3.35,
+        "ms2": 2.35
       },
       "odds_change_pct": {
-        "ms1": -1.56,
-        "x": -1.49,
-        "ms2": 1.75
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 3.07
       },
       "odds_history": [
         {
@@ -1284,19 +1026,25 @@
           "ms1": 3.15,
           "x": 3.3,
           "ms2": 2.32
+        },
+        {
+          "timestamp": "2026-12-06T22:39:20.653416+03:00",
+          "ms1": 3.2,
+          "x": 3.35,
+          "ms2": 2.35
         }
       ],
       "home_stats": {
         "name": "Sunderland",
-        "home_avg_scored": 0.69,
-        "home_avg_conceded": 1.62,
+        "home_avg_scored": 0.71,
+        "home_avg_conceded": 1.5,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.31,
-        "played": 13,
-        "rank": 19,
-        "points": 9,
+        "recent_goals_avg": 2.21,
+        "played": 14,
+        "rank": 18,
+        "points": 12,
         "recent_matches": []
       },
       "away_stats": {
@@ -1384,7 +1132,7 @@
         "form": [],
         "recent_goals_avg": 3.14,
         "played": 14,
-        "rank": 12,
+        "rank": 11,
         "points": 19,
         "recent_matches": []
       }
@@ -1460,7 +1208,7 @@
         "form": [],
         "recent_goals_avg": 3.43,
         "played": 14,
-        "rank": 18,
+        "rank": 19,
         "points": 11,
         "recent_matches": []
       }
@@ -1472,11 +1220,11 @@
       "away": "Tottenham Hotspur",
       "date": "14.12.2026",
       "time": "23:00",
-      "odds": "MS1: 5.00 | X: 4.20 | MS2: 1.68",
+      "odds": "MS1: 4.60 | X: 3.90 | MS2: 1.73",
       "odds_detail": {
-        "ms1": 5.0,
-        "x": 4.2,
-        "ms2": 1.68
+        "ms1": 4.6,
+        "x": 3.9,
+        "ms2": 1.73
       },
       "odds_available": true,
       "opening_odds": {
@@ -1485,14 +1233,14 @@
         "ms2": 1.65
       },
       "current_odds": {
-        "ms1": 5.0,
-        "x": 4.2,
-        "ms2": 1.68
+        "ms1": 4.6,
+        "x": 3.9,
+        "ms2": 1.73
       },
       "odds_change_pct": {
-        "ms1": -3.85,
-        "x": -1.18,
-        "ms2": 1.82
+        "ms1": -11.54,
+        "x": -8.24,
+        "ms2": 4.85
       },
       "odds_history": [
         {
@@ -1506,6 +1254,12 @@
           "ms1": 5.0,
           "x": 4.2,
           "ms2": 1.68
+        },
+        {
+          "timestamp": "2026-12-06T22:39:20.653416+03:00",
+          "ms1": 4.6,
+          "x": 3.9,
+          "ms2": 1.73
         }
       ],
       "home_stats": {
@@ -1523,15 +1277,15 @@
       },
       "away_stats": {
         "name": "Tottenham Hotspur",
-        "away_avg_scored": 1.15,
-        "away_avg_conceded": 0.92,
+        "away_avg_scored": 1.14,
+        "away_avg_conceded": 0.93,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
         "recent_goals_avg": 2.07,
-        "played": 13,
+        "played": 14,
         "rank": 10,
-        "points": 19,
+        "points": 20,
         "recent_matches": []
       }
     }
