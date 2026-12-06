@@ -2,29 +2,29 @@
   "league": "Spanish LALIGA",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-05T22:40:22.070246+03:00",
+  "last_updated": "2026-12-06T07:48:59.210687+03:00",
   "total_teams": 20,
   "teams": [
     {
       "name": "Barcelona",
       "id": "83",
       "rank": 1,
-      "points": 42,
-      "played": 15,
-      "wins": 14,
+      "points": 45,
+      "played": 16,
+      "wins": 15,
       "draws": 0,
       "losses": 1,
-      "goals_for": 58,
-      "goals_against": 17,
-      "goal_diff": 41,
-      "avg_scored": 3.87,
-      "avg_conceded": 1.13,
-      "win_rate": 93.3,
+      "goals_for": 62,
+      "goals_against": 18,
+      "goal_diff": 44,
+      "avg_scored": 3.88,
+      "avg_conceded": 1.12,
+      "win_rate": 93.8,
       "matches": [],
-      "home_avg_scored": 3.87,
-      "home_avg_conceded": 1.13,
-      "away_avg_scored": 3.87,
-      "away_avg_conceded": 1.13,
+      "home_avg_scored": 3.88,
+      "home_avg_conceded": 1.12,
+      "away_avg_scored": 3.88,
+      "away_avg_conceded": 1.12,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
@@ -388,26 +388,26 @@
       "id": "85",
       "rank": 15,
       "points": 13,
-      "played": 14,
+      "played": 15,
       "wins": 2,
       "draws": 7,
-      "losses": 5,
-      "goals_for": 12,
-      "goals_against": 14,
-      "goal_diff": -2,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.0,
-      "win_rate": 14.3,
+      "losses": 6,
+      "goals_for": 13,
+      "goals_against": 18,
+      "goal_diff": -5,
+      "avg_scored": 0.87,
+      "avg_conceded": 1.2,
+      "win_rate": 13.3,
       "matches": [],
-      "home_avg_scored": 0.86,
-      "home_avg_conceded": 1.0,
-      "away_avg_scored": 0.86,
-      "away_avg_conceded": 1.0,
+      "home_avg_scored": 0.87,
+      "home_avg_conceded": 1.2,
+      "away_avg_scored": 0.87,
+      "away_avg_conceded": 1.2,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 1.86,
+      "recent_goals_avg": 2.07,
       "recent_matches": []
     },
     {
@@ -549,118 +549,6 @@
   "upcoming_matches": [
     {
       "league": "Spanish LALIGA",
-      "event_id": 1028209151,
-      "home": "Barcelona",
-      "away": "Celta Vigo",
-      "date": "05.12.2026",
-      "time": "23:00",
-      "odds": "MS1: 1.18 | X: 7.50 | MS2: 13.00",
-      "odds_detail": {
-        "ms1": 1.18,
-        "x": 7.5,
-        "ms2": 13.0
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.1,
-        "x": 10.5,
-        "ms2": 19.0
-      },
-      "current_odds": {
-        "ms1": 1.18,
-        "x": 7.5,
-        "ms2": 13.0
-      },
-      "odds_change_pct": {
-        "ms1": 7.27,
-        "x": -28.57,
-        "ms2": -31.58
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-24T02:02:05.245801+03:00",
-          "ms1": 1.1,
-          "x": 10.5,
-          "ms2": 19.0
-        },
-        {
-          "timestamp": "2026-11-24T10:33:13.173551+03:00",
-          "ms1": 1.1,
-          "x": 11.0,
-          "ms2": 19.0
-        },
-        {
-          "timestamp": "2026-11-25T00:42:28.598223+03:00",
-          "ms1": 1.09,
-          "x": 11.5,
-          "ms2": 20.0
-        },
-        {
-          "timestamp": "2026-12-01T03:37:29.106518+03:00",
-          "ms1": 1.09,
-          "x": 11.0,
-          "ms2": 21.0
-        },
-        {
-          "timestamp": "2026-12-03T17:06:01.990957+03:00",
-          "ms1": 1.12,
-          "x": 9.5,
-          "ms2": 17.0
-        },
-        {
-          "timestamp": "2026-12-04T14:59:52.615365+03:00",
-          "ms1": 1.15,
-          "x": 8.5,
-          "ms2": 15.0
-        },
-        {
-          "timestamp": "2026-12-04T23:28:37.519014+03:00",
-          "ms1": 1.16,
-          "x": 8.5,
-          "ms2": 14.0
-        },
-        {
-          "timestamp": "2026-12-05T08:09:08.511999+03:00",
-          "ms1": 1.17,
-          "x": 8.0,
-          "ms2": 13.0
-        },
-        {
-          "timestamp": "2026-12-05T22:40:22.070246+03:00",
-          "ms1": 1.18,
-          "x": 7.5,
-          "ms2": 13.0
-        }
-      ],
-      "home_stats": {
-        "name": "Barcelona",
-        "home_avg_scored": 3.87,
-        "home_avg_conceded": 1.13,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 5.0,
-        "played": 15,
-        "rank": 1,
-        "points": 42,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Celta Vigo",
-        "away_avg_scored": 0.86,
-        "away_avg_conceded": 1.0,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 1.86,
-        "played": 14,
-        "rank": 15,
-        "points": 13,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
       "event_id": 1028209147,
       "home": "Osasuna",
       "away": "Elche",
@@ -778,11 +666,11 @@
       "away": "Real Madrid",
       "date": "06.12.2026",
       "time": "18:15",
-      "odds": "MS1: 5.40 | X: 4.60 | MS2: 1.53",
+      "odds": "MS1: 5.75 | X: 4.70 | MS2: 1.50",
       "odds_detail": {
-        "ms1": 5.4,
-        "x": 4.6,
-        "ms2": 1.53
+        "ms1": 5.75,
+        "x": 4.7,
+        "ms2": 1.5
       },
       "odds_available": true,
       "opening_odds": {
@@ -791,14 +679,14 @@
         "ms2": 1.65
       },
       "current_odds": {
-        "ms1": 5.4,
-        "x": 4.6,
-        "ms2": 1.53
+        "ms1": 5.75,
+        "x": 4.7,
+        "ms2": 1.5
       },
       "odds_change_pct": {
-        "ms1": 17.39,
-        "x": 6.98,
-        "ms2": -7.27
+        "ms1": 25.0,
+        "x": 9.3,
+        "ms2": -9.09
       },
       "odds_history": [
         {
@@ -860,6 +748,12 @@
           "ms1": 5.4,
           "x": 4.6,
           "ms2": 1.53
+        },
+        {
+          "timestamp": "2026-12-06T07:48:59.210687+03:00",
+          "ms1": 5.75,
+          "x": 4.7,
+          "ms2": 1.5
         }
       ],
       "home_stats": {
@@ -1002,10 +896,10 @@
       "away": "Real Betis",
       "date": "06.12.2026",
       "time": "23:00",
-      "odds": "MS1: 1.61 | X: 4.40 | MS2: 4.80",
+      "odds": "MS1: 1.62 | X: 4.35 | MS2: 4.80",
       "odds_detail": {
-        "ms1": 1.61,
-        "x": 4.4,
+        "ms1": 1.62,
+        "x": 4.35,
         "ms2": 4.8
       },
       "odds_available": true,
@@ -1015,13 +909,13 @@
         "ms2": 4.75
       },
       "current_odds": {
-        "ms1": 1.61,
-        "x": 4.4,
+        "ms1": 1.62,
+        "x": 4.35,
         "ms2": 4.8
       },
       "odds_change_pct": {
-        "ms1": -1.23,
-        "x": 2.33,
+        "ms1": -0.61,
+        "x": 1.16,
         "ms2": 1.05
       },
       "odds_history": [
@@ -1059,6 +953,12 @@
           "timestamp": "2026-12-04T23:28:37.519014+03:00",
           "ms1": 1.61,
           "x": 4.4,
+          "ms2": 4.8
+        },
+        {
+          "timestamp": "2026-12-06T07:48:59.210687+03:00",
+          "ms1": 1.62,
+          "x": 4.35,
           "ms2": 4.8
         }
       ],
@@ -1421,15 +1321,15 @@
       },
       "away_stats": {
         "name": "Barcelona",
-        "away_avg_scored": 3.87,
-        "away_avg_conceded": 1.13,
+        "away_avg_scored": 3.88,
+        "away_avg_conceded": 1.12,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
         "recent_goals_avg": 5.0,
-        "played": 15,
+        "played": 16,
         "rank": 1,
-        "points": 42,
+        "points": 45,
         "recent_matches": []
       }
     },
@@ -1835,13 +1735,13 @@
       },
       "away_stats": {
         "name": "Celta Vigo",
-        "away_avg_scored": 0.86,
-        "away_avg_conceded": 1.0,
+        "away_avg_scored": 0.87,
+        "away_avg_conceded": 1.2,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 1.86,
-        "played": 14,
+        "recent_goals_avg": 2.07,
+        "played": 15,
         "rank": 15,
         "points": 13,
         "recent_matches": []

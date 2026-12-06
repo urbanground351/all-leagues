@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-05T22:40:22.349563+03:00",
+  "last_updated": "2026-12-06T07:48:59.381114+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -500,10 +500,10 @@
       "away": "Borussia Dortmund",
       "date": "06.12.2026",
       "time": "17:30",
-      "odds": "MS1: 4.90 | X: 3.95 | MS2: 1.63",
+      "odds": "MS1: 4.80 | X: 4.00 | MS2: 1.63",
       "odds_detail": {
-        "ms1": 4.9,
-        "x": 3.95,
+        "ms1": 4.8,
+        "x": 4.0,
         "ms2": 1.63
       },
       "odds_available": true,
@@ -513,13 +513,13 @@
         "ms2": 1.63
       },
       "current_odds": {
-        "ms1": 4.9,
-        "x": 3.95,
+        "ms1": 4.8,
+        "x": 4.0,
         "ms2": 1.63
       },
       "odds_change_pct": {
-        "ms1": 2.08,
-        "x": -1.25,
+        "ms1": 0.0,
+        "x": 0.0,
         "ms2": 0.0
       },
       "odds_history": [
@@ -557,6 +557,12 @@
           "timestamp": "2026-12-05T22:40:22.349563+03:00",
           "ms1": 4.9,
           "x": 3.95,
+          "ms2": 1.63
+        },
+        {
+          "timestamp": "2026-12-06T07:48:59.381114+03:00",
+          "ms1": 4.8,
+          "x": 4.0,
           "ms2": 1.63
         }
       ],
