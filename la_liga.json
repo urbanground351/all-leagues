@@ -2,7 +2,7 @@
   "league": "Spanish LALIGA",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-06T22:39:20.918946+03:00",
+  "last_updated": "2026-12-07T08:07:47.161222+03:00",
   "total_teams": 20,
   "teams": [
     {
@@ -64,53 +64,53 @@
       "id": "1068",
       "rank": 3,
       "points": 34,
-      "played": 15,
+      "played": 16,
       "wins": 11,
       "draws": 1,
-      "losses": 3,
-      "goals_for": 30,
-      "goals_against": 14,
-      "goal_diff": 16,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.93,
-      "win_rate": 73.3,
+      "losses": 4,
+      "goals_for": 35,
+      "goals_against": 20,
+      "goal_diff": 15,
+      "avg_scored": 2.19,
+      "avg_conceded": 1.25,
+      "win_rate": 68.8,
       "matches": [],
-      "home_avg_scored": 2.0,
-      "home_avg_conceded": 0.93,
-      "away_avg_scored": 2.0,
-      "away_avg_conceded": 0.93,
+      "home_avg_scored": 2.19,
+      "home_avg_conceded": 1.25,
+      "away_avg_scored": 2.19,
+      "away_avg_conceded": 1.25,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.93,
+      "recent_goals_avg": 3.44,
       "recent_matches": []
     },
     {
       "name": "Real Betis",
       "id": "244",
       "rank": 4,
-      "points": 27,
-      "played": 14,
-      "wins": 8,
+      "points": 30,
+      "played": 15,
+      "wins": 9,
       "draws": 3,
       "losses": 3,
-      "goals_for": 21,
-      "goals_against": 17,
-      "goal_diff": 4,
-      "avg_scored": 1.5,
-      "avg_conceded": 1.21,
-      "win_rate": 57.1,
+      "goals_for": 27,
+      "goals_against": 22,
+      "goal_diff": 5,
+      "avg_scored": 1.8,
+      "avg_conceded": 1.47,
+      "win_rate": 60.0,
       "matches": [],
-      "home_avg_scored": 1.5,
-      "home_avg_conceded": 1.21,
-      "away_avg_scored": 1.5,
-      "away_avg_conceded": 1.21,
+      "home_avg_scored": 1.8,
+      "home_avg_conceded": 1.47,
+      "away_avg_scored": 1.8,
+      "away_avg_conceded": 1.47,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.71,
+      "recent_goals_avg": 3.27,
       "recent_matches": []
     },
     {
@@ -549,121 +549,15 @@
   "upcoming_matches": [
     {
       "league": "Spanish LALIGA",
-      "event_id": 1028209149,
-      "home": "Atlético Madrid",
-      "away": "Real Betis",
-      "date": "06.12.2026",
-      "time": "23:00",
-      "odds": "MS1: 1.52 | X: 4.35 | MS2: 6.00",
-      "odds_detail": {
-        "ms1": 1.52,
-        "x": 4.35,
-        "ms2": 6.0
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.63,
-        "x": 4.3,
-        "ms2": 4.75
-      },
-      "current_odds": {
-        "ms1": 1.52,
-        "x": 4.35,
-        "ms2": 6.0
-      },
-      "odds_change_pct": {
-        "ms1": -6.75,
-        "x": 1.16,
-        "ms2": 26.32
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-11-24T02:02:05.245801+03:00",
-          "ms1": 1.63,
-          "x": 4.3,
-          "ms2": 4.75
-        },
-        {
-          "timestamp": "2026-11-25T00:42:28.598223+03:00",
-          "ms1": 1.6,
-          "x": 4.4,
-          "ms2": 4.9
-        },
-        {
-          "timestamp": "2026-11-25T23:49:41.865240+03:00",
-          "ms1": 1.62,
-          "x": 4.35,
-          "ms2": 4.75
-        },
-        {
-          "timestamp": "2026-11-27T23:27:41.581724+03:00",
-          "ms1": 1.61,
-          "x": 4.4,
-          "ms2": 4.8
-        },
-        {
-          "timestamp": "2026-12-04T14:59:52.615365+03:00",
-          "ms1": 1.6,
-          "x": 4.4,
-          "ms2": 4.9
-        },
-        {
-          "timestamp": "2026-12-04T23:28:37.519014+03:00",
-          "ms1": 1.61,
-          "x": 4.4,
-          "ms2": 4.8
-        },
-        {
-          "timestamp": "2026-12-06T07:48:59.210687+03:00",
-          "ms1": 1.62,
-          "x": 4.35,
-          "ms2": 4.8
-        },
-        {
-          "timestamp": "2026-12-06T22:39:20.918946+03:00",
-          "ms1": 1.52,
-          "x": 4.35,
-          "ms2": 6.0
-        }
-      ],
-      "home_stats": {
-        "name": "Atlético Madrid",
-        "home_avg_scored": 2.0,
-        "home_avg_conceded": 0.93,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.93,
-        "played": 15,
-        "rank": 3,
-        "points": 34,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Real Betis",
-        "away_avg_scored": 1.5,
-        "away_avg_conceded": 1.21,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.71,
-        "played": 14,
-        "rank": 4,
-        "points": 27,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
       "event_id": 1028209166,
       "home": "Sevilla",
       "away": "Málaga",
       "date": "07.12.2026",
       "time": "23:00",
-      "odds": "MS1: 1.44 | X: 4.60 | MS2: 7.00",
+      "odds": "MS1: 1.42 | X: 4.70 | MS2: 7.00",
       "odds_detail": {
-        "ms1": 1.44,
-        "x": 4.6,
+        "ms1": 1.42,
+        "x": 4.7,
         "ms2": 7.0
       },
       "odds_available": true,
@@ -673,13 +567,13 @@
         "ms2": 7.0
       },
       "current_odds": {
-        "ms1": 1.44,
-        "x": 4.6,
+        "ms1": 1.42,
+        "x": 4.7,
         "ms2": 7.0
       },
       "odds_change_pct": {
-        "ms1": -2.7,
-        "x": 2.22,
+        "ms1": -4.05,
+        "x": 4.44,
         "ms2": 0.0
       },
       "odds_history": [
@@ -705,6 +599,12 @@
           "timestamp": "2026-12-06T22:39:20.918946+03:00",
           "ms1": 1.44,
           "x": 4.6,
+          "ms2": 7.0
+        },
+        {
+          "timestamp": "2026-12-07T08:07:47.161222+03:00",
+          "ms1": 1.42,
+          "x": 4.7,
           "ms2": 7.0
         }
       ],
@@ -1048,15 +948,15 @@
       ],
       "home_stats": {
         "name": "Real Betis",
-        "home_avg_scored": 1.5,
-        "home_avg_conceded": 1.21,
+        "home_avg_scored": 1.8,
+        "home_avg_conceded": 1.47,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.71,
-        "played": 14,
+        "recent_goals_avg": 3.27,
+        "played": 15,
         "rank": 4,
-        "points": 27,
+        "points": 30,
         "recent_matches": []
       },
       "away_stats": {
@@ -1124,13 +1024,13 @@
       ],
       "home_stats": {
         "name": "Atlético Madrid",
-        "home_avg_scored": 2.0,
-        "home_avg_conceded": 0.93,
+        "home_avg_scored": 2.19,
+        "home_avg_conceded": 1.25,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.93,
-        "played": 15,
+        "recent_goals_avg": 3.44,
+        "played": 16,
         "rank": 3,
         "points": 34,
         "recent_matches": []

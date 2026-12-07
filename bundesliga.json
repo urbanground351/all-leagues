@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-06T22:39:21.194472+03:00",
+  "last_updated": "2026-12-07T08:07:47.461895+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -920,10 +920,10 @@
       "away": "SC Freiburg",
       "date": "13.12.2026",
       "time": "17:30",
-      "odds": "MS1: 2.38 | X: 3.60 | MS2: 2.65",
+      "odds": "MS1: 2.38 | X: 3.55 | MS2: 2.65",
       "odds_detail": {
         "ms1": 2.38,
-        "x": 3.6,
+        "x": 3.55,
         "ms2": 2.65
       },
       "odds_available": true,
@@ -934,12 +934,12 @@
       },
       "current_odds": {
         "ms1": 2.38,
-        "x": 3.6,
+        "x": 3.55,
         "ms2": 2.65
       },
       "odds_change_pct": {
         "ms1": 2.59,
-        "x": 0.0,
+        "x": -1.39,
         "ms2": -3.64
       },
       "odds_history": [
@@ -959,6 +959,12 @@
           "timestamp": "2026-12-05T08:09:08.686847+03:00",
           "ms1": 2.38,
           "x": 3.6,
+          "ms2": 2.65
+        },
+        {
+          "timestamp": "2026-12-07T08:07:47.461895+03:00",
+          "ms1": 2.38,
+          "x": 3.55,
           "ms2": 2.65
         }
       ],
@@ -996,11 +1002,11 @@
       "away": "Bayern Munich",
       "date": "13.12.2026",
       "time": "19:30",
-      "odds": "MS1: 6.00 | X: 5.10 | MS2: 1.42",
+      "odds": "MS1: 6.00 | X: 5.10 | MS2: 1.41",
       "odds_detail": {
         "ms1": 6.0,
         "x": 5.1,
-        "ms2": 1.42
+        "ms2": 1.41
       },
       "odds_available": true,
       "opening_odds": {
@@ -1011,12 +1017,12 @@
       "current_odds": {
         "ms1": 6.0,
         "x": 5.1,
-        "ms2": 1.42
+        "ms2": 1.41
       },
       "odds_change_pct": {
         "ms1": 0.0,
         "x": -2.86,
-        "ms2": 1.43
+        "ms2": 0.71
       },
       "odds_history": [
         {
@@ -1030,6 +1036,12 @@
           "ms1": 6.0,
           "x": 5.1,
           "ms2": 1.42
+        },
+        {
+          "timestamp": "2026-12-07T08:07:47.461895+03:00",
+          "ms1": 6.0,
+          "x": 5.1,
+          "ms2": 1.41
         }
       ],
       "home_stats": {

@@ -2,7 +2,7 @@
   "league": "English Premier League",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-06T22:39:20.653416+03:00",
+  "last_updated": "2026-12-07T08:07:46.775451+03:00",
   "total_teams": 20,
   "teams": [
     {
@@ -619,76 +619,6 @@
     },
     {
       "league": "English Premier League",
-      "event_id": 1028072827,
-      "home": "Fulham",
-      "away": "Brentford",
-      "date": "12.12.2026",
-      "time": "18:00",
-      "odds": "MS1: 2.65 | X: 3.65 | MS2: 2.60",
-      "odds_detail": {
-        "ms1": 2.65,
-        "x": 3.65,
-        "ms2": 2.6
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 2.55,
-        "x": 3.65,
-        "ms2": 2.63
-      },
-      "current_odds": {
-        "ms1": 2.65,
-        "x": 3.65,
-        "ms2": 2.6
-      },
-      "odds_change_pct": {
-        "ms1": 3.92,
-        "x": 0.0,
-        "ms2": -1.14
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-03T17:06:01.691664+03:00",
-          "ms1": 2.55,
-          "x": 3.65,
-          "ms2": 2.63
-        },
-        {
-          "timestamp": "2026-12-06T22:39:20.653416+03:00",
-          "ms1": 2.65,
-          "x": 3.65,
-          "ms2": 2.6
-        }
-      ],
-      "home_stats": {
-        "name": "Fulham",
-        "home_avg_scored": 1.07,
-        "home_avg_conceded": 1.29,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.36,
-        "played": 14,
-        "rank": 16,
-        "points": 13,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Brentford",
-        "away_avg_scored": 1.86,
-        "away_avg_conceded": 0.93,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.79,
-        "played": 14,
-        "rank": 6,
-        "points": 22,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "English Premier League",
       "event_id": 1028072843,
       "home": "Liverpool",
       "away": "Leeds United",
@@ -777,6 +707,82 @@
     },
     {
       "league": "English Premier League",
+      "event_id": 1028072827,
+      "home": "Fulham",
+      "away": "Brentford",
+      "date": "12.12.2026",
+      "time": "18:00",
+      "odds": "MS1: 2.75 | X: 3.65 | MS2: 2.50",
+      "odds_detail": {
+        "ms1": 2.75,
+        "x": 3.65,
+        "ms2": 2.5
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 2.55,
+        "x": 3.65,
+        "ms2": 2.63
+      },
+      "current_odds": {
+        "ms1": 2.75,
+        "x": 3.65,
+        "ms2": 2.5
+      },
+      "odds_change_pct": {
+        "ms1": 7.84,
+        "x": 0.0,
+        "ms2": -4.94
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-12-03T17:06:01.691664+03:00",
+          "ms1": 2.55,
+          "x": 3.65,
+          "ms2": 2.63
+        },
+        {
+          "timestamp": "2026-12-06T22:39:20.653416+03:00",
+          "ms1": 2.65,
+          "x": 3.65,
+          "ms2": 2.6
+        },
+        {
+          "timestamp": "2026-12-07T08:07:46.775451+03:00",
+          "ms1": 2.75,
+          "x": 3.65,
+          "ms2": 2.5
+        }
+      ],
+      "home_stats": {
+        "name": "Fulham",
+        "home_avg_scored": 1.07,
+        "home_avg_conceded": 1.29,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.36,
+        "played": 14,
+        "rank": 16,
+        "points": 13,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Brentford",
+        "away_avg_scored": 1.86,
+        "away_avg_conceded": 0.93,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.79,
+        "played": 14,
+        "rank": 6,
+        "points": 22,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "English Premier League",
       "event_id": 1028072841,
       "home": "Manchester City",
       "away": "Chelsea",
@@ -852,11 +858,11 @@
       "away": "AFC Bournemouth",
       "date": "13.12.2026",
       "time": "17:00",
-      "odds": "MS1: 1.55 | X: 4.50 | MS2: 6.00",
+      "odds": "MS1: 1.56 | X: 4.30 | MS2: 5.60",
       "odds_detail": {
-        "ms1": 1.55,
-        "x": 4.5,
-        "ms2": 6.0
+        "ms1": 1.56,
+        "x": 4.3,
+        "ms2": 5.6
       },
       "odds_available": true,
       "opening_odds": {
@@ -865,14 +871,14 @@
         "ms2": 6.0
       },
       "current_odds": {
-        "ms1": 1.55,
-        "x": 4.5,
-        "ms2": 6.0
+        "ms1": 1.56,
+        "x": 4.3,
+        "ms2": 5.6
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": 0.65,
+        "x": -4.44,
+        "ms2": -6.67
       },
       "odds_history": [
         {
@@ -880,6 +886,12 @@
           "ms1": 1.55,
           "x": 4.5,
           "ms2": 6.0
+        },
+        {
+          "timestamp": "2026-12-07T08:07:46.775451+03:00",
+          "ms1": 1.56,
+          "x": 4.3,
+          "ms2": 5.6
         }
       ],
       "home_stats": {
