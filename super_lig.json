@@ -2,7 +2,7 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-08T03:57:05.101595+03:00",
+  "last_updated": "2026-12-09T01:46:43.612098+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -570,11 +570,11 @@
       "away": "Kasimpasa",
       "date": "12.12.2026",
       "time": "13:30",
-      "odds": "MS1: 2.60 | X: 3.25 | MS2: 2.70",
+      "odds": "MS1: 2.60 | X: 3.15 | MS2: 2.75",
       "odds_detail": {
         "ms1": 2.6,
-        "x": 3.25,
-        "ms2": 2.7
+        "x": 3.15,
+        "ms2": 2.75
       },
       "odds_available": true,
       "opening_odds": {
@@ -584,13 +584,13 @@
       },
       "current_odds": {
         "ms1": 2.6,
-        "x": 3.25,
-        "ms2": 2.7
+        "x": 3.15,
+        "ms2": 2.75
       },
       "odds_change_pct": {
         "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "x": -3.08,
+        "ms2": 1.85
       },
       "odds_history": [
         {
@@ -598,6 +598,12 @@
           "ms1": 2.6,
           "x": 3.25,
           "ms2": 2.7
+        },
+        {
+          "timestamp": "2026-12-09T01:46:43.612098+03:00",
+          "ms1": 2.6,
+          "x": 3.15,
+          "ms2": 2.75
         }
       ],
       "home_stats": {
