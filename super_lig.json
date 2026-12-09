@@ -2,7 +2,7 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-09T01:46:43.612098+03:00",
+  "last_updated": "2026-12-09T11:30:28.582505+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -850,11 +850,11 @@
       "away": "Konyaspor",
       "date": "13.12.2026",
       "time": "16:00",
-      "odds": "MS1: 2.02 | X: 3.50 | MS2: 3.50",
+      "odds": "MS1: 1.95 | X: 3.50 | MS2: 3.75",
       "odds_detail": {
-        "ms1": 2.02,
+        "ms1": 1.95,
         "x": 3.5,
-        "ms2": 3.5
+        "ms2": 3.75
       },
       "odds_available": true,
       "opening_odds": {
@@ -863,14 +863,14 @@
         "ms2": 3.55
       },
       "current_odds": {
-        "ms1": 2.02,
+        "ms1": 1.95,
         "x": 3.5,
-        "ms2": 3.5
+        "ms2": 3.75
       },
       "odds_change_pct": {
-        "ms1": 0.0,
+        "ms1": -3.47,
         "x": 1.45,
-        "ms2": -1.41
+        "ms2": 5.63
       },
       "odds_history": [
         {
@@ -884,6 +884,12 @@
           "ms1": 2.02,
           "x": 3.5,
           "ms2": 3.5
+        },
+        {
+          "timestamp": "2026-12-09T11:30:28.582505+03:00",
+          "ms1": 1.95,
+          "x": 3.5,
+          "ms2": 3.75
         }
       ],
       "home_stats": {
