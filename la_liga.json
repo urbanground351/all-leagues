@@ -2,7 +2,7 @@
   "league": "Spanish LALIGA",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-11T07:58:18.929154+03:00",
+  "last_updated": "2026-12-12T07:45:02.742899+03:00",
   "total_teams": 20,
   "teams": [
     {
@@ -117,27 +117,27 @@
       "name": "Sevilla",
       "id": "243",
       "rank": 5,
-      "points": 25,
-      "played": 15,
+      "points": 26,
+      "played": 16,
       "wins": 7,
-      "draws": 4,
+      "draws": 5,
       "losses": 4,
       "goals_for": 28,
       "goals_against": 23,
       "goal_diff": 5,
-      "avg_scored": 1.87,
-      "avg_conceded": 1.53,
-      "win_rate": 46.7,
+      "avg_scored": 1.75,
+      "avg_conceded": 1.44,
+      "win_rate": 43.8,
       "matches": [],
-      "home_avg_scored": 1.87,
-      "home_avg_conceded": 1.53,
-      "away_avg_scored": 1.87,
-      "away_avg_conceded": 1.53,
+      "home_avg_scored": 1.75,
+      "home_avg_conceded": 1.44,
+      "away_avg_scored": 1.75,
+      "away_avg_conceded": 1.44,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.4,
+      "recent_goals_avg": 3.19,
       "recent_matches": []
     },
     {
@@ -495,27 +495,27 @@
       "name": "Elche",
       "id": "3751",
       "rank": 19,
-      "points": 11,
-      "played": 15,
+      "points": 12,
+      "played": 16,
       "wins": 2,
-      "draws": 5,
+      "draws": 6,
       "losses": 8,
       "goals_for": 17,
       "goals_against": 26,
       "goal_diff": -9,
-      "avg_scored": 1.13,
-      "avg_conceded": 1.73,
-      "win_rate": 13.3,
+      "avg_scored": 1.06,
+      "avg_conceded": 1.62,
+      "win_rate": 12.5,
       "matches": [],
-      "home_avg_scored": 1.13,
-      "home_avg_conceded": 1.73,
-      "away_avg_scored": 1.13,
-      "away_avg_conceded": 1.73,
+      "home_avg_scored": 1.06,
+      "home_avg_conceded": 1.62,
+      "away_avg_scored": 1.06,
+      "away_avg_conceded": 1.62,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.86,
+      "recent_goals_avg": 2.68,
       "recent_matches": []
     },
     {
@@ -549,110 +549,16 @@
   "upcoming_matches": [
     {
       "league": "Spanish LALIGA",
-      "event_id": 1028209148,
-      "home": "Elche",
-      "away": "Sevilla",
-      "date": "11.12.2026",
-      "time": "23:00",
-      "odds": "MS1: 4.20 | X: 3.55 | MS2: 1.87",
-      "odds_detail": {
-        "ms1": 4.2,
-        "x": 3.55,
-        "ms2": 1.87
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 3.25,
-        "x": 3.35,
-        "ms2": 2.23
-      },
-      "current_odds": {
-        "ms1": 4.2,
-        "x": 3.55,
-        "ms2": 1.87
-      },
-      "odds_change_pct": {
-        "ms1": 29.23,
-        "x": 5.97,
-        "ms2": -16.14
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-02T12:43:55.496463+03:00",
-          "ms1": 3.25,
-          "x": 3.35,
-          "ms2": 2.23
-        },
-        {
-          "timestamp": "2026-12-05T22:40:22.070246+03:00",
-          "ms1": 3.3,
-          "x": 3.35,
-          "ms2": 2.2
-        },
-        {
-          "timestamp": "2026-12-08T03:57:05.817808+03:00",
-          "ms1": 3.4,
-          "x": 3.35,
-          "ms2": 2.14
-        },
-        {
-          "timestamp": "2026-12-09T01:46:44.140095+03:00",
-          "ms1": 3.55,
-          "x": 3.35,
-          "ms2": 2.1
-        },
-        {
-          "timestamp": "2026-12-10T04:56:34.360640+03:00",
-          "ms1": 3.8,
-          "x": 3.4,
-          "ms2": 2.0
-        },
-        {
-          "timestamp": "2026-12-11T07:58:18.929154+03:00",
-          "ms1": 4.2,
-          "x": 3.55,
-          "ms2": 1.87
-        }
-      ],
-      "home_stats": {
-        "name": "Elche",
-        "home_avg_scored": 1.13,
-        "home_avg_conceded": 1.73,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.86,
-        "played": 15,
-        "rank": 19,
-        "points": 11,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Sevilla",
-        "away_avg_scored": 1.87,
-        "away_avg_conceded": 1.53,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.4,
-        "played": 15,
-        "rank": 5,
-        "points": 25,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
       "event_id": 1028209143,
       "home": "Levante",
       "away": "Alavés",
       "date": "12.12.2026",
       "time": "16:00",
-      "odds": "MS1: 2.70 | X: 3.30 | MS2: 2.63",
+      "odds": "MS1: 2.75 | X: 3.50 | MS2: 2.48",
       "odds_detail": {
-        "ms1": 2.7,
-        "x": 3.3,
-        "ms2": 2.63
+        "ms1": 2.75,
+        "x": 3.5,
+        "ms2": 2.48
       },
       "odds_available": true,
       "opening_odds": {
@@ -661,14 +567,14 @@
         "ms2": 2.6
       },
       "current_odds": {
-        "ms1": 2.7,
-        "x": 3.3,
-        "ms2": 2.63
+        "ms1": 2.75,
+        "x": 3.5,
+        "ms2": 2.48
       },
       "odds_change_pct": {
-        "ms1": 1.89,
-        "x": -1.49,
-        "ms2": 1.15
+        "ms1": 3.77,
+        "x": 4.48,
+        "ms2": -4.62
       },
       "odds_history": [
         {
@@ -694,6 +600,12 @@
           "ms1": 2.7,
           "x": 3.3,
           "ms2": 2.63
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 2.75,
+          "x": 3.5,
+          "ms2": 2.48
         }
       ],
       "home_stats": {
@@ -730,11 +642,11 @@
       "away": "Rayo Vallecano",
       "date": "12.12.2026",
       "time": "18:15",
-      "odds": "MS1: 1.61 | X: 4.20 | MS2: 5.00",
+      "odds": "MS1: 1.58 | X: 4.30 | MS2: 5.25",
       "odds_detail": {
-        "ms1": 1.61,
-        "x": 4.2,
-        "ms2": 5.0
+        "ms1": 1.58,
+        "x": 4.3,
+        "ms2": 5.25
       },
       "odds_available": true,
       "opening_odds": {
@@ -743,14 +655,14 @@
         "ms2": 5.0
       },
       "current_odds": {
-        "ms1": 1.61,
-        "x": 4.2,
-        "ms2": 5.0
+        "ms1": 1.58,
+        "x": 4.3,
+        "ms2": 5.25
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": -1.18,
-        "ms2": 0.0
+        "ms1": -1.86,
+        "x": 1.18,
+        "ms2": 5.0
       },
       "odds_history": [
         {
@@ -782,6 +694,12 @@
           "ms1": 1.61,
           "x": 4.2,
           "ms2": 5.0
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 1.58,
+          "x": 4.3,
+          "ms2": 5.25
         }
       ],
       "home_stats": {
@@ -818,11 +736,11 @@
       "away": "Barcelona",
       "date": "12.12.2026",
       "time": "20:30",
-      "odds": "MS1: 18.00 | X: 9.50 | MS2: 1.12",
+      "odds": "MS1: 19.00 | X: 10.00 | MS2: 1.11",
       "odds_detail": {
-        "ms1": 18.0,
-        "x": 9.5,
-        "ms2": 1.12
+        "ms1": 19.0,
+        "x": 10.0,
+        "ms2": 1.11
       },
       "odds_available": true,
       "opening_odds": {
@@ -831,14 +749,14 @@
         "ms2": 1.15
       },
       "current_odds": {
-        "ms1": 18.0,
-        "x": 9.5,
-        "ms2": 1.12
+        "ms1": 19.0,
+        "x": 10.0,
+        "ms2": 1.11
       },
       "odds_change_pct": {
-        "ms1": 20.0,
-        "x": 11.76,
-        "ms2": -2.61
+        "ms1": 26.67,
+        "x": 17.65,
+        "ms2": -3.48
       },
       "odds_history": [
         {
@@ -864,6 +782,12 @@
           "ms1": 18.0,
           "x": 9.5,
           "ms2": 1.12
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 19.0,
+          "x": 10.0,
+          "ms2": 1.11
         }
       ],
       "home_stats": {
@@ -900,11 +824,11 @@
       "away": "Racing Santander",
       "date": "12.12.2026",
       "time": "23:00",
-      "odds": "MS1: 1.38 | X: 5.40 | MS2: 6.75",
+      "odds": "MS1: 1.46 | X: 5.10 | MS2: 5.80",
       "odds_detail": {
-        "ms1": 1.38,
-        "x": 5.4,
-        "ms2": 6.75
+        "ms1": 1.46,
+        "x": 5.1,
+        "ms2": 5.8
       },
       "odds_available": true,
       "opening_odds": {
@@ -913,14 +837,14 @@
         "ms2": 6.75
       },
       "current_odds": {
-        "ms1": 1.38,
-        "x": 5.4,
-        "ms2": 6.75
+        "ms1": 1.46,
+        "x": 5.1,
+        "ms2": 5.8
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": 5.8,
+        "x": -5.56,
+        "ms2": -14.07
       },
       "odds_history": [
         {
@@ -952,6 +876,12 @@
           "ms1": 1.38,
           "x": 5.4,
           "ms2": 6.75
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 1.46,
+          "x": 5.1,
+          "ms2": 5.8
         }
       ],
       "home_stats": {
@@ -1070,11 +1000,11 @@
       "away": "Athletic Club",
       "date": "13.12.2026",
       "time": "18:15",
-      "odds": "MS1: 3.25 | X: 3.35 | MS2: 2.20",
+      "odds": "MS1: 3.30 | X: 3.40 | MS2: 2.18",
       "odds_detail": {
-        "ms1": 3.25,
-        "x": 3.35,
-        "ms2": 2.2
+        "ms1": 3.3,
+        "x": 3.4,
+        "ms2": 2.18
       },
       "odds_available": true,
       "opening_odds": {
@@ -1083,14 +1013,14 @@
         "ms2": 2.2
       },
       "current_odds": {
-        "ms1": 3.25,
-        "x": 3.35,
-        "ms2": 2.2
+        "ms1": 3.3,
+        "x": 3.4,
+        "ms2": 2.18
       },
       "odds_change_pct": {
-        "ms1": -1.52,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": 0.0,
+        "x": 1.49,
+        "ms2": -0.91
       },
       "odds_history": [
         {
@@ -1110,6 +1040,12 @@
           "ms1": 3.25,
           "x": 3.35,
           "ms2": 2.2
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 3.3,
+          "x": 3.4,
+          "ms2": 2.18
         }
       ],
       "home_stats": {
@@ -1146,10 +1082,10 @@
       "away": "Getafe",
       "date": "13.12.2026",
       "time": "20:30",
-      "odds": "MS1: 1.57 | X: 4.00 | MS2: 5.80",
+      "odds": "MS1: 1.56 | X: 4.10 | MS2: 5.80",
       "odds_detail": {
-        "ms1": 1.57,
-        "x": 4.0,
+        "ms1": 1.56,
+        "x": 4.1,
         "ms2": 5.8
       },
       "odds_available": true,
@@ -1159,13 +1095,13 @@
         "ms2": 5.75
       },
       "current_odds": {
-        "ms1": 1.57,
-        "x": 4.0,
+        "ms1": 1.56,
+        "x": 4.1,
         "ms2": 5.8
       },
       "odds_change_pct": {
-        "ms1": -0.63,
-        "x": 0.0,
+        "ms1": -1.27,
+        "x": 2.5,
         "ms2": 0.87
       },
       "odds_history": [
@@ -1191,6 +1127,12 @@
           "timestamp": "2026-12-10T04:56:34.360640+03:00",
           "ms1": 1.57,
           "x": 4.0,
+          "ms2": 5.8
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 1.56,
+          "x": 4.1,
           "ms2": 5.8
         }
       ],
@@ -1228,11 +1170,11 @@
       "away": "Osasuna",
       "date": "13.12.2026",
       "time": "23:00",
-      "odds": "MS1: 1.15 | X: 8.50 | MS2: 15.00",
+      "odds": "MS1: 1.13 | X: 9.00 | MS2: 17.00",
       "odds_detail": {
-        "ms1": 1.15,
-        "x": 8.5,
-        "ms2": 15.0
+        "ms1": 1.13,
+        "x": 9.0,
+        "ms2": 17.0
       },
       "odds_available": true,
       "opening_odds": {
@@ -1241,14 +1183,14 @@
         "ms2": 19.0
       },
       "current_odds": {
-        "ms1": 1.15,
-        "x": 8.5,
-        "ms2": 15.0
+        "ms1": 1.13,
+        "x": 9.0,
+        "ms2": 17.0
       },
       "odds_change_pct": {
-        "ms1": 3.6,
-        "x": -15.0,
-        "ms2": -21.05
+        "ms1": 1.8,
+        "x": -10.0,
+        "ms2": -10.53
       },
       "odds_history": [
         {
@@ -1268,6 +1210,12 @@
           "ms1": 1.15,
           "x": 8.5,
           "ms2": 15.0
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 1.13,
+          "x": 9.0,
+          "ms2": 17.0
         }
       ],
       "home_stats": {
@@ -1304,11 +1252,11 @@
       "away": "Celta Vigo",
       "date": "14.12.2026",
       "time": "23:00",
-      "odds": "MS1: 2.60 | X: 3.20 | MS2: 2.80",
+      "odds": "MS1: 2.60 | X: 3.25 | MS2: 2.75",
       "odds_detail": {
         "ms1": 2.6,
-        "x": 3.2,
-        "ms2": 2.8
+        "x": 3.25,
+        "ms2": 2.75
       },
       "odds_available": true,
       "opening_odds": {
@@ -1318,13 +1266,13 @@
       },
       "current_odds": {
         "ms1": 2.6,
-        "x": 3.2,
-        "ms2": 2.8
+        "x": 3.25,
+        "ms2": 2.75
       },
       "odds_change_pct": {
         "ms1": 0.0,
-        "x": -1.54,
-        "ms2": 1.82
+        "x": 0.0,
+        "ms2": 0.0
       },
       "odds_history": [
         {
@@ -1350,6 +1298,12 @@
           "ms1": 2.6,
           "x": 3.2,
           "ms2": 2.8
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 2.6,
+          "x": 3.25,
+          "ms2": 2.75
         }
       ],
       "home_stats": {
@@ -1386,11 +1340,11 @@
       "away": "Racing Santander",
       "date": "19.12.2026",
       "time": "16:00",
-      "odds": "MS1: 1.54 | X: 4.40 | MS2: 5.50",
+      "odds": "MS1: 1.50 | X: 4.50 | MS2: 5.80",
       "odds_detail": {
-        "ms1": 1.54,
-        "x": 4.4,
-        "ms2": 5.5
+        "ms1": 1.5,
+        "x": 4.5,
+        "ms2": 5.8
       },
       "odds_available": true,
       "opening_odds": {
@@ -1399,14 +1353,14 @@
         "ms2": 5.5
       },
       "current_odds": {
-        "ms1": 1.54,
-        "x": 4.4,
-        "ms2": 5.5
+        "ms1": 1.5,
+        "x": 4.5,
+        "ms2": 5.8
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": -2.6,
+        "x": 2.27,
+        "ms2": 5.45
       },
       "odds_history": [
         {
@@ -1414,19 +1368,25 @@
           "ms1": 1.54,
           "x": 4.4,
           "ms2": 5.5
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 1.5,
+          "x": 4.5,
+          "ms2": 5.8
         }
       ],
       "home_stats": {
         "name": "Sevilla",
-        "home_avg_scored": 1.87,
-        "home_avg_conceded": 1.53,
+        "home_avg_scored": 1.75,
+        "home_avg_conceded": 1.44,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.4,
-        "played": 15,
+        "recent_goals_avg": 3.19,
+        "played": 16,
         "rank": 5,
-        "points": 25,
+        "points": 26,
         "recent_matches": []
       },
       "away_stats": {
@@ -1520,11 +1480,11 @@
       "away": "Villarreal",
       "date": "19.12.2026",
       "time": "20:30",
-      "odds": "MS1: 2.88 | X: 3.60 | MS2: 2.33",
+      "odds": "MS1: 2.85 | X: 3.55 | MS2: 2.35",
       "odds_detail": {
-        "ms1": 2.88,
-        "x": 3.6,
-        "ms2": 2.33
+        "ms1": 2.85,
+        "x": 3.55,
+        "ms2": 2.35
       },
       "odds_available": true,
       "opening_odds": {
@@ -1533,14 +1493,14 @@
         "ms2": 2.33
       },
       "current_odds": {
-        "ms1": 2.88,
-        "x": 3.6,
-        "ms2": 2.33
+        "ms1": 2.85,
+        "x": 3.55,
+        "ms2": 2.35
       },
       "odds_change_pct": {
-        "ms1": -0.69,
-        "x": 2.86,
-        "ms2": 0.0
+        "ms1": -1.72,
+        "x": 1.43,
+        "ms2": 0.86
       },
       "odds_history": [
         {
@@ -1554,6 +1514,12 @@
           "ms1": 2.88,
           "x": 3.6,
           "ms2": 2.33
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 2.85,
+          "x": 3.55,
+          "ms2": 2.35
         }
       ],
       "home_stats": {
@@ -1833,15 +1799,15 @@
       },
       "away_stats": {
         "name": "Elche",
-        "away_avg_scored": 1.13,
-        "away_avg_conceded": 1.73,
+        "away_avg_scored": 1.06,
+        "away_avg_conceded": 1.62,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.86,
-        "played": 15,
+        "recent_goals_avg": 2.68,
+        "played": 16,
         "rank": 19,
-        "points": 11,
+        "points": 12,
         "recent_matches": []
       }
     },
@@ -1986,10 +1952,10 @@
       "away": "Real Betis",
       "date": "21.12.2026",
       "time": "23:00",
-      "odds": "MS1: 2.12 | X: 3.65 | MS2: 3.25",
+      "odds": "MS1: 2.12 | X: 3.60 | MS2: 3.25",
       "odds_detail": {
         "ms1": 2.12,
-        "x": 3.65,
+        "x": 3.6,
         "ms2": 3.25
       },
       "odds_available": true,
@@ -2000,12 +1966,12 @@
       },
       "current_odds": {
         "ms1": 2.12,
-        "x": 3.65,
+        "x": 3.6,
         "ms2": 3.25
       },
       "odds_change_pct": {
         "ms1": 0.0,
-        "x": 1.39,
+        "x": 0.0,
         "ms2": 0.0
       },
       "odds_history": [
@@ -2019,6 +1985,12 @@
           "timestamp": "2026-12-11T07:58:18.929154+03:00",
           "ms1": 2.12,
           "x": 3.65,
+          "ms2": 3.25
+        },
+        {
+          "timestamp": "2026-12-12T07:45:02.742899+03:00",
+          "ms1": 2.12,
+          "x": 3.6,
           "ms2": 3.25
         }
       ],
