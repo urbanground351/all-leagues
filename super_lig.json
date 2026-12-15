@@ -2,7 +2,7 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-14T05:53:38.977740+03:00",
+  "last_updated": "2026-12-15T12:06:36.312648+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -60,9 +60,36 @@
       "recent_matches": []
     },
     {
+      "name": "Besiktas",
+      "id": "1895",
+      "rank": 3,
+      "points": 32,
+      "played": 15,
+      "wins": 10,
+      "draws": 2,
+      "losses": 3,
+      "goals_for": 37,
+      "goals_against": 18,
+      "goal_diff": 19,
+      "avg_scored": 2.47,
+      "avg_conceded": 1.2,
+      "win_rate": 66.7,
+      "matches": [],
+      "home_avg_scored": 2.47,
+      "home_avg_conceded": 1.2,
+      "away_avg_scored": 2.47,
+      "away_avg_conceded": 1.2,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 3.67,
+      "recent_matches": []
+    },
+    {
       "name": "Amed SFK",
       "id": "132335",
-      "rank": 3,
+      "rank": 4,
       "points": 30,
       "played": 15,
       "wins": 9,
@@ -84,33 +111,6 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 3.6,
-      "recent_matches": []
-    },
-    {
-      "name": "Besiktas",
-      "id": "1895",
-      "rank": 4,
-      "points": 29,
-      "played": 14,
-      "wins": 9,
-      "draws": 2,
-      "losses": 3,
-      "goals_for": 34,
-      "goals_against": 17,
-      "goal_diff": 17,
-      "avg_scored": 2.43,
-      "avg_conceded": 1.21,
-      "win_rate": 64.3,
-      "matches": [],
-      "home_avg_scored": 2.43,
-      "home_avg_conceded": 1.21,
-      "away_avg_scored": 2.43,
-      "away_avg_conceded": 1.21,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.64,
       "recent_matches": []
     },
     {
@@ -442,26 +442,26 @@
       "id": "20070",
       "rank": 17,
       "points": 8,
-      "played": 14,
+      "played": 15,
       "wins": 2,
       "draws": 2,
-      "losses": 10,
-      "goals_for": 10,
-      "goals_against": 24,
-      "goal_diff": -14,
-      "avg_scored": 0.71,
-      "avg_conceded": 1.71,
-      "win_rate": 14.3,
+      "losses": 11,
+      "goals_for": 11,
+      "goals_against": 27,
+      "goal_diff": -16,
+      "avg_scored": 0.73,
+      "avg_conceded": 1.8,
+      "win_rate": 13.3,
       "matches": [],
-      "home_avg_scored": 0.71,
-      "home_avg_conceded": 1.71,
-      "away_avg_scored": 0.71,
-      "away_avg_conceded": 1.71,
+      "home_avg_scored": 0.73,
+      "home_avg_conceded": 1.8,
+      "away_avg_scored": 0.73,
+      "away_avg_conceded": 1.8,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.42,
+      "recent_goals_avg": 2.53,
       "recent_matches": []
     },
     {
@@ -493,100 +493,6 @@
     }
   ],
   "upcoming_matches": [
-    {
-      "league": "Trendyol Süper Lig",
-      "event_id": 1028328463,
-      "home": "Gaziantep FK",
-      "away": "Besiktas",
-      "date": "14.12.2026",
-      "time": "20:00",
-      "odds": "MS1: 5.50 | X: 4.20 | MS2: 1.55",
-      "odds_detail": {
-        "ms1": 5.5,
-        "x": 4.2,
-        "ms2": 1.55
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 6.25,
-        "x": 4.6,
-        "ms2": 1.46
-      },
-      "current_odds": {
-        "ms1": 5.5,
-        "x": 4.2,
-        "ms2": 1.55
-      },
-      "odds_change_pct": {
-        "ms1": -12.0,
-        "x": -8.7,
-        "ms2": 6.16
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-08T03:57:05.101595+03:00",
-          "ms1": 6.25,
-          "x": 4.6,
-          "ms2": 1.46
-        },
-        {
-          "timestamp": "2026-12-10T04:56:33.556201+03:00",
-          "ms1": 6.4,
-          "x": 4.6,
-          "ms2": 1.45
-        },
-        {
-          "timestamp": "2026-12-11T07:58:18.499855+03:00",
-          "ms1": 6.4,
-          "x": 4.5,
-          "ms2": 1.46
-        },
-        {
-          "timestamp": "2026-12-12T07:45:01.921575+03:00",
-          "ms1": 6.4,
-          "x": 4.6,
-          "ms2": 1.45
-        },
-        {
-          "timestamp": "2026-12-13T06:30:48.909014+03:00",
-          "ms1": 6.4,
-          "x": 4.5,
-          "ms2": 1.46
-        },
-        {
-          "timestamp": "2026-12-14T05:53:38.977740+03:00",
-          "ms1": 5.5,
-          "x": 4.2,
-          "ms2": 1.55
-        }
-      ],
-      "home_stats": {
-        "name": "Gaziantep FK",
-        "home_avg_scored": 0.71,
-        "home_avg_conceded": 1.71,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.42,
-        "played": 14,
-        "rank": 17,
-        "points": 8,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Besiktas",
-        "away_avg_scored": 2.43,
-        "away_avg_conceded": 1.21,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.64,
-        "played": 14,
-        "rank": 4,
-        "points": 29,
-        "recent_matches": []
-      }
-    },
     {
       "league": "Trendyol Süper Lig",
       "event_id": 1028328493,
@@ -715,7 +621,7 @@
         "form": [],
         "recent_goals_avg": 3.6,
         "played": 15,
-        "rank": 3,
+        "rank": 4,
         "points": 30,
         "recent_matches": []
       },
@@ -810,11 +716,11 @@
       "away": "Erzurum BB",
       "date": "19.12.2026",
       "time": "16:00",
-      "odds": "MS1: 1.63 | X: 4.00 | MS2: 5.00",
+      "odds": "MS1: 1.58 | X: 4.00 | MS2: 5.50",
       "odds_detail": {
-        "ms1": 1.63,
+        "ms1": 1.58,
         "x": 4.0,
-        "ms2": 5.0
+        "ms2": 5.5
       },
       "odds_available": true,
       "opening_odds": {
@@ -823,14 +729,14 @@
         "ms2": 5.0
       },
       "current_odds": {
-        "ms1": 1.63,
+        "ms1": 1.58,
         "x": 4.0,
-        "ms2": 5.0
+        "ms2": 5.5
       },
       "odds_change_pct": {
-        "ms1": 0.0,
+        "ms1": -3.07,
         "x": 0.0,
-        "ms2": 0.0
+        "ms2": 10.0
       },
       "odds_history": [
         {
@@ -838,6 +744,12 @@
           "ms1": 1.63,
           "x": 4.0,
           "ms2": 5.0
+        },
+        {
+          "timestamp": "2026-12-15T12:06:36.312648+03:00",
+          "ms1": 1.58,
+          "x": 4.0,
+          "ms2": 5.5
         }
       ],
       "home_stats": {
@@ -874,11 +786,11 @@
       "away": "Alanyaspor",
       "date": "19.12.2026",
       "time": "19:00",
-      "odds": "MS1: 1.19 | X: 6.25 | MS2: 12.50",
+      "odds": "MS1: 1.19 | X: 6.25 | MS2: 12.00",
       "odds_detail": {
         "ms1": 1.19,
         "x": 6.25,
-        "ms2": 12.5
+        "ms2": 12.0
       },
       "odds_available": true,
       "opening_odds": {
@@ -889,12 +801,12 @@
       "current_odds": {
         "ms1": 1.19,
         "x": 6.25,
-        "ms2": 12.5
+        "ms2": 12.0
       },
       "odds_change_pct": {
         "ms1": -1.65,
         "x": 4.17,
-        "ms2": 8.7
+        "ms2": 4.35
       },
       "odds_history": [
         {
@@ -908,6 +820,12 @@
           "ms1": 1.19,
           "x": 6.25,
           "ms2": 12.5
+        },
+        {
+          "timestamp": "2026-12-15T12:06:36.312648+03:00",
+          "ms1": 1.19,
+          "x": 6.25,
+          "ms2": 12.0
         }
       ],
       "home_stats": {
@@ -944,10 +862,10 @@
       "away": "Çorum FK",
       "date": "20.12.2026",
       "time": "13:30",
-      "odds": "MS1: 2.80 | X: 3.40 | MS2: 2.40",
+      "odds": "MS1: 2.80 | X: 3.45 | MS2: 2.40",
       "odds_detail": {
         "ms1": 2.8,
-        "x": 3.4,
+        "x": 3.45,
         "ms2": 2.4
       },
       "odds_available": true,
@@ -958,12 +876,12 @@
       },
       "current_odds": {
         "ms1": 2.8,
-        "x": 3.4,
+        "x": 3.45,
         "ms2": 2.4
       },
       "odds_change_pct": {
         "ms1": 0.0,
-        "x": 0.0,
+        "x": 1.47,
         "ms2": 0.0
       },
       "odds_history": [
@@ -971,6 +889,12 @@
           "timestamp": "2026-12-14T05:53:38.977740+03:00",
           "ms1": 2.8,
           "x": 3.4,
+          "ms2": 2.4
+        },
+        {
+          "timestamp": "2026-12-15T12:06:36.312648+03:00",
+          "ms1": 2.8,
+          "x": 3.45,
           "ms2": 2.4
         }
       ],
@@ -1053,13 +977,13 @@
       },
       "away_stats": {
         "name": "Gaziantep FK",
-        "away_avg_scored": 0.71,
-        "away_avg_conceded": 1.71,
+        "away_avg_scored": 0.73,
+        "away_avg_conceded": 1.8,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.42,
-        "played": 14,
+        "recent_goals_avg": 2.53,
+        "played": 15,
         "rank": 17,
         "points": 8,
         "recent_matches": []
@@ -1072,11 +996,11 @@
       "away": "Caykur Rizespor",
       "date": "20.12.2026",
       "time": "19:00",
-      "odds": "MS1: 1.27 | X: 5.50 | MS2: 8.50",
+      "odds": "MS1: 1.30 | X: 5.10 | MS2: 8.00",
       "odds_detail": {
-        "ms1": 1.27,
-        "x": 5.5,
-        "ms2": 8.5
+        "ms1": 1.3,
+        "x": 5.1,
+        "ms2": 8.0
       },
       "odds_available": true,
       "opening_odds": {
@@ -1085,14 +1009,14 @@
         "ms2": 8.5
       },
       "current_odds": {
-        "ms1": 1.27,
-        "x": 5.5,
-        "ms2": 8.5
+        "ms1": 1.3,
+        "x": 5.1,
+        "ms2": 8.0
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": 2.36,
+        "x": -7.27,
+        "ms2": -5.88
       },
       "odds_history": [
         {
@@ -1100,19 +1024,25 @@
           "ms1": 1.27,
           "x": 5.5,
           "ms2": 8.5
+        },
+        {
+          "timestamp": "2026-12-15T12:06:36.312648+03:00",
+          "ms1": 1.3,
+          "x": 5.1,
+          "ms2": 8.0
         }
       ],
       "home_stats": {
         "name": "Besiktas",
-        "home_avg_scored": 2.43,
-        "home_avg_conceded": 1.21,
+        "home_avg_scored": 2.47,
+        "home_avg_conceded": 1.2,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.64,
-        "played": 14,
-        "rank": 4,
-        "points": 29,
+        "recent_goals_avg": 3.67,
+        "played": 15,
+        "rank": 3,
+        "points": 32,
         "recent_matches": []
       },
       "away_stats": {
@@ -1126,6 +1056,70 @@
         "played": 15,
         "rank": 9,
         "points": 23,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "Trendyol Süper Lig",
+      "event_id": 1028328496,
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
+      "date": "21.12.2026",
+      "time": "20:00",
+      "odds": "MS1: 1.36 | X: 4.90 | MS2: 8.00",
+      "odds_detail": {
+        "ms1": 1.36,
+        "x": 4.9,
+        "ms2": 8.0
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 1.36,
+        "x": 4.9,
+        "ms2": 8.0
+      },
+      "current_odds": {
+        "ms1": 1.36,
+        "x": 4.9,
+        "ms2": 8.0
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-12-15T12:06:36.312648+03:00",
+          "ms1": 1.36,
+          "x": 4.9,
+          "ms2": 8.0
+        }
+      ],
+      "home_stats": {
+        "name": "Trabzonspor",
+        "home_avg_scored": 2.13,
+        "home_avg_conceded": 0.73,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.86,
+        "played": 15,
+        "rank": 2,
+        "points": 34,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Kocaelispor",
+        "away_avg_scored": 1.33,
+        "away_avg_conceded": 0.93,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.26,
+        "played": 15,
+        "rank": 7,
+        "points": 27,
         "recent_matches": []
       }
     }
