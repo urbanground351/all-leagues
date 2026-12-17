@@ -2,7 +2,7 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-16T23:34:11.776571+03:00",
+  "last_updated": "2026-12-17T06:52:31.461964+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -804,11 +804,11 @@
       "away": "Alanyaspor",
       "date": "19.12.2026",
       "time": "19:00",
-      "odds": "MS1: 1.19 | X: 6.25 | MS2: 12.00",
+      "odds": "MS1: 1.17 | X: 6.50 | MS2: 13.00",
       "odds_detail": {
-        "ms1": 1.19,
-        "x": 6.25,
-        "ms2": 12.0
+        "ms1": 1.17,
+        "x": 6.5,
+        "ms2": 13.0
       },
       "odds_available": true,
       "opening_odds": {
@@ -817,14 +817,14 @@
         "ms2": 11.5
       },
       "current_odds": {
-        "ms1": 1.19,
-        "x": 6.25,
-        "ms2": 12.0
+        "ms1": 1.17,
+        "x": 6.5,
+        "ms2": 13.0
       },
       "odds_change_pct": {
-        "ms1": -1.65,
-        "x": 4.17,
-        "ms2": 4.35
+        "ms1": -3.31,
+        "x": 8.33,
+        "ms2": 13.04
       },
       "odds_history": [
         {
@@ -844,6 +844,12 @@
           "ms1": 1.19,
           "x": 6.25,
           "ms2": 12.0
+        },
+        {
+          "timestamp": "2026-12-17T06:52:31.461964+03:00",
+          "ms1": 1.17,
+          "x": 6.5,
+          "ms2": 13.0
         }
       ],
       "home_stats": {
