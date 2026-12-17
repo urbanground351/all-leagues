@@ -2,7 +2,7 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-17T06:52:31.461964+03:00",
+  "last_updated": "2026-12-17T20:26:06.673305+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -1026,11 +1026,11 @@
       "away": "Caykur Rizespor",
       "date": "20.12.2026",
       "time": "19:00",
-      "odds": "MS1: 1.38 | X: 5.10 | MS2: 6.75",
+      "odds": "MS1: 1.36 | X: 4.80 | MS2: 7.00",
       "odds_detail": {
-        "ms1": 1.38,
-        "x": 5.1,
-        "ms2": 6.75
+        "ms1": 1.36,
+        "x": 4.8,
+        "ms2": 7.0
       },
       "odds_available": true,
       "opening_odds": {
@@ -1039,14 +1039,14 @@
         "ms2": 8.5
       },
       "current_odds": {
-        "ms1": 1.38,
-        "x": 5.1,
-        "ms2": 6.75
+        "ms1": 1.36,
+        "x": 4.8,
+        "ms2": 7.0
       },
       "odds_change_pct": {
-        "ms1": 8.66,
-        "x": -7.27,
-        "ms2": -20.59
+        "ms1": 7.09,
+        "x": -12.73,
+        "ms2": -17.65
       },
       "odds_history": [
         {
@@ -1066,6 +1066,12 @@
           "ms1": 1.38,
           "x": 5.1,
           "ms2": 6.75
+        },
+        {
+          "timestamp": "2026-12-17T20:26:06.673305+03:00",
+          "ms1": 1.36,
+          "x": 4.8,
+          "ms2": 7.0
         }
       ],
       "home_stats": {
