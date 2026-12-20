@@ -2,34 +2,34 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-19T19:14:11.169572+03:00",
+  "last_updated": "2026-12-20T05:48:03.584872+03:00",
   "total_teams": 18,
   "teams": [
     {
       "name": "Galatasaray",
       "id": "432",
       "rank": 1,
-      "points": 38,
-      "played": 15,
+      "points": 39,
+      "played": 16,
       "wins": 12,
-      "draws": 2,
+      "draws": 3,
       "losses": 1,
-      "goals_for": 37,
-      "goals_against": 19,
+      "goals_for": 38,
+      "goals_against": 20,
       "goal_diff": 18,
-      "avg_scored": 2.47,
-      "avg_conceded": 1.27,
-      "win_rate": 80.0,
+      "avg_scored": 2.38,
+      "avg_conceded": 1.25,
+      "win_rate": 75.0,
       "matches": [],
-      "home_avg_scored": 2.47,
-      "home_avg_conceded": 1.27,
-      "away_avg_scored": 2.47,
-      "away_avg_conceded": 1.27,
+      "home_avg_scored": 2.38,
+      "home_avg_conceded": 1.25,
+      "away_avg_scored": 2.38,
+      "away_avg_conceded": 1.25,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.74,
+      "recent_goals_avg": 3.63,
       "recent_matches": []
     },
     {
@@ -387,27 +387,27 @@
       "name": "Alanyaspor",
       "id": "9078",
       "rank": 15,
-      "points": 13,
-      "played": 15,
+      "points": 14,
+      "played": 16,
       "wins": 3,
-      "draws": 4,
+      "draws": 5,
       "losses": 8,
-      "goals_for": 13,
-      "goals_against": 25,
+      "goals_for": 14,
+      "goals_against": 26,
       "goal_diff": -12,
-      "avg_scored": 0.87,
-      "avg_conceded": 1.67,
-      "win_rate": 20.0,
+      "avg_scored": 0.88,
+      "avg_conceded": 1.62,
+      "win_rate": 18.8,
       "matches": [],
-      "home_avg_scored": 0.87,
-      "home_avg_conceded": 1.67,
-      "away_avg_scored": 0.87,
-      "away_avg_conceded": 1.67,
+      "home_avg_scored": 0.88,
+      "home_avg_conceded": 1.62,
+      "away_avg_scored": 0.88,
+      "away_avg_conceded": 1.62,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.54,
+      "recent_goals_avg": 2.5,
       "recent_matches": []
     },
     {
@@ -493,100 +493,6 @@
     }
   ],
   "upcoming_matches": [
-    {
-      "league": "Trendyol Süper Lig",
-      "event_id": 1028328356,
-      "home": "Galatasaray",
-      "away": "Alanyaspor",
-      "date": "19.12.2026",
-      "time": "19:00",
-      "odds": "MS1: 1.09 | X: 8.50 | MS2: 17.00",
-      "odds_detail": {
-        "ms1": 1.09,
-        "x": 8.5,
-        "ms2": 17.0
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.21,
-        "x": 6.0,
-        "ms2": 11.5
-      },
-      "current_odds": {
-        "ms1": 1.09,
-        "x": 8.5,
-        "ms2": 17.0
-      },
-      "odds_change_pct": {
-        "ms1": -9.92,
-        "x": 41.67,
-        "ms2": 47.83
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-13T06:30:48.909014+03:00",
-          "ms1": 1.21,
-          "x": 6.0,
-          "ms2": 11.5
-        },
-        {
-          "timestamp": "2026-12-14T05:53:38.977740+03:00",
-          "ms1": 1.19,
-          "x": 6.25,
-          "ms2": 12.5
-        },
-        {
-          "timestamp": "2026-12-15T12:06:36.312648+03:00",
-          "ms1": 1.19,
-          "x": 6.25,
-          "ms2": 12.0
-        },
-        {
-          "timestamp": "2026-12-17T06:52:31.461964+03:00",
-          "ms1": 1.17,
-          "x": 6.5,
-          "ms2": 13.0
-        },
-        {
-          "timestamp": "2026-12-18T06:09:02.824587+03:00",
-          "ms1": 1.17,
-          "x": 7.0,
-          "ms2": 15.0
-        },
-        {
-          "timestamp": "2026-12-19T19:14:11.169572+03:00",
-          "ms1": 1.09,
-          "x": 8.5,
-          "ms2": 17.0
-        }
-      ],
-      "home_stats": {
-        "name": "Galatasaray",
-        "home_avg_scored": 2.47,
-        "home_avg_conceded": 1.27,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.74,
-        "played": 15,
-        "rank": 1,
-        "points": 38,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Alanyaspor",
-        "away_avg_scored": 0.87,
-        "away_avg_conceded": 1.67,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.54,
-        "played": 15,
-        "rank": 15,
-        "points": 13,
-        "recent_matches": []
-      }
-    },
     {
       "league": "Trendyol Süper Lig",
       "event_id": 1028328351,
