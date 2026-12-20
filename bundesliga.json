@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-20T05:48:04.518533+03:00",
+  "last_updated": "2026-12-20T19:30:29.384211+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -33,9 +33,36 @@
       "recent_matches": []
     },
     {
+      "name": "SC Freiburg",
+      "id": "126",
+      "rank": 2,
+      "points": 30,
+      "played": 14,
+      "wins": 9,
+      "draws": 3,
+      "losses": 2,
+      "goals_for": 30,
+      "goals_against": 15,
+      "goal_diff": 15,
+      "avg_scored": 2.14,
+      "avg_conceded": 1.07,
+      "win_rate": 64.3,
+      "matches": [],
+      "home_avg_scored": 2.14,
+      "home_avg_conceded": 1.07,
+      "away_avg_scored": 2.14,
+      "away_avg_conceded": 1.07,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 3.21,
+      "recent_matches": []
+    },
+    {
       "name": "Borussia Dortmund",
       "id": "124",
-      "rank": 2,
+      "rank": 3,
       "points": 30,
       "played": 14,
       "wins": 9,
@@ -62,7 +89,7 @@
     {
       "name": "Bayern Munich",
       "id": "132",
-      "rank": 3,
+      "rank": 4,
       "points": 29,
       "played": 14,
       "wins": 8,
@@ -84,33 +111,6 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 3.36,
-      "recent_matches": []
-    },
-    {
-      "name": "SC Freiburg",
-      "id": "126",
-      "rank": 4,
-      "points": 27,
-      "played": 13,
-      "wins": 8,
-      "draws": 3,
-      "losses": 2,
-      "goals_for": 28,
-      "goals_against": 14,
-      "goal_diff": 14,
-      "avg_scored": 2.15,
-      "avg_conceded": 1.08,
-      "win_rate": 61.5,
-      "matches": [],
-      "home_avg_scored": 2.15,
-      "home_avg_conceded": 1.08,
-      "away_avg_scored": 2.15,
-      "away_avg_conceded": 1.08,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.23,
       "recent_matches": []
     },
     {
@@ -276,36 +276,9 @@
       "recent_matches": []
     },
     {
-      "name": "VfB Stuttgart",
-      "id": "134",
-      "rank": 11,
-      "points": 17,
-      "played": 13,
-      "wins": 5,
-      "draws": 2,
-      "losses": 6,
-      "goals_for": 21,
-      "goals_against": 23,
-      "goal_diff": -2,
-      "avg_scored": 1.62,
-      "avg_conceded": 1.77,
-      "win_rate": 38.5,
-      "matches": [],
-      "home_avg_scored": 1.62,
-      "home_avg_conceded": 1.77,
-      "away_avg_scored": 1.62,
-      "away_avg_conceded": 1.77,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.39,
-      "recent_matches": []
-    },
-    {
       "name": "Mainz",
       "id": "2950",
-      "rank": 12,
+      "rank": 11,
       "points": 17,
       "played": 14,
       "wins": 5,
@@ -327,6 +300,33 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 4.07,
+      "recent_matches": []
+    },
+    {
+      "name": "VfB Stuttgart",
+      "id": "134",
+      "rank": 12,
+      "points": 17,
+      "played": 14,
+      "wins": 5,
+      "draws": 2,
+      "losses": 7,
+      "goals_for": 22,
+      "goals_against": 25,
+      "goal_diff": -3,
+      "avg_scored": 1.57,
+      "avg_conceded": 1.79,
+      "win_rate": 35.7,
+      "matches": [],
+      "home_avg_scored": 1.57,
+      "home_avg_conceded": 1.79,
+      "away_avg_scored": 1.57,
+      "away_avg_conceded": 1.79,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 3.36,
       "recent_matches": []
     },
     {
@@ -495,134 +495,16 @@
   "upcoming_matches": [
     {
       "league": "German Bundesliga",
-      "event_id": 1028230587,
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "date": "20.12.2026",
-      "time": "17:30",
-      "odds": "MS1: 1.94 | X: 3.70 | MS2: 3.45",
-      "odds_detail": {
-        "ms1": 1.94,
-        "x": 3.7,
-        "ms2": 3.45
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 2.1,
-        "x": 3.85,
-        "ms2": 3.0
-      },
-      "current_odds": {
-        "ms1": 1.94,
-        "x": 3.7,
-        "ms2": 3.45
-      },
-      "odds_change_pct": {
-        "ms1": -7.62,
-        "x": -3.9,
-        "ms2": 15.0
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-11T07:58:19.152896+03:00",
-          "ms1": 2.1,
-          "x": 3.85,
-          "ms2": 3.0
-        },
-        {
-          "timestamp": "2026-12-14T05:53:40.133979+03:00",
-          "ms1": 2.0,
-          "x": 3.85,
-          "ms2": 3.2
-        },
-        {
-          "timestamp": "2026-12-15T12:06:37.880144+03:00",
-          "ms1": 2.0,
-          "x": 3.8,
-          "ms2": 3.2
-        },
-        {
-          "timestamp": "2026-12-16T08:22:57.017029+03:00",
-          "ms1": 1.94,
-          "x": 3.8,
-          "ms2": 3.3
-        },
-        {
-          "timestamp": "2026-12-17T20:26:07.603072+03:00",
-          "ms1": 1.95,
-          "x": 3.8,
-          "ms2": 3.3
-        },
-        {
-          "timestamp": "2026-12-18T06:09:03.859904+03:00",
-          "ms1": 1.86,
-          "x": 3.85,
-          "ms2": 3.6
-        },
-        {
-          "timestamp": "2026-12-18T20:04:28.001816+03:00",
-          "ms1": 1.85,
-          "x": 3.9,
-          "ms2": 3.6
-        },
-        {
-          "timestamp": "2026-12-19T06:02:35.015638+03:00",
-          "ms1": 1.87,
-          "x": 3.9,
-          "ms2": 3.55
-        },
-        {
-          "timestamp": "2026-12-19T19:14:12.249551+03:00",
-          "ms1": 1.91,
-          "x": 3.8,
-          "ms2": 3.5
-        },
-        {
-          "timestamp": "2026-12-20T05:48:04.518533+03:00",
-          "ms1": 1.94,
-          "x": 3.7,
-          "ms2": 3.45
-        }
-      ],
-      "home_stats": {
-        "name": "SC Freiburg",
-        "home_avg_scored": 2.15,
-        "home_avg_conceded": 1.08,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.23,
-        "played": 13,
-        "rank": 4,
-        "points": 27,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "VfB Stuttgart",
-        "away_avg_scored": 1.62,
-        "away_avg_conceded": 1.77,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.39,
-        "played": 13,
-        "rank": 11,
-        "points": 17,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "German Bundesliga",
       "event_id": 1028230595,
       "home": "1. FC Union Berlin",
       "away": "TSG Hoffenheim",
       "date": "20.12.2026",
       "time": "19:30",
-      "odds": "MS1: 3.95 | X: 4.00 | MS2: 1.76",
+      "odds": "MS1: 4.20 | X: 4.10 | MS2: 1.67",
       "odds_detail": {
-        "ms1": 3.95,
-        "x": 4.0,
-        "ms2": 1.76
+        "ms1": 4.2,
+        "x": 4.1,
+        "ms2": 1.67
       },
       "odds_available": true,
       "opening_odds": {
@@ -631,14 +513,14 @@
         "ms2": 1.81
       },
       "current_odds": {
-        "ms1": 3.95,
-        "x": 4.0,
-        "ms2": 1.76
+        "ms1": 4.2,
+        "x": 4.1,
+        "ms2": 1.67
       },
       "odds_change_pct": {
-        "ms1": 5.33,
-        "x": 1.27,
-        "ms2": -2.76
+        "ms1": 12.0,
+        "x": 3.8,
+        "ms2": -7.73
       },
       "odds_history": [
         {
@@ -682,6 +564,12 @@
           "ms1": 3.95,
           "x": 4.0,
           "ms2": 1.76
+        },
+        {
+          "timestamp": "2026-12-20T19:30:29.384211+03:00",
+          "ms1": 4.2,
+          "x": 4.1,
+          "ms2": 1.67
         }
       ],
       "home_stats": {
@@ -718,11 +606,11 @@
       "away": "Borussia Mönchengladbach",
       "date": "20.12.2026",
       "time": "21:30",
-      "odds": "MS1: 2.10 | X: 3.60 | MS2: 3.10",
+      "odds": "MS1: 2.23 | X: 3.60 | MS2: 2.88",
       "odds_detail": {
-        "ms1": 2.1,
+        "ms1": 2.23,
         "x": 3.6,
-        "ms2": 3.1
+        "ms2": 2.88
       },
       "odds_available": true,
       "opening_odds": {
@@ -731,14 +619,14 @@
         "ms2": 3.1
       },
       "current_odds": {
-        "ms1": 2.1,
+        "ms1": 2.23,
         "x": 3.6,
-        "ms2": 3.1
+        "ms2": 2.88
       },
       "odds_change_pct": {
-        "ms1": 0.0,
+        "ms1": 6.19,
         "x": -1.37,
-        "ms2": 0.0
+        "ms2": -7.1
       },
       "odds_history": [
         {
@@ -770,6 +658,12 @@
           "ms1": 2.1,
           "x": 3.6,
           "ms2": 3.1
+        },
+        {
+          "timestamp": "2026-12-20T19:30:29.384211+03:00",
+          "ms1": 2.23,
+          "x": 3.6,
+          "ms2": 2.88
         }
       ],
       "home_stats": {
