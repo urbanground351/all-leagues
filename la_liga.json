@@ -2,7 +2,7 @@
   "league": "Spanish LALIGA",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-20T19:30:29.068045+03:00",
+  "last_updated": "2026-12-21T06:03:21.539813+03:00",
   "total_teams": 20,
   "teams": [
     {
@@ -36,54 +36,54 @@
       "name": "Real Madrid",
       "id": "86",
       "rank": 2,
-      "points": 40,
-      "played": 17,
-      "wins": 13,
+      "points": 43,
+      "played": 18,
+      "wins": 14,
       "draws": 1,
       "losses": 3,
-      "goals_for": 44,
+      "goals_for": 47,
       "goals_against": 14,
-      "goal_diff": 30,
-      "avg_scored": 2.59,
-      "avg_conceded": 0.82,
-      "win_rate": 76.5,
+      "goal_diff": 33,
+      "avg_scored": 2.61,
+      "avg_conceded": 0.78,
+      "win_rate": 77.8,
       "matches": [],
-      "home_avg_scored": 2.59,
-      "home_avg_conceded": 0.82,
-      "away_avg_scored": 2.59,
-      "away_avg_conceded": 0.82,
+      "home_avg_scored": 2.61,
+      "home_avg_conceded": 0.78,
+      "away_avg_scored": 2.61,
+      "away_avg_conceded": 0.78,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.41,
+      "recent_goals_avg": 3.39,
       "recent_matches": []
     },
     {
       "name": "Atlético Madrid",
       "id": "1068",
       "rank": 3,
-      "points": 35,
-      "played": 17,
-      "wins": 11,
+      "points": 38,
+      "played": 18,
+      "wins": 12,
       "draws": 2,
       "losses": 4,
-      "goals_for": 37,
+      "goals_for": 39,
       "goals_against": 22,
-      "goal_diff": 15,
-      "avg_scored": 2.18,
-      "avg_conceded": 1.29,
-      "win_rate": 64.7,
+      "goal_diff": 17,
+      "avg_scored": 2.17,
+      "avg_conceded": 1.22,
+      "win_rate": 66.7,
       "matches": [],
-      "home_avg_scored": 2.18,
-      "home_avg_conceded": 1.29,
-      "away_avg_scored": 2.18,
-      "away_avg_conceded": 1.29,
+      "home_avg_scored": 2.17,
+      "home_avg_conceded": 1.22,
+      "away_avg_scored": 2.17,
+      "away_avg_conceded": 1.22,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.47,
+      "recent_goals_avg": 3.39,
       "recent_matches": []
     },
     {
@@ -222,9 +222,36 @@
       "recent_matches": []
     },
     {
+      "name": "Alavés",
+      "id": "96",
+      "rank": 9,
+      "points": 24,
+      "played": 17,
+      "wins": 6,
+      "draws": 6,
+      "losses": 5,
+      "goals_for": 27,
+      "goals_against": 24,
+      "goal_diff": 3,
+      "avg_scored": 1.59,
+      "avg_conceded": 1.41,
+      "win_rate": 35.3,
+      "matches": [],
+      "home_avg_scored": 1.59,
+      "home_avg_conceded": 1.41,
+      "away_avg_scored": 1.59,
+      "away_avg_conceded": 1.41,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 3.0,
+      "recent_matches": []
+    },
+    {
       "name": "Espanyol",
       "id": "88",
-      "rank": 9,
+      "rank": 10,
       "points": 21,
       "played": 17,
       "wins": 5,
@@ -246,33 +273,6 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 2.12,
-      "recent_matches": []
-    },
-    {
-      "name": "Alavés",
-      "id": "96",
-      "rank": 10,
-      "points": 21,
-      "played": 16,
-      "wins": 5,
-      "draws": 6,
-      "losses": 5,
-      "goals_for": 25,
-      "goals_against": 24,
-      "goal_diff": 1,
-      "avg_scored": 1.56,
-      "avg_conceded": 1.5,
-      "win_rate": 31.2,
-      "matches": [],
-      "home_avg_scored": 1.56,
-      "home_avg_conceded": 1.5,
-      "away_avg_scored": 1.56,
-      "away_avg_conceded": 1.5,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.06,
       "recent_matches": []
     },
     {
@@ -334,26 +334,26 @@
       "id": "90",
       "rank": 13,
       "points": 19,
-      "played": 16,
+      "played": 17,
       "wins": 4,
       "draws": 7,
-      "losses": 5,
+      "losses": 6,
       "goals_for": 20,
-      "goals_against": 24,
-      "goal_diff": -4,
-      "avg_scored": 1.25,
-      "avg_conceded": 1.5,
-      "win_rate": 25.0,
+      "goals_against": 27,
+      "goal_diff": -7,
+      "avg_scored": 1.18,
+      "avg_conceded": 1.59,
+      "win_rate": 23.5,
       "matches": [],
-      "home_avg_scored": 1.25,
-      "home_avg_conceded": 1.5,
-      "away_avg_scored": 1.25,
-      "away_avg_conceded": 1.5,
+      "home_avg_scored": 1.18,
+      "home_avg_conceded": 1.59,
+      "away_avg_scored": 1.18,
+      "away_avg_conceded": 1.59,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.75,
+      "recent_goals_avg": 2.77,
       "recent_matches": []
     },
     {
@@ -411,84 +411,84 @@
       "recent_matches": []
     },
     {
-      "name": "Celta Vigo",
-      "id": "85",
+      "name": "Getafe",
+      "id": "2922",
       "rank": 16,
-      "points": 14,
-      "played": 16,
-      "wins": 2,
-      "draws": 8,
-      "losses": 6,
-      "goals_for": 14,
-      "goals_against": 19,
-      "goal_diff": -5,
-      "avg_scored": 0.88,
-      "avg_conceded": 1.19,
-      "win_rate": 12.5,
+      "points": 16,
+      "played": 17,
+      "wins": 4,
+      "draws": 4,
+      "losses": 9,
+      "goals_for": 9,
+      "goals_against": 26,
+      "goal_diff": -17,
+      "avg_scored": 0.53,
+      "avg_conceded": 1.53,
+      "win_rate": 23.5,
       "matches": [],
-      "home_avg_scored": 0.88,
-      "home_avg_conceded": 1.19,
-      "away_avg_scored": 0.88,
-      "away_avg_conceded": 1.19,
+      "home_avg_scored": 0.53,
+      "home_avg_conceded": 1.53,
+      "away_avg_scored": 0.53,
+      "away_avg_conceded": 1.53,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.07,
+      "recent_goals_avg": 2.06,
+      "recent_matches": []
+    },
+    {
+      "name": "Celta Vigo",
+      "id": "85",
+      "rank": 17,
+      "points": 14,
+      "played": 17,
+      "wins": 2,
+      "draws": 8,
+      "losses": 7,
+      "goals_for": 14,
+      "goals_against": 21,
+      "goal_diff": -7,
+      "avg_scored": 0.82,
+      "avg_conceded": 1.24,
+      "win_rate": 11.8,
+      "matches": [],
+      "home_avg_scored": 0.82,
+      "home_avg_conceded": 1.24,
+      "away_avg_scored": 0.82,
+      "away_avg_conceded": 1.24,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 2.06,
       "recent_matches": []
     },
     {
       "name": "Levante",
       "id": "1538",
-      "rank": 17,
-      "points": 13,
-      "played": 16,
-      "wins": 2,
-      "draws": 7,
-      "losses": 7,
-      "goals_for": 22,
-      "goals_against": 30,
-      "goal_diff": -8,
-      "avg_scored": 1.38,
-      "avg_conceded": 1.88,
-      "win_rate": 12.5,
-      "matches": [],
-      "home_avg_scored": 1.38,
-      "home_avg_conceded": 1.88,
-      "away_avg_scored": 1.38,
-      "away_avg_conceded": 1.88,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.26,
-      "recent_matches": []
-    },
-    {
-      "name": "Getafe",
-      "id": "2922",
       "rank": 18,
       "points": 13,
-      "played": 16,
-      "wins": 3,
-      "draws": 4,
-      "losses": 9,
-      "goals_for": 8,
-      "goals_against": 26,
-      "goal_diff": -18,
-      "avg_scored": 0.5,
-      "avg_conceded": 1.62,
-      "win_rate": 18.8,
+      "played": 17,
+      "wins": 2,
+      "draws": 7,
+      "losses": 8,
+      "goals_for": 22,
+      "goals_against": 31,
+      "goal_diff": -9,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.82,
+      "win_rate": 11.8,
       "matches": [],
-      "home_avg_scored": 0.5,
-      "home_avg_conceded": 1.62,
-      "away_avg_scored": 0.5,
-      "away_avg_conceded": 1.62,
+      "home_avg_scored": 1.29,
+      "home_avg_conceded": 1.82,
+      "away_avg_scored": 1.29,
+      "away_avg_conceded": 1.82,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.12,
+      "recent_goals_avg": 3.11,
       "recent_matches": []
     },
     {
@@ -496,26 +496,26 @@
       "id": "3751",
       "rank": 19,
       "points": 12,
-      "played": 16,
+      "played": 17,
       "wins": 2,
       "draws": 6,
-      "losses": 8,
+      "losses": 9,
       "goals_for": 17,
-      "goals_against": 26,
-      "goal_diff": -9,
-      "avg_scored": 1.06,
-      "avg_conceded": 1.62,
-      "win_rate": 12.5,
+      "goals_against": 28,
+      "goal_diff": -11,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.65,
+      "win_rate": 11.8,
       "matches": [],
-      "home_avg_scored": 1.06,
-      "home_avg_conceded": 1.62,
-      "away_avg_scored": 1.06,
-      "away_avg_conceded": 1.62,
+      "home_avg_scored": 1.0,
+      "home_avg_conceded": 1.65,
+      "away_avg_scored": 1.0,
+      "away_avg_conceded": 1.65,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.68,
+      "recent_goals_avg": 2.65,
       "recent_matches": []
     },
     {
@@ -549,458 +549,16 @@
   "upcoming_matches": [
     {
       "league": "Spanish LALIGA",
-      "event_id": 1028209140,
-      "home": "Celta Vigo",
-      "away": "Atlético Madrid",
-      "date": "20.12.2026",
-      "time": "18:15",
-      "odds": "MS1: 17.00 | X: 4.60 | MS2: 1.26",
-      "odds_detail": {
-        "ms1": 17.0,
-        "x": 4.6,
-        "ms2": 1.26
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 3.95,
-        "x": 3.45,
-        "ms2": 1.95
-      },
-      "current_odds": {
-        "ms1": 17.0,
-        "x": 4.6,
-        "ms2": 1.26
-      },
-      "odds_change_pct": {
-        "ms1": 330.38,
-        "x": 33.33,
-        "ms2": -35.38
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-09T01:46:44.140095+03:00",
-          "ms1": 3.95,
-          "x": 3.45,
-          "ms2": 1.95
-        },
-        {
-          "timestamp": "2026-12-13T06:30:49.881785+03:00",
-          "ms1": 3.95,
-          "x": 3.5,
-          "ms2": 1.93
-        },
-        {
-          "timestamp": "2026-12-14T05:53:39.863435+03:00",
-          "ms1": 4.0,
-          "x": 3.45,
-          "ms2": 1.95
-        },
-        {
-          "timestamp": "2026-12-15T12:06:37.275543+03:00",
-          "ms1": 3.95,
-          "x": 3.45,
-          "ms2": 1.94
-        },
-        {
-          "timestamp": "2026-12-16T08:22:56.553423+03:00",
-          "ms1": 4.0,
-          "x": 3.45,
-          "ms2": 1.93
-        },
-        {
-          "timestamp": "2026-12-16T23:34:12.507121+03:00",
-          "ms1": 3.95,
-          "x": 3.45,
-          "ms2": 1.94
-        },
-        {
-          "timestamp": "2026-12-17T20:26:07.305719+03:00",
-          "ms1": 4.1,
-          "x": 3.5,
-          "ms2": 1.9
-        },
-        {
-          "timestamp": "2026-12-18T20:04:27.782466+03:00",
-          "ms1": 4.1,
-          "x": 3.55,
-          "ms2": 1.9
-        },
-        {
-          "timestamp": "2026-12-19T06:02:34.801577+03:00",
-          "ms1": 3.9,
-          "x": 3.5,
-          "ms2": 1.94
-        },
-        {
-          "timestamp": "2026-12-19T19:14:12.029980+03:00",
-          "ms1": 3.75,
-          "x": 3.45,
-          "ms2": 2.0
-        },
-        {
-          "timestamp": "2026-12-20T19:30:29.068045+03:00",
-          "ms1": 17.0,
-          "x": 4.6,
-          "ms2": 1.26
-        }
-      ],
-      "home_stats": {
-        "name": "Celta Vigo",
-        "home_avg_scored": 0.88,
-        "home_avg_conceded": 1.19,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.07,
-        "played": 16,
-        "rank": 16,
-        "points": 14,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Atlético Madrid",
-        "away_avg_scored": 2.18,
-        "away_avg_conceded": 1.29,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.47,
-        "played": 17,
-        "rank": 3,
-        "points": 35,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
-      "event_id": 1028209168,
-      "home": "Alavés",
-      "away": "Elche",
-      "date": "20.12.2026",
-      "time": "20:30",
-      "odds": "MS1: 1.77 | X: 3.70 | MS2: 4.50",
-      "odds_detail": {
-        "ms1": 1.77,
-        "x": 3.7,
-        "ms2": 4.5
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.8,
-        "x": 3.6,
-        "ms2": 4.5
-      },
-      "current_odds": {
-        "ms1": 1.77,
-        "x": 3.7,
-        "ms2": 4.5
-      },
-      "odds_change_pct": {
-        "ms1": -1.67,
-        "x": 2.78,
-        "ms2": 0.0
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-09T01:46:44.140095+03:00",
-          "ms1": 1.8,
-          "x": 3.6,
-          "ms2": 4.5
-        },
-        {
-          "timestamp": "2026-12-13T06:30:49.881785+03:00",
-          "ms1": 1.79,
-          "x": 3.65,
-          "ms2": 4.5
-        },
-        {
-          "timestamp": "2026-12-16T08:22:56.553423+03:00",
-          "ms1": 1.8,
-          "x": 3.6,
-          "ms2": 4.5
-        },
-        {
-          "timestamp": "2026-12-16T23:34:12.507121+03:00",
-          "ms1": 1.79,
-          "x": 3.6,
-          "ms2": 4.5
-        },
-        {
-          "timestamp": "2026-12-18T20:04:27.782466+03:00",
-          "ms1": 1.78,
-          "x": 3.65,
-          "ms2": 4.5
-        },
-        {
-          "timestamp": "2026-12-19T19:14:12.029980+03:00",
-          "ms1": 1.79,
-          "x": 3.65,
-          "ms2": 4.5
-        },
-        {
-          "timestamp": "2026-12-20T19:30:29.068045+03:00",
-          "ms1": 1.77,
-          "x": 3.7,
-          "ms2": 4.5
-        }
-      ],
-      "home_stats": {
-        "name": "Alavés",
-        "home_avg_scored": 1.56,
-        "home_avg_conceded": 1.5,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.06,
-        "played": 16,
-        "rank": 10,
-        "points": 21,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Elche",
-        "away_avg_scored": 1.06,
-        "away_avg_conceded": 1.62,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.68,
-        "played": 16,
-        "rank": 19,
-        "points": 12,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
-      "event_id": 1028209139,
-      "home": "Getafe",
-      "away": "Levante",
-      "date": "20.12.2026",
-      "time": "20:30",
-      "odds": "MS1: 2.33 | X: 3.05 | MS2: 3.30",
-      "odds_detail": {
-        "ms1": 2.33,
-        "x": 3.05,
-        "ms2": 3.3
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 2.35,
-        "x": 3.15,
-        "ms2": 3.15
-      },
-      "current_odds": {
-        "ms1": 2.33,
-        "x": 3.05,
-        "ms2": 3.3
-      },
-      "odds_change_pct": {
-        "ms1": -0.85,
-        "x": -3.17,
-        "ms2": 4.76
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-09T01:46:44.140095+03:00",
-          "ms1": 2.35,
-          "x": 3.15,
-          "ms2": 3.15
-        },
-        {
-          "timestamp": "2026-12-10T04:56:34.360640+03:00",
-          "ms1": 2.33,
-          "x": 3.2,
-          "ms2": 3.2
-        },
-        {
-          "timestamp": "2026-12-14T05:53:39.863435+03:00",
-          "ms1": 2.35,
-          "x": 3.2,
-          "ms2": 3.15
-        },
-        {
-          "timestamp": "2026-12-15T12:06:37.275543+03:00",
-          "ms1": 2.38,
-          "x": 3.15,
-          "ms2": 3.1
-        },
-        {
-          "timestamp": "2026-12-16T08:22:56.553423+03:00",
-          "ms1": 2.35,
-          "x": 3.2,
-          "ms2": 3.15
-        },
-        {
-          "timestamp": "2026-12-16T23:34:12.507121+03:00",
-          "ms1": 2.38,
-          "x": 3.2,
-          "ms2": 3.1
-        },
-        {
-          "timestamp": "2026-12-18T20:04:27.782466+03:00",
-          "ms1": 2.38,
-          "x": 3.15,
-          "ms2": 3.15
-        },
-        {
-          "timestamp": "2026-12-20T19:30:29.068045+03:00",
-          "ms1": 2.33,
-          "x": 3.05,
-          "ms2": 3.3
-        }
-      ],
-      "home_stats": {
-        "name": "Getafe",
-        "home_avg_scored": 0.5,
-        "home_avg_conceded": 1.62,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.12,
-        "played": 16,
-        "rank": 18,
-        "points": 13,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Levante",
-        "away_avg_scored": 1.38,
-        "away_avg_conceded": 1.88,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.26,
-        "played": 16,
-        "rank": 17,
-        "points": 13,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
-      "event_id": 1028209141,
-      "home": "Deportivo",
-      "away": "Real Madrid",
-      "date": "20.12.2026",
-      "time": "23:00",
-      "odds": "MS1: 14.00 | X: 7.50 | MS2: 1.17",
-      "odds_detail": {
-        "ms1": 14.0,
-        "x": 7.5,
-        "ms2": 1.17
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 8.5,
-        "x": 5.5,
-        "ms2": 1.32
-      },
-      "current_odds": {
-        "ms1": 14.0,
-        "x": 7.5,
-        "ms2": 1.17
-      },
-      "odds_change_pct": {
-        "ms1": 64.71,
-        "x": 36.36,
-        "ms2": -11.36
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-09T01:46:44.140095+03:00",
-          "ms1": 8.5,
-          "x": 5.5,
-          "ms2": 1.32
-        },
-        {
-          "timestamp": "2026-12-14T05:53:39.863435+03:00",
-          "ms1": 9.0,
-          "x": 5.6,
-          "ms2": 1.3
-        },
-        {
-          "timestamp": "2026-12-16T23:34:12.507121+03:00",
-          "ms1": 10.0,
-          "x": 6.1,
-          "ms2": 1.27
-        },
-        {
-          "timestamp": "2026-12-17T20:26:07.305719+03:00",
-          "ms1": 10.0,
-          "x": 6.1,
-          "ms2": 1.26
-        },
-        {
-          "timestamp": "2026-12-18T06:09:03.465379+03:00",
-          "ms1": 11.0,
-          "x": 6.75,
-          "ms2": 1.23
-        },
-        {
-          "timestamp": "2026-12-18T20:04:27.782466+03:00",
-          "ms1": 11.0,
-          "x": 6.5,
-          "ms2": 1.24
-        },
-        {
-          "timestamp": "2026-12-19T19:14:12.029980+03:00",
-          "ms1": 11.5,
-          "x": 6.75,
-          "ms2": 1.22
-        },
-        {
-          "timestamp": "2026-12-20T05:48:04.270382+03:00",
-          "ms1": 12.0,
-          "x": 6.75,
-          "ms2": 1.22
-        },
-        {
-          "timestamp": "2026-12-20T19:30:29.068045+03:00",
-          "ms1": 14.0,
-          "x": 7.5,
-          "ms2": 1.17
-        }
-      ],
-      "home_stats": {
-        "name": "Deportivo",
-        "home_avg_scored": 1.25,
-        "home_avg_conceded": 1.5,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.75,
-        "played": 16,
-        "rank": 13,
-        "points": 19,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Real Madrid",
-        "away_avg_scored": 2.59,
-        "away_avg_conceded": 0.82,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.41,
-        "played": 17,
-        "rank": 2,
-        "points": 40,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
       "event_id": 1028209156,
       "home": "Athletic Club",
       "away": "Real Betis",
       "date": "21.12.2026",
       "time": "23:00",
-      "odds": "MS1: 1.94 | X: 3.70 | MS2: 3.65",
+      "odds": "MS1: 1.88 | X: 3.80 | MS2: 3.80",
       "odds_detail": {
-        "ms1": 1.94,
-        "x": 3.7,
-        "ms2": 3.65
+        "ms1": 1.88,
+        "x": 3.8,
+        "ms2": 3.8
       },
       "odds_available": true,
       "opening_odds": {
@@ -1009,14 +567,14 @@
         "ms2": 3.25
       },
       "current_odds": {
-        "ms1": 1.94,
-        "x": 3.7,
-        "ms2": 3.65
+        "ms1": 1.88,
+        "x": 3.8,
+        "ms2": 3.8
       },
       "odds_change_pct": {
-        "ms1": -8.49,
-        "x": 2.78,
-        "ms2": 12.31
+        "ms1": -11.32,
+        "x": 5.56,
+        "ms2": 16.92
       },
       "odds_history": [
         {
@@ -1066,6 +624,12 @@
           "ms1": 1.94,
           "x": 3.7,
           "ms2": 3.65
+        },
+        {
+          "timestamp": "2026-12-21T06:03:21.539813+03:00",
+          "ms1": 1.88,
+          "x": 3.8,
+          "ms2": 3.8
         }
       ],
       "home_stats": {
@@ -1153,15 +717,15 @@
       },
       "away_stats": {
         "name": "Atlético Madrid",
-        "away_avg_scored": 2.18,
-        "away_avg_conceded": 1.29,
+        "away_avg_scored": 2.17,
+        "away_avg_conceded": 1.22,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.47,
-        "played": 17,
+        "recent_goals_avg": 3.39,
+        "played": 18,
         "rank": 3,
-        "points": 35,
+        "points": 38,
         "recent_matches": []
       }
     },
@@ -1204,14 +768,14 @@
       ],
       "home_stats": {
         "name": "Levante",
-        "home_avg_scored": 1.38,
-        "home_avg_conceded": 1.88,
+        "home_avg_scored": 1.29,
+        "home_avg_conceded": 1.82,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.26,
-        "played": 16,
-        "rank": 17,
+        "recent_goals_avg": 3.11,
+        "played": 17,
+        "rank": 18,
         "points": 13,
         "recent_matches": []
       },
@@ -1312,10 +876,10 @@
       "away": "Barcelona",
       "date": "02.01.2027",
       "time": "23:00",
-      "odds": "MS1: 9.50 | X: 6.00 | MS2: 1.28",
+      "odds": "MS1: 9.50 | X: 5.80 | MS2: 1.28",
       "odds_detail": {
         "ms1": 9.5,
-        "x": 6.0,
+        "x": 5.8,
         "ms2": 1.28
       },
       "odds_available": true,
@@ -1326,12 +890,12 @@
       },
       "current_odds": {
         "ms1": 9.5,
-        "x": 6.0,
+        "x": 5.8,
         "ms2": 1.28
       },
       "odds_change_pct": {
         "ms1": 5.56,
-        "x": 3.45,
+        "x": 0.0,
         "ms2": -0.78
       },
       "odds_history": [
@@ -1352,6 +916,12 @@
           "ms1": 9.5,
           "x": 6.0,
           "ms2": 1.28
+        },
+        {
+          "timestamp": "2026-12-21T06:03:21.539813+03:00",
+          "ms1": 9.5,
+          "x": 5.8,
+          "ms2": 1.28
         }
       ],
       "home_stats": {
@@ -1363,7 +933,7 @@
         "form": [],
         "recent_goals_avg": 2.12,
         "played": 17,
-        "rank": 9,
+        "rank": 10,
         "points": 21,
         "recent_matches": []
       },
@@ -1490,28 +1060,28 @@
       ],
       "home_stats": {
         "name": "Real Madrid",
-        "home_avg_scored": 2.59,
-        "home_avg_conceded": 0.82,
+        "home_avg_scored": 2.61,
+        "home_avg_conceded": 0.78,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.41,
-        "played": 17,
+        "recent_goals_avg": 3.39,
+        "played": 18,
         "rank": 2,
-        "points": 40,
+        "points": 43,
         "recent_matches": []
       },
       "away_stats": {
         "name": "Getafe",
-        "away_avg_scored": 0.5,
-        "away_avg_conceded": 1.62,
+        "away_avg_scored": 0.53,
+        "away_avg_conceded": 1.53,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.12,
-        "played": 16,
-        "rank": 18,
-        "points": 13,
+        "recent_goals_avg": 2.06,
+        "played": 17,
+        "rank": 16,
+        "points": 16,
         "recent_matches": []
       }
     },
@@ -1573,13 +1143,13 @@
       },
       "away_stats": {
         "name": "Elche",
-        "away_avg_scored": 1.06,
-        "away_avg_conceded": 1.62,
+        "away_avg_scored": 1.0,
+        "away_avg_conceded": 1.65,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.68,
-        "played": 16,
+        "recent_goals_avg": 2.65,
+        "played": 17,
         "rank": 19,
         "points": 12,
         "recent_matches": []
@@ -1592,11 +1162,11 @@
       "away": "Athletic Club",
       "date": "03.01.2027",
       "time": "20:30",
-      "odds": "MS1: 3.90 | X: 3.95 | MS2: 1.83",
+      "odds": "MS1: 4.10 | X: 3.95 | MS2: 1.79",
       "odds_detail": {
-        "ms1": 3.9,
+        "ms1": 4.1,
         "x": 3.95,
-        "ms2": 1.83
+        "ms2": 1.79
       },
       "odds_available": true,
       "opening_odds": {
@@ -1605,14 +1175,14 @@
         "ms2": 1.84
       },
       "current_odds": {
-        "ms1": 3.9,
+        "ms1": 4.1,
         "x": 3.95,
-        "ms2": 1.83
+        "ms2": 1.79
       },
       "odds_change_pct": {
-        "ms1": 1.3,
+        "ms1": 6.49,
         "x": 0.0,
-        "ms2": -0.54
+        "ms2": -2.72
       },
       "odds_history": [
         {
@@ -1626,6 +1196,12 @@
           "ms1": 3.9,
           "x": 3.95,
           "ms2": 1.83
+        },
+        {
+          "timestamp": "2026-12-21T06:03:21.539813+03:00",
+          "ms1": 4.1,
+          "x": 3.95,
+          "ms2": 1.79
         }
       ],
       "home_stats": {
@@ -1662,10 +1238,10 @@
       "away": "Deportivo",
       "date": "03.01.2027",
       "time": "23:00",
-      "odds": "MS1: 1.86 | X: 3.45 | MS2: 4.35",
+      "odds": "MS1: 1.84 | X: 3.50 | MS2: 4.35",
       "odds_detail": {
-        "ms1": 1.86,
-        "x": 3.45,
+        "ms1": 1.84,
+        "x": 3.5,
         "ms2": 4.35
       },
       "odds_available": true,
@@ -1675,13 +1251,13 @@
         "ms2": 4.35
       },
       "current_odds": {
-        "ms1": 1.86,
-        "x": 3.45,
+        "ms1": 1.84,
+        "x": 3.5,
         "ms2": 4.35
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
+        "ms1": -1.08,
+        "x": 1.45,
         "ms2": 0.0
       },
       "odds_history": [
@@ -1690,32 +1266,102 @@
           "ms1": 1.86,
           "x": 3.45,
           "ms2": 4.35
+        },
+        {
+          "timestamp": "2026-12-21T06:03:21.539813+03:00",
+          "ms1": 1.84,
+          "x": 3.5,
+          "ms2": 4.35
         }
       ],
       "home_stats": {
         "name": "Celta Vigo",
-        "home_avg_scored": 0.88,
-        "home_avg_conceded": 1.19,
+        "home_avg_scored": 0.82,
+        "home_avg_conceded": 1.24,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.07,
-        "played": 16,
-        "rank": 16,
+        "recent_goals_avg": 2.06,
+        "played": 17,
+        "rank": 17,
         "points": 14,
         "recent_matches": []
       },
       "away_stats": {
         "name": "Deportivo",
-        "away_avg_scored": 1.25,
-        "away_avg_conceded": 1.5,
+        "away_avg_scored": 1.18,
+        "away_avg_conceded": 1.59,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.75,
-        "played": 16,
+        "recent_goals_avg": 2.77,
+        "played": 17,
         "rank": 13,
         "points": 19,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "Spanish LALIGA",
+      "event_id": 1028209325,
+      "home": "Real Betis",
+      "away": "Alavés",
+      "date": "04.01.2027",
+      "time": "23:00",
+      "odds": "MS1: 1.63 | X: 4.00 | MS2: 5.10",
+      "odds_detail": {
+        "ms1": 1.63,
+        "x": 4.0,
+        "ms2": 5.1
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 1.63,
+        "x": 4.0,
+        "ms2": 5.1
+      },
+      "current_odds": {
+        "ms1": 1.63,
+        "x": 4.0,
+        "ms2": 5.1
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-12-21T06:03:21.539813+03:00",
+          "ms1": 1.63,
+          "x": 4.0,
+          "ms2": 5.1
+        }
+      ],
+      "home_stats": {
+        "name": "Real Betis",
+        "home_avg_scored": 1.75,
+        "home_avg_conceded": 1.44,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.19,
+        "played": 16,
+        "rank": 4,
+        "points": 31,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Alavés",
+        "away_avg_scored": 1.59,
+        "away_avg_conceded": 1.41,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.0,
+        "played": 17,
+        "rank": 9,
+        "points": 24,
         "recent_matches": []
       }
     }
