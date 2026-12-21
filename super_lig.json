@@ -2,7 +2,7 @@
   "league": "Trendyol Süper Lig",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-21T06:03:20.660481+03:00",
+  "last_updated": "2026-12-21T23:34:15.248622+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -64,26 +64,26 @@
       "id": "997",
       "rank": 3,
       "points": 34,
-      "played": 15,
+      "played": 16,
       "wins": 11,
       "draws": 1,
-      "losses": 3,
+      "losses": 4,
       "goals_for": 32,
-      "goals_against": 11,
-      "goal_diff": 21,
-      "avg_scored": 2.13,
-      "avg_conceded": 0.73,
-      "win_rate": 73.3,
+      "goals_against": 12,
+      "goal_diff": 20,
+      "avg_scored": 2.0,
+      "avg_conceded": 0.75,
+      "win_rate": 68.8,
       "matches": [],
-      "home_avg_scored": 2.13,
-      "home_avg_conceded": 0.73,
-      "away_avg_scored": 2.13,
-      "away_avg_conceded": 0.73,
+      "home_avg_scored": 2.0,
+      "home_avg_conceded": 0.75,
+      "away_avg_scored": 2.0,
+      "away_avg_conceded": 0.75,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.86,
+      "recent_goals_avg": 2.75,
       "recent_matches": []
     },
     {
@@ -114,9 +114,36 @@
       "recent_matches": []
     },
     {
+      "name": "Kocaelispor",
+      "id": "995",
+      "rank": 5,
+      "points": 30,
+      "played": 16,
+      "wins": 9,
+      "draws": 3,
+      "losses": 4,
+      "goals_for": 21,
+      "goals_against": 14,
+      "goal_diff": 7,
+      "avg_scored": 1.31,
+      "avg_conceded": 0.88,
+      "win_rate": 56.2,
+      "matches": [],
+      "home_avg_scored": 1.31,
+      "home_avg_conceded": 0.88,
+      "away_avg_scored": 1.31,
+      "away_avg_conceded": 0.88,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 2.19,
+      "recent_matches": []
+    },
+    {
       "name": "Fenerbahce",
       "id": "436",
-      "rank": 5,
+      "rank": 6,
       "points": 28,
       "played": 16,
       "wins": 8,
@@ -143,7 +170,7 @@
     {
       "name": "Kasimpasa",
       "id": "6870",
-      "rank": 6,
+      "rank": 7,
       "points": 28,
       "played": 16,
       "wins": 7,
@@ -165,33 +192,6 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 2.44,
-      "recent_matches": []
-    },
-    {
-      "name": "Kocaelispor",
-      "id": "995",
-      "rank": 7,
-      "points": 27,
-      "played": 15,
-      "wins": 8,
-      "draws": 3,
-      "losses": 4,
-      "goals_for": 20,
-      "goals_against": 14,
-      "goal_diff": 6,
-      "avg_scored": 1.33,
-      "avg_conceded": 0.93,
-      "win_rate": 53.3,
-      "matches": [],
-      "home_avg_scored": 1.33,
-      "home_avg_conceded": 0.93,
-      "away_avg_scored": 1.33,
-      "away_avg_conceded": 0.93,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 2.26,
       "recent_matches": []
     },
     {
@@ -492,88 +492,5 @@
       "recent_matches": []
     }
   ],
-  "upcoming_matches": [
-    {
-      "league": "Trendyol Süper Lig",
-      "event_id": 1028328496,
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "date": "21.12.2026",
-      "time": "20:00",
-      "odds": "MS1: 1.41 | X: 4.70 | MS2: 7.00",
-      "odds_detail": {
-        "ms1": 1.41,
-        "x": 4.7,
-        "ms2": 7.0
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 1.36,
-        "x": 4.9,
-        "ms2": 8.0
-      },
-      "current_odds": {
-        "ms1": 1.41,
-        "x": 4.7,
-        "ms2": 7.0
-      },
-      "odds_change_pct": {
-        "ms1": 3.68,
-        "x": -4.08,
-        "ms2": -12.5
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-15T12:06:36.312648+03:00",
-          "ms1": 1.36,
-          "x": 4.9,
-          "ms2": 8.0
-        },
-        {
-          "timestamp": "2026-12-16T08:22:55.607586+03:00",
-          "ms1": 1.38,
-          "x": 4.6,
-          "ms2": 7.0
-        },
-        {
-          "timestamp": "2026-12-18T06:09:02.824587+03:00",
-          "ms1": 1.38,
-          "x": 4.5,
-          "ms2": 7.0
-        },
-        {
-          "timestamp": "2026-12-18T20:04:27.118637+03:00",
-          "ms1": 1.41,
-          "x": 4.7,
-          "ms2": 7.0
-        }
-      ],
-      "home_stats": {
-        "name": "Trabzonspor",
-        "home_avg_scored": 2.13,
-        "home_avg_conceded": 0.73,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.86,
-        "played": 15,
-        "rank": 3,
-        "points": 34,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Kocaelispor",
-        "away_avg_scored": 1.33,
-        "away_avg_conceded": 0.93,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.26,
-        "played": 15,
-        "rank": 7,
-        "points": 27,
-        "recent_matches": []
-      }
-    }
-  ]
+  "upcoming_matches": []
 }
