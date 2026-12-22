@@ -2,7 +2,7 @@
   "league": "Spanish LALIGA",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-21T23:34:16.504840+03:00",
+  "last_updated": "2026-12-22T07:49:27.158047+03:00",
   "total_teams": 20,
   "teams": [
     {
@@ -91,26 +91,26 @@
       "id": "244",
       "rank": 4,
       "points": 31,
-      "played": 16,
+      "played": 17,
       "wins": 9,
       "draws": 4,
-      "losses": 3,
-      "goals_for": 28,
-      "goals_against": 23,
-      "goal_diff": 5,
-      "avg_scored": 1.75,
-      "avg_conceded": 1.44,
-      "win_rate": 56.2,
+      "losses": 4,
+      "goals_for": 29,
+      "goals_against": 25,
+      "goal_diff": 4,
+      "avg_scored": 1.71,
+      "avg_conceded": 1.47,
+      "win_rate": 52.9,
       "matches": [],
-      "home_avg_scored": 1.75,
-      "home_avg_conceded": 1.44,
-      "away_avg_scored": 1.75,
-      "away_avg_conceded": 1.44,
+      "home_avg_scored": 1.71,
+      "home_avg_conceded": 1.47,
+      "away_avg_scored": 1.71,
+      "away_avg_conceded": 1.47,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 3.19,
+      "recent_goals_avg": 3.18,
       "recent_matches": []
     },
     {
@@ -141,9 +141,36 @@
       "recent_matches": []
     },
     {
+      "name": "Athletic Club",
+      "id": "93",
+      "rank": 6,
+      "points": 27,
+      "played": 17,
+      "wins": 7,
+      "draws": 6,
+      "losses": 4,
+      "goals_for": 28,
+      "goals_against": 18,
+      "goal_diff": 10,
+      "avg_scored": 1.65,
+      "avg_conceded": 1.06,
+      "win_rate": 41.2,
+      "matches": [],
+      "home_avg_scored": 1.65,
+      "home_avg_conceded": 1.06,
+      "away_avg_scored": 1.65,
+      "away_avg_conceded": 1.06,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 2.71,
+      "recent_matches": []
+    },
+    {
       "name": "Villarreal",
       "id": "102",
-      "rank": 6,
+      "rank": 7,
       "points": 27,
       "played": 17,
       "wins": 8,
@@ -170,7 +197,7 @@
     {
       "name": "Real Sociedad",
       "id": "89",
-      "rank": 7,
+      "rank": 8,
       "points": 25,
       "played": 18,
       "wins": 8,
@@ -192,33 +219,6 @@
       "shots_on_target_sample": 0,
       "form": [],
       "recent_goals_avg": 3.62,
-      "recent_matches": []
-    },
-    {
-      "name": "Athletic Club",
-      "id": "93",
-      "rank": 8,
-      "points": 24,
-      "played": 16,
-      "wins": 6,
-      "draws": 6,
-      "losses": 4,
-      "goals_for": 26,
-      "goals_against": 17,
-      "goal_diff": 9,
-      "avg_scored": 1.62,
-      "avg_conceded": 1.06,
-      "win_rate": 37.5,
-      "matches": [],
-      "home_avg_scored": 1.62,
-      "home_avg_conceded": 1.06,
-      "away_avg_scored": 1.62,
-      "away_avg_conceded": 1.06,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 2.68,
       "recent_matches": []
     },
     {
@@ -549,124 +549,6 @@
   "upcoming_matches": [
     {
       "league": "Spanish LALIGA",
-      "event_id": 1028209156,
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "date": "21.12.2026",
-      "time": "23:01",
-      "odds": "MS1: 3.15 | X: 3.25 | MS2: 2.23",
-      "odds_detail": {
-        "ms1": 3.15,
-        "x": 3.25,
-        "ms2": 2.23
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 2.12,
-        "x": 3.6,
-        "ms2": 3.25
-      },
-      "current_odds": {
-        "ms1": 3.15,
-        "x": 3.25,
-        "ms2": 2.23
-      },
-      "odds_change_pct": {
-        "ms1": 48.58,
-        "x": -9.72,
-        "ms2": -31.38
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-09T01:46:44.140095+03:00",
-          "ms1": 2.12,
-          "x": 3.6,
-          "ms2": 3.25
-        },
-        {
-          "timestamp": "2026-12-11T07:58:18.929154+03:00",
-          "ms1": 2.12,
-          "x": 3.65,
-          "ms2": 3.25
-        },
-        {
-          "timestamp": "2026-12-12T07:45:02.742899+03:00",
-          "ms1": 2.12,
-          "x": 3.6,
-          "ms2": 3.25
-        },
-        {
-          "timestamp": "2026-12-13T06:30:49.881785+03:00",
-          "ms1": 2.12,
-          "x": 3.65,
-          "ms2": 3.2
-        },
-        {
-          "timestamp": "2026-12-14T05:53:39.863435+03:00",
-          "ms1": 2.07,
-          "x": 3.65,
-          "ms2": 3.35
-        },
-        {
-          "timestamp": "2026-12-16T23:34:12.507121+03:00",
-          "ms1": 2.0,
-          "x": 3.75,
-          "ms2": 3.5
-        },
-        {
-          "timestamp": "2026-12-17T20:26:07.305719+03:00",
-          "ms1": 1.98,
-          "x": 3.7,
-          "ms2": 3.55
-        },
-        {
-          "timestamp": "2026-12-20T05:48:04.270382+03:00",
-          "ms1": 1.94,
-          "x": 3.7,
-          "ms2": 3.65
-        },
-        {
-          "timestamp": "2026-12-21T06:03:21.539813+03:00",
-          "ms1": 1.88,
-          "x": 3.8,
-          "ms2": 3.8
-        },
-        {
-          "timestamp": "2026-12-21T23:34:16.504840+03:00",
-          "ms1": 3.15,
-          "x": 3.25,
-          "ms2": 2.23
-        }
-      ],
-      "home_stats": {
-        "name": "Athletic Club",
-        "home_avg_scored": 1.62,
-        "home_avg_conceded": 1.06,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.68,
-        "played": 16,
-        "rank": 8,
-        "points": 24,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Real Betis",
-        "away_avg_scored": 1.75,
-        "away_avg_conceded": 1.44,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.19,
-        "played": 16,
-        "rank": 4,
-        "points": 31,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "Spanish LALIGA",
       "event_id": 1028209377,
       "home": "Rayo Vallecano",
       "away": "Atlético Madrid",
@@ -857,7 +739,7 @@
         "form": [],
         "recent_goals_avg": 3.62,
         "played": 18,
-        "rank": 7,
+        "rank": 8,
         "points": 25,
         "recent_matches": []
       },
@@ -1015,7 +897,7 @@
         "form": [],
         "recent_goals_avg": 2.95,
         "played": 17,
-        "rank": 6,
+        "rank": 7,
         "points": 27,
         "recent_matches": []
       },
@@ -1237,15 +1119,15 @@
       },
       "away_stats": {
         "name": "Athletic Club",
-        "away_avg_scored": 1.62,
+        "away_avg_scored": 1.65,
         "away_avg_conceded": 1.06,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.68,
-        "played": 16,
-        "rank": 8,
-        "points": 24,
+        "recent_goals_avg": 2.71,
+        "played": 17,
+        "rank": 6,
+        "points": 27,
         "recent_matches": []
       }
     },
@@ -1370,13 +1252,13 @@
       ],
       "home_stats": {
         "name": "Real Betis",
-        "home_avg_scored": 1.75,
-        "home_avg_conceded": 1.44,
+        "home_avg_scored": 1.71,
+        "home_avg_conceded": 1.47,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.19,
-        "played": 16,
+        "recent_goals_avg": 3.18,
+        "played": 17,
         "rank": 4,
         "points": 31,
         "recent_matches": []
