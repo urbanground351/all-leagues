@@ -2,7 +2,7 @@
   "league": "Spanish LALIGA",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-24T07:03:15.086899+03:00",
+  "last_updated": "2026-12-24T21:03:08.217995+03:00",
   "total_teams": 20,
   "teams": [
     {
@@ -770,11 +770,11 @@
       "away": "Barcelona",
       "date": "02.01.2027",
       "time": "23:00",
-      "odds": "MS1: 10.50 | X: 6.25 | MS2: 1.25",
+      "odds": "MS1: 11.00 | X: 6.50 | MS2: 1.23",
       "odds_detail": {
-        "ms1": 10.5,
-        "x": 6.25,
-        "ms2": 1.25
+        "ms1": 11.0,
+        "x": 6.5,
+        "ms2": 1.23
       },
       "odds_available": true,
       "opening_odds": {
@@ -783,14 +783,14 @@
         "ms2": 1.29
       },
       "current_odds": {
-        "ms1": 10.5,
-        "x": 6.25,
-        "ms2": 1.25
+        "ms1": 11.0,
+        "x": 6.5,
+        "ms2": 1.23
       },
       "odds_change_pct": {
-        "ms1": 16.67,
-        "x": 7.76,
-        "ms2": -3.1
+        "ms1": 22.22,
+        "x": 12.07,
+        "ms2": -4.65
       },
       "odds_history": [
         {
@@ -828,6 +828,12 @@
           "ms1": 10.5,
           "x": 6.25,
           "ms2": 1.25
+        },
+        {
+          "timestamp": "2026-12-24T21:03:08.217995+03:00",
+          "ms1": 11.0,
+          "x": 6.5,
+          "ms2": 1.23
         }
       ],
       "home_stats": {
