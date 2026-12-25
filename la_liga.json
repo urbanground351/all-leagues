@@ -2,7 +2,7 @@
   "league": "Spanish LALIGA",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-24T21:03:08.217995+03:00",
+  "last_updated": "2026-12-25T06:50:02.859715+03:00",
   "total_teams": 20,
   "teams": [
     {
@@ -1310,6 +1310,70 @@
         "played": 17,
         "rank": 9,
         "points": 24,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "Spanish LALIGA",
+      "event_id": 1028209357,
+      "home": "Elche",
+      "away": "Getafe",
+      "date": "08.01.2027",
+      "time": "23:00",
+      "odds": "MS1: 2.32 | X: 3.20 | MS2: 3.20",
+      "odds_detail": {
+        "ms1": 2.32,
+        "x": 3.2,
+        "ms2": 3.2
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 2.32,
+        "x": 3.2,
+        "ms2": 3.2
+      },
+      "current_odds": {
+        "ms1": 2.32,
+        "x": 3.2,
+        "ms2": 3.2
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-12-25T06:50:02.859715+03:00",
+          "ms1": 2.32,
+          "x": 3.2,
+          "ms2": 3.2
+        }
+      ],
+      "home_stats": {
+        "name": "Elche",
+        "home_avg_scored": 1.0,
+        "home_avg_conceded": 1.65,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.65,
+        "played": 17,
+        "rank": 19,
+        "points": 12,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Getafe",
+        "away_avg_scored": 0.53,
+        "away_avg_conceded": 1.53,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.06,
+        "played": 17,
+        "rank": 16,
+        "points": 16,
         "recent_matches": []
       }
     }

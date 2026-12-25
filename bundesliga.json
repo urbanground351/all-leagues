@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-24T21:03:08.496333+03:00",
+  "last_updated": "2026-12-25T06:50:03.043491+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -492,5 +492,70 @@
       "recent_matches": []
     }
   ],
-  "upcoming_matches": []
+  "upcoming_matches": [
+    {
+      "league": "German Bundesliga",
+      "event_id": 1028230574,
+      "home": "Borussia Dortmund",
+      "away": "Mainz",
+      "date": "08.01.2027",
+      "time": "22:30",
+      "odds": "MS1: 1.58 | X: 4.25 | MS2: 4.90",
+      "odds_detail": {
+        "ms1": 1.58,
+        "x": 4.25,
+        "ms2": 4.9
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 1.58,
+        "x": 4.25,
+        "ms2": 4.9
+      },
+      "current_odds": {
+        "ms1": 1.58,
+        "x": 4.25,
+        "ms2": 4.9
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-12-25T06:50:03.043491+03:00",
+          "ms1": 1.58,
+          "x": 4.25,
+          "ms2": 4.9
+        }
+      ],
+      "home_stats": {
+        "name": "Borussia Dortmund",
+        "home_avg_scored": 1.64,
+        "home_avg_conceded": 0.93,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.57,
+        "played": 14,
+        "rank": 3,
+        "points": 30,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Mainz",
+        "away_avg_scored": 1.93,
+        "away_avg_conceded": 2.14,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 4.07,
+        "played": 14,
+        "rank": 12,
+        "points": 17,
+        "recent_matches": []
+      }
+    }
+  ]
 }
