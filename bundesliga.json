@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-26T20:06:36.700056+03:00",
+  "last_updated": "2026-12-27T06:22:04.469045+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -938,6 +938,134 @@
         "played": 14,
         "rank": 4,
         "points": 29,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "German Bundesliga",
+      "event_id": 1028230578,
+      "home": "Werder Bremen",
+      "away": "1. FC Union Berlin",
+      "date": "10.01.2027",
+      "time": "17:30",
+      "odds": "MS1: 1.55 | X: 4.30 | MS2: 5.20",
+      "odds_detail": {
+        "ms1": 1.55,
+        "x": 4.3,
+        "ms2": 5.2
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 1.55,
+        "x": 4.3,
+        "ms2": 5.2
+      },
+      "current_odds": {
+        "ms1": 1.55,
+        "x": 4.3,
+        "ms2": 5.2
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-12-27T06:22:04.469045+03:00",
+          "ms1": 1.55,
+          "x": 4.3,
+          "ms2": 5.2
+        }
+      ],
+      "home_stats": {
+        "name": "Werder Bremen",
+        "home_avg_scored": 1.79,
+        "home_avg_conceded": 1.79,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.58,
+        "played": 14,
+        "rank": 10,
+        "points": 19,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "1. FC Union Berlin",
+        "away_avg_scored": 0.86,
+        "away_avg_conceded": 2.64,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.5,
+        "played": 14,
+        "rank": 17,
+        "points": 7,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "German Bundesliga",
+      "event_id": 1028230577,
+      "home": "Hamburg SV",
+      "away": "Bayer Leverkusen",
+      "date": "10.01.2027",
+      "time": "19:30",
+      "odds": "MS1: 5.75 | X: 4.60 | MS2: 1.48",
+      "odds_detail": {
+        "ms1": 5.75,
+        "x": 4.6,
+        "ms2": 1.48
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 5.75,
+        "x": 4.6,
+        "ms2": 1.48
+      },
+      "current_odds": {
+        "ms1": 5.75,
+        "x": 4.6,
+        "ms2": 1.48
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-12-27T06:22:04.469045+03:00",
+          "ms1": 5.75,
+          "x": 4.6,
+          "ms2": 1.48
+        }
+      ],
+      "home_stats": {
+        "name": "Hamburg SV",
+        "home_avg_scored": 1.0,
+        "home_avg_conceded": 2.07,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.07,
+        "played": 14,
+        "rank": 14,
+        "points": 17,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Bayer Leverkusen",
+        "away_avg_scored": 2.57,
+        "away_avg_conceded": 1.43,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 4.0,
+        "played": 14,
+        "rank": 1,
+        "points": 31,
         "recent_matches": []
       }
     }

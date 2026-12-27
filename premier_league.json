@@ -2,7 +2,7 @@
   "league": "English Premier League",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-26T20:06:36.063518+03:00",
+  "last_updated": "2026-12-27T06:22:03.853060+03:00",
   "total_teams": 20,
   "teams": [
     {
@@ -33,9 +33,36 @@
       "recent_matches": []
     },
     {
+      "name": "Manchester City",
+      "id": "382",
+      "rank": 2,
+      "points": 34,
+      "played": 17,
+      "wins": 10,
+      "draws": 4,
+      "losses": 3,
+      "goals_for": 34,
+      "goals_against": 22,
+      "goal_diff": 12,
+      "avg_scored": 2.0,
+      "avg_conceded": 1.29,
+      "win_rate": 58.8,
+      "matches": [],
+      "home_avg_scored": 2.0,
+      "home_avg_conceded": 1.29,
+      "away_avg_scored": 2.0,
+      "away_avg_conceded": 1.29,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 3.29,
+      "recent_matches": []
+    },
+    {
       "name": "Brighton & Hove Albion",
       "id": "331",
-      "rank": 2,
+      "rank": 3,
       "points": 33,
       "played": 17,
       "wins": 10,
@@ -60,57 +87,30 @@
       "recent_matches": []
     },
     {
-      "name": "Manchester City",
-      "id": "382",
-      "rank": 3,
-      "points": 31,
-      "played": 16,
-      "wins": 9,
-      "draws": 4,
-      "losses": 3,
-      "goals_for": 32,
-      "goals_against": 21,
-      "goal_diff": 11,
-      "avg_scored": 2.0,
-      "avg_conceded": 1.31,
-      "win_rate": 56.2,
-      "matches": [],
-      "home_avg_scored": 2.0,
-      "home_avg_conceded": 1.31,
-      "away_avg_scored": 2.0,
-      "away_avg_conceded": 1.31,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 3.31,
-      "recent_matches": []
-    },
-    {
       "name": "Liverpool",
       "id": "364",
       "rank": 4,
-      "points": 29,
-      "played": 16,
+      "points": 30,
+      "played": 17,
       "wins": 8,
-      "draws": 5,
+      "draws": 6,
       "losses": 3,
-      "goals_for": 23,
-      "goals_against": 16,
+      "goals_for": 24,
+      "goals_against": 17,
       "goal_diff": 7,
-      "avg_scored": 1.44,
+      "avg_scored": 1.41,
       "avg_conceded": 1.0,
-      "win_rate": 50.0,
+      "win_rate": 47.1,
       "matches": [],
-      "home_avg_scored": 1.44,
+      "home_avg_scored": 1.41,
       "home_avg_conceded": 1.0,
-      "away_avg_scored": 1.44,
+      "away_avg_scored": 1.41,
       "away_avg_conceded": 1.0,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.44,
+      "recent_goals_avg": 2.41,
       "recent_matches": []
     },
     {
@@ -195,57 +195,57 @@
       "recent_matches": []
     },
     {
-      "name": "Newcastle United",
-      "id": "361",
-      "rank": 8,
-      "points": 25,
-      "played": 16,
-      "wins": 7,
-      "draws": 4,
-      "losses": 5,
-      "goals_for": 25,
-      "goals_against": 21,
-      "goal_diff": 4,
-      "avg_scored": 1.56,
-      "avg_conceded": 1.31,
-      "win_rate": 43.8,
-      "matches": [],
-      "home_avg_scored": 1.56,
-      "home_avg_conceded": 1.31,
-      "away_avg_scored": 1.56,
-      "away_avg_conceded": 1.31,
-      "shots_on_target_for": null,
-      "shots_on_target_against": null,
-      "shots_on_target_sample": 0,
-      "form": [],
-      "recent_goals_avg": 2.87,
-      "recent_matches": []
-    },
-    {
       "name": "Hull City",
       "id": "306",
-      "rank": 9,
-      "points": 24,
-      "played": 16,
+      "rank": 8,
+      "points": 25,
+      "played": 17,
       "wins": 6,
-      "draws": 6,
+      "draws": 7,
       "losses": 4,
-      "goals_for": 22,
-      "goals_against": 16,
+      "goals_for": 23,
+      "goals_against": 17,
       "goal_diff": 6,
-      "avg_scored": 1.38,
+      "avg_scored": 1.35,
       "avg_conceded": 1.0,
-      "win_rate": 37.5,
+      "win_rate": 35.3,
       "matches": [],
-      "home_avg_scored": 1.38,
+      "home_avg_scored": 1.35,
       "home_avg_conceded": 1.0,
-      "away_avg_scored": 1.38,
+      "away_avg_scored": 1.35,
       "away_avg_conceded": 1.0,
       "shots_on_target_for": null,
       "shots_on_target_against": null,
       "shots_on_target_sample": 0,
       "form": [],
-      "recent_goals_avg": 2.38,
+      "recent_goals_avg": 2.35,
+      "recent_matches": []
+    },
+    {
+      "name": "Newcastle United",
+      "id": "361",
+      "rank": 9,
+      "points": 25,
+      "played": 17,
+      "wins": 7,
+      "draws": 4,
+      "losses": 6,
+      "goals_for": 26,
+      "goals_against": 23,
+      "goal_diff": 3,
+      "avg_scored": 1.53,
+      "avg_conceded": 1.35,
+      "win_rate": 41.2,
+      "matches": [],
+      "home_avg_scored": 1.53,
+      "home_avg_conceded": 1.35,
+      "away_avg_scored": 1.53,
+      "away_avg_conceded": 1.35,
+      "shots_on_target_for": null,
+      "shots_on_target_against": null,
+      "shots_on_target_sample": 0,
+      "form": [],
+      "recent_goals_avg": 2.88,
       "recent_matches": []
     },
     {
@@ -549,246 +549,16 @@
   "upcoming_matches": [
     {
       "league": "English Premier League",
-      "event_id": 1028072757,
-      "home": "Hull City",
-      "away": "Liverpool",
-      "date": "26.12.2026",
-      "time": "20:30",
-      "odds": "MS1: 5.10 | X: 4.40 | MS2: 1.60",
-      "odds_detail": {
-        "ms1": 5.1,
-        "x": 4.4,
-        "ms2": 1.6
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 6.1,
-        "x": 4.6,
-        "ms2": 1.53
-      },
-      "current_odds": {
-        "ms1": 5.1,
-        "x": 4.4,
-        "ms2": 1.6
-      },
-      "odds_change_pct": {
-        "ms1": -16.39,
-        "x": -4.35,
-        "ms2": 4.58
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-15T12:06:36.976006+03:00",
-          "ms1": 6.1,
-          "x": 4.6,
-          "ms2": 1.53
-        },
-        {
-          "timestamp": "2026-12-16T08:22:56.167346+03:00",
-          "ms1": 5.1,
-          "x": 4.25,
-          "ms2": 1.61
-        },
-        {
-          "timestamp": "2026-12-17T20:26:07.037202+03:00",
-          "ms1": 5.1,
-          "x": 4.25,
-          "ms2": 1.62
-        },
-        {
-          "timestamp": "2026-12-19T19:14:11.788420+03:00",
-          "ms1": 5.2,
-          "x": 4.2,
-          "ms2": 1.62
-        },
-        {
-          "timestamp": "2026-12-20T19:30:28.660711+03:00",
-          "ms1": 5.5,
-          "x": 4.35,
-          "ms2": 1.61
-        },
-        {
-          "timestamp": "2026-12-21T23:34:16.033606+03:00",
-          "ms1": 5.75,
-          "x": 4.35,
-          "ms2": 1.55
-        },
-        {
-          "timestamp": "2026-12-22T21:29:13.952982+03:00",
-          "ms1": 6.25,
-          "x": 4.5,
-          "ms2": 1.5
-        },
-        {
-          "timestamp": "2026-12-23T21:23:57.396158+03:00",
-          "ms1": 6.25,
-          "x": 4.6,
-          "ms2": 1.49
-        },
-        {
-          "timestamp": "2026-12-24T07:03:14.735209+03:00",
-          "ms1": 6.0,
-          "x": 4.5,
-          "ms2": 1.52
-        },
-        {
-          "timestamp": "2026-12-25T06:50:02.664932+03:00",
-          "ms1": 5.8,
-          "x": 4.5,
-          "ms2": 1.52
-        },
-        {
-          "timestamp": "2026-12-25T21:03:25.637081+03:00",
-          "ms1": 6.0,
-          "x": 4.4,
-          "ms2": 1.52
-        },
-        {
-          "timestamp": "2026-12-26T06:47:28.276022+03:00",
-          "ms1": 6.25,
-          "x": 4.7,
-          "ms2": 1.48
-        },
-        {
-          "timestamp": "2026-12-26T20:06:36.063518+03:00",
-          "ms1": 5.1,
-          "x": 4.4,
-          "ms2": 1.6
-        }
-      ],
-      "home_stats": {
-        "name": "Hull City",
-        "home_avg_scored": 1.38,
-        "home_avg_conceded": 1.0,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.38,
-        "played": 16,
-        "rank": 9,
-        "points": 24,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Liverpool",
-        "away_avg_scored": 1.44,
-        "away_avg_conceded": 1.0,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.44,
-        "played": 16,
-        "rank": 4,
-        "points": 29,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "English Premier League",
-      "event_id": 1028072763,
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "date": "26.12.2026",
-      "time": "23:00",
-      "odds": "MS1: 3.65 | X: 3.95 | MS2: 1.93",
-      "odds_detail": {
-        "ms1": 3.65,
-        "x": 3.95,
-        "ms2": 1.93
-      },
-      "odds_available": true,
-      "opening_odds": {
-        "ms1": 3.9,
-        "x": 4.1,
-        "ms2": 1.82
-      },
-      "current_odds": {
-        "ms1": 3.65,
-        "x": 3.95,
-        "ms2": 1.93
-      },
-      "odds_change_pct": {
-        "ms1": -6.41,
-        "x": -3.66,
-        "ms2": 6.04
-      },
-      "odds_history": [
-        {
-          "timestamp": "2026-12-15T12:06:36.976006+03:00",
-          "ms1": 3.9,
-          "x": 4.1,
-          "ms2": 1.82
-        },
-        {
-          "timestamp": "2026-12-17T20:26:07.037202+03:00",
-          "ms1": 3.85,
-          "x": 4.1,
-          "ms2": 1.83
-        },
-        {
-          "timestamp": "2026-12-20T19:30:28.660711+03:00",
-          "ms1": 3.9,
-          "x": 4.1,
-          "ms2": 1.81
-        },
-        {
-          "timestamp": "2026-12-22T21:29:13.952982+03:00",
-          "ms1": 3.9,
-          "x": 4.1,
-          "ms2": 1.83
-        },
-        {
-          "timestamp": "2026-12-25T06:50:02.664932+03:00",
-          "ms1": 3.85,
-          "x": 4.0,
-          "ms2": 1.84
-        },
-        {
-          "timestamp": "2026-12-26T20:06:36.063518+03:00",
-          "ms1": 3.65,
-          "x": 3.95,
-          "ms2": 1.93
-        }
-      ],
-      "home_stats": {
-        "name": "Newcastle United",
-        "home_avg_scored": 1.56,
-        "home_avg_conceded": 1.31,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 2.87,
-        "played": 16,
-        "rank": 8,
-        "points": 25,
-        "recent_matches": []
-      },
-      "away_stats": {
-        "name": "Manchester City",
-        "away_avg_scored": 2.0,
-        "away_avg_conceded": 1.31,
-        "shots_on_target_for": null,
-        "shots_on_target_against": null,
-        "form": [],
-        "recent_goals_avg": 3.31,
-        "played": 16,
-        "rank": 3,
-        "points": 31,
-        "recent_matches": []
-      }
-    },
-    {
-      "league": "English Premier League",
       "event_id": 1028072751,
       "home": "Coventry City",
       "away": "Chelsea",
       "date": "27.12.2026",
       "time": "17:00",
-      "odds": "MS1: 4.75 | X: 4.35 | MS2: 1.63",
+      "odds": "MS1: 5.00 | X: 4.35 | MS2: 1.62",
       "odds_detail": {
-        "ms1": 4.75,
+        "ms1": 5.0,
         "x": 4.35,
-        "ms2": 1.63
+        "ms2": 1.62
       },
       "odds_available": true,
       "opening_odds": {
@@ -797,14 +567,14 @@
         "ms2": 1.75
       },
       "current_odds": {
-        "ms1": 4.75,
+        "ms1": 5.0,
         "x": 4.35,
-        "ms2": 1.63
+        "ms2": 1.62
       },
       "odds_change_pct": {
-        "ms1": 15.85,
+        "ms1": 21.95,
         "x": 3.57,
-        "ms2": -6.86
+        "ms2": -7.43
       },
       "odds_history": [
         {
@@ -866,6 +636,12 @@
           "ms1": 4.75,
           "x": 4.35,
           "ms2": 1.63
+        },
+        {
+          "timestamp": "2026-12-27T06:22:03.853060+03:00",
+          "ms1": 5.0,
+          "x": 4.35,
+          "ms2": 1.62
         }
       ],
       "home_stats": {
@@ -902,9 +678,9 @@
       "away": "Nottingham Forest",
       "date": "27.12.2026",
       "time": "19:30",
-      "odds": "MS1: 2.04 | X: 3.75 | MS2: 3.45",
+      "odds": "MS1: 2.02 | X: 3.75 | MS2: 3.45",
       "odds_detail": {
-        "ms1": 2.04,
+        "ms1": 2.02,
         "x": 3.75,
         "ms2": 3.45
       },
@@ -915,12 +691,12 @@
         "ms2": 3.35
       },
       "current_odds": {
-        "ms1": 2.04,
+        "ms1": 2.02,
         "x": 3.75,
         "ms2": 3.45
       },
       "odds_change_pct": {
-        "ms1": -1.92,
+        "ms1": -2.88,
         "x": 2.74,
         "ms2": 2.99
       },
@@ -990,6 +766,12 @@
           "ms1": 2.04,
           "x": 3.75,
           "ms2": 3.45
+        },
+        {
+          "timestamp": "2026-12-27T06:22:03.853060+03:00",
+          "ms1": 2.02,
+          "x": 3.75,
+          "ms2": 3.45
         }
       ],
       "home_stats": {
@@ -1026,11 +808,11 @@
       "away": "Arsenal",
       "date": "27.12.2026",
       "time": "22:00",
-      "odds": "MS1: 8.50 | X: 4.90 | MS2: 1.38",
+      "odds": "MS1: 8.50 | X: 5.00 | MS2: 1.36",
       "odds_detail": {
         "ms1": 8.5,
-        "x": 4.9,
-        "ms2": 1.38
+        "x": 5.0,
+        "ms2": 1.36
       },
       "odds_available": true,
       "opening_odds": {
@@ -1040,13 +822,13 @@
       },
       "current_odds": {
         "ms1": 8.5,
-        "x": 4.9,
-        "ms2": 1.38
+        "x": 5.0,
+        "ms2": 1.36
       },
       "odds_change_pct": {
         "ms1": 21.43,
-        "x": 3.16,
-        "ms2": -6.12
+        "x": 5.26,
+        "ms2": -7.48
       },
       "odds_history": [
         {
@@ -1096,6 +878,12 @@
           "ms1": 8.5,
           "x": 4.9,
           "ms2": 1.38
+        },
+        {
+          "timestamp": "2026-12-27T06:22:03.853060+03:00",
+          "ms1": 8.5,
+          "x": 5.0,
+          "ms2": 1.36
         }
       ],
       "home_stats": {
@@ -1132,11 +920,11 @@
       "away": "Leeds United",
       "date": "29.12.2026",
       "time": "22:30",
-      "odds": "MS1: 4.90 | X: 3.80 | MS2: 1.76",
+      "odds": "MS1: 4.50 | X: 3.65 | MS2: 1.80",
       "odds_detail": {
-        "ms1": 4.9,
-        "x": 3.8,
-        "ms2": 1.76
+        "ms1": 4.5,
+        "x": 3.65,
+        "ms2": 1.8
       },
       "odds_available": true,
       "opening_odds": {
@@ -1145,14 +933,14 @@
         "ms2": 1.76
       },
       "current_odds": {
-        "ms1": 4.9,
-        "x": 3.8,
-        "ms2": 1.76
+        "ms1": 4.5,
+        "x": 3.65,
+        "ms2": 1.8
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": -8.16,
+        "x": -3.95,
+        "ms2": 2.27
       },
       "odds_history": [
         {
@@ -1160,19 +948,25 @@
           "ms1": 4.9,
           "x": 3.8,
           "ms2": 1.76
+        },
+        {
+          "timestamp": "2026-12-27T06:22:03.853060+03:00",
+          "ms1": 4.5,
+          "x": 3.65,
+          "ms2": 1.8
         }
       ],
       "home_stats": {
         "name": "Hull City",
-        "home_avg_scored": 1.38,
+        "home_avg_scored": 1.35,
         "home_avg_conceded": 1.0,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.38,
-        "played": 16,
-        "rank": 9,
-        "points": 24,
+        "recent_goals_avg": 2.35,
+        "played": 17,
+        "rank": 8,
+        "points": 25,
         "recent_matches": []
       },
       "away_stats": {
@@ -1196,11 +990,11 @@
       "away": "Brighton & Hove Albion",
       "date": "29.12.2026",
       "time": "22:30",
-      "odds": "MS1: 2.60 | X: 3.65 | MS2: 2.65",
+      "odds": "MS1: 2.75 | X: 3.60 | MS2: 2.55",
       "odds_detail": {
-        "ms1": 2.6,
-        "x": 3.65,
-        "ms2": 2.65
+        "ms1": 2.75,
+        "x": 3.6,
+        "ms2": 2.55
       },
       "odds_available": true,
       "opening_odds": {
@@ -1209,14 +1003,14 @@
         "ms2": 2.65
       },
       "current_odds": {
-        "ms1": 2.6,
-        "x": 3.65,
-        "ms2": 2.65
+        "ms1": 2.75,
+        "x": 3.6,
+        "ms2": 2.55
       },
       "odds_change_pct": {
-        "ms1": 1.96,
-        "x": -2.67,
-        "ms2": 0.0
+        "ms1": 7.84,
+        "x": -4.0,
+        "ms2": -3.77
       },
       "odds_history": [
         {
@@ -1236,6 +1030,12 @@
           "ms1": 2.6,
           "x": 3.65,
           "ms2": 2.65
+        },
+        {
+          "timestamp": "2026-12-27T06:22:03.853060+03:00",
+          "ms1": 2.75,
+          "x": 3.6,
+          "ms2": 2.55
         }
       ],
       "home_stats": {
@@ -1260,7 +1060,7 @@
         "form": [],
         "recent_goals_avg": 2.77,
         "played": 17,
-        "rank": 2,
+        "rank": 3,
         "points": 33,
         "recent_matches": []
       }
@@ -1318,14 +1118,14 @@
       "away_stats": {
         "name": "Manchester City",
         "away_avg_scored": 2.0,
-        "away_avg_conceded": 1.31,
+        "away_avg_conceded": 1.29,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 3.31,
-        "played": 16,
-        "rank": 3,
-        "points": 31,
+        "recent_goals_avg": 3.29,
+        "played": 17,
+        "rank": 2,
+        "points": 34,
         "recent_matches": []
       }
     },
@@ -1596,14 +1396,14 @@
       ],
       "home_stats": {
         "name": "Newcastle United",
-        "home_avg_scored": 1.56,
-        "home_avg_conceded": 1.31,
+        "home_avg_scored": 1.53,
+        "home_avg_conceded": 1.35,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.87,
-        "played": 16,
-        "rank": 8,
+        "recent_goals_avg": 2.88,
+        "played": 17,
+        "rank": 9,
         "points": 25,
         "recent_matches": []
       },
@@ -1819,15 +1619,15 @@
       },
       "away_stats": {
         "name": "Liverpool",
-        "away_avg_scored": 1.44,
+        "away_avg_scored": 1.41,
         "away_avg_conceded": 1.0,
         "shots_on_target_for": null,
         "shots_on_target_against": null,
         "form": [],
-        "recent_goals_avg": 2.44,
-        "played": 16,
+        "recent_goals_avg": 2.41,
+        "played": 17,
         "rank": 4,
-        "points": 29,
+        "points": 30,
         "recent_matches": []
       }
     }
