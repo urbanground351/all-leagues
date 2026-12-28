@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-27T20:37:15.823138+03:00",
+  "last_updated": "2026-12-28T06:51:43.301463+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -1012,11 +1012,11 @@
       "away": "Bayer Leverkusen",
       "date": "10.01.2027",
       "time": "19:30",
-      "odds": "MS1: 5.75 | X: 4.60 | MS2: 1.48",
+      "odds": "MS1: 5.75 | X: 4.60 | MS2: 1.47",
       "odds_detail": {
         "ms1": 5.75,
         "x": 4.6,
-        "ms2": 1.48
+        "ms2": 1.47
       },
       "odds_available": true,
       "opening_odds": {
@@ -1027,12 +1027,12 @@
       "current_odds": {
         "ms1": 5.75,
         "x": 4.6,
-        "ms2": 1.48
+        "ms2": 1.47
       },
       "odds_change_pct": {
         "ms1": 0.0,
         "x": 0.0,
-        "ms2": 0.0
+        "ms2": -0.68
       },
       "odds_history": [
         {
@@ -1040,6 +1040,12 @@
           "ms1": 5.75,
           "x": 4.6,
           "ms2": 1.48
+        },
+        {
+          "timestamp": "2026-12-28T06:51:43.301463+03:00",
+          "ms1": 5.75,
+          "x": 4.6,
+          "ms2": 1.47
         }
       ],
       "home_stats": {
