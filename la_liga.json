@@ -2,7 +2,7 @@
   "league": "Spanish LALIGA",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-29T00:48:11.528421+03:00",
+  "last_updated": "2026-12-29T08:15:33.416254+03:00",
   "total_teams": 20,
   "teams": [
     {
@@ -1804,11 +1804,11 @@
       "away": "Villarreal",
       "date": "10.01.2027",
       "time": "20:30",
-      "odds": "MS1: 2.00 | X: 3.75 | MS2: 3.40",
+      "odds": "MS1: 1.93 | X: 3.80 | MS2: 3.60",
       "odds_detail": {
-        "ms1": 2.0,
-        "x": 3.75,
-        "ms2": 3.4
+        "ms1": 1.93,
+        "x": 3.8,
+        "ms2": 3.6
       },
       "odds_available": true,
       "opening_odds": {
@@ -1817,14 +1817,14 @@
         "ms2": 3.4
       },
       "current_odds": {
-        "ms1": 2.0,
-        "x": 3.75,
-        "ms2": 3.4
+        "ms1": 1.93,
+        "x": 3.8,
+        "ms2": 3.6
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": -3.5,
+        "x": 1.33,
+        "ms2": 5.88
       },
       "odds_history": [
         {
@@ -1832,6 +1832,12 @@
           "ms1": 2.0,
           "x": 3.75,
           "ms2": 3.4
+        },
+        {
+          "timestamp": "2026-12-29T08:15:33.416254+03:00",
+          "ms1": 1.93,
+          "x": 3.8,
+          "ms2": 3.6
         }
       ],
       "home_stats": {
