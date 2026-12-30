@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-30T07:05:57.981140+03:00",
+  "last_updated": "2026-12-30T21:51:18.729038+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -1542,11 +1542,11 @@
       "away": "Bayer Leverkusen",
       "date": "13.01.2027",
       "time": "22:30",
-      "odds": "MS1: 1.60 | X: 4.50 | MS2: 4.50",
+      "odds": "MS1: 1.68 | X: 4.35 | MS2: 4.00",
       "odds_detail": {
-        "ms1": 1.6,
-        "x": 4.5,
-        "ms2": 4.5
+        "ms1": 1.68,
+        "x": 4.35,
+        "ms2": 4.0
       },
       "odds_available": true,
       "opening_odds": {
@@ -1555,14 +1555,14 @@
         "ms2": 4.5
       },
       "current_odds": {
-        "ms1": 1.6,
-        "x": 4.5,
-        "ms2": 4.5
+        "ms1": 1.68,
+        "x": 4.35,
+        "ms2": 4.0
       },
       "odds_change_pct": {
-        "ms1": 0.0,
-        "x": 0.0,
-        "ms2": 0.0
+        "ms1": 5.0,
+        "x": -3.33,
+        "ms2": -11.11
       },
       "odds_history": [
         {
@@ -1570,6 +1570,12 @@
           "ms1": 1.6,
           "x": 4.5,
           "ms2": 4.5
+        },
+        {
+          "timestamp": "2026-12-30T21:51:18.729038+03:00",
+          "ms1": 1.68,
+          "x": 4.35,
+          "ms2": 4.0
         }
       ],
       "home_stats": {
