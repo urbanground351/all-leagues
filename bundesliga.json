@@ -2,7 +2,7 @@
   "league": "German Bundesliga",
   "season": "2026-2027",
   "upcoming_window_days": 14,
-  "last_updated": "2026-12-30T21:51:18.729038+03:00",
+  "last_updated": "2026-12-31T07:16:51.751135+03:00",
   "total_teams": 18,
   "teams": [
     {
@@ -1602,6 +1602,70 @@
         "played": 14,
         "rank": 1,
         "points": 31,
+        "recent_matches": []
+      }
+    },
+    {
+      "league": "German Bundesliga",
+      "event_id": 1028230477,
+      "home": "Schalke 04",
+      "away": "Werder Bremen",
+      "date": "14.01.2027",
+      "time": "22:30",
+      "odds": "MS1: 2.60 | X: 3.50 | MS2: 2.48",
+      "odds_detail": {
+        "ms1": 2.6,
+        "x": 3.5,
+        "ms2": 2.48
+      },
+      "odds_available": true,
+      "opening_odds": {
+        "ms1": 2.6,
+        "x": 3.5,
+        "ms2": 2.48
+      },
+      "current_odds": {
+        "ms1": 2.6,
+        "x": 3.5,
+        "ms2": 2.48
+      },
+      "odds_change_pct": {
+        "ms1": 0.0,
+        "x": 0.0,
+        "ms2": 0.0
+      },
+      "odds_history": [
+        {
+          "timestamp": "2026-12-31T07:16:51.751135+03:00",
+          "ms1": 2.6,
+          "x": 3.5,
+          "ms2": 2.48
+        }
+      ],
+      "home_stats": {
+        "name": "Schalke 04",
+        "home_avg_scored": 0.79,
+        "home_avg_conceded": 1.57,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 2.36,
+        "played": 14,
+        "rank": 16,
+        "points": 13,
+        "recent_matches": []
+      },
+      "away_stats": {
+        "name": "Werder Bremen",
+        "away_avg_scored": 1.79,
+        "away_avg_conceded": 1.79,
+        "shots_on_target_for": null,
+        "shots_on_target_against": null,
+        "form": [],
+        "recent_goals_avg": 3.58,
+        "played": 14,
+        "rank": 10,
+        "points": 19,
         "recent_matches": []
       }
     }
